@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#20241f">
+<meta name="description" content="Личный иллюстрированный каталог коллекций Роса: страйкбольные реплики и ножи.">
+<title>Коллекции Роса</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="catalog.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header class="masthead">
+ <div class="wrap topbar"><a class="wordmark" href="#airsoft">РОС<span>.</span></a><span class="archive-label">Личный каталог</span><span class="top-date">Коллекция · История</span></div>
+ <div class="wrap intro"><div><h1>Коллекции Роса</h1><p>История увлечений, памятных приобретений и редких экземпляров.</p></div><div class="intro-count"><span id="hero-count">82</span><small>позиций в каталоге</small></div></div>
+</header>
+<main class="wrap">
+ <nav class="tabs" aria-label="Коллекции"><button data-tab="airsoft" class="tab active" aria-selected="true">Страйкбол <span>31</span></button><button data-tab="knives" class="tab" aria-selected="false">Ножи <span>51</span></button></nav>
+ <section class="section-header">
+  <div><h2 id="section-name"></h2><p id="section-caption"></p></div>
+  <div class="stats" id="stats"></div>
+ </section>
+ <section class="controls" aria-label="Фильтры">
+  <div class="status-tabs" id="status-tabs"><button data-status="all" class="selected">Все</button><button data-status="owned">В коллекции</button><button data-status="other" id="other-label">Выбыло</button></div>
+  <div class="filters"><label class="select-wrap"><span class="sr-only" id="group-label">Категория</span><select id="group" aria-labelledby="group-label"></select></label>
+  <label class="search"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><input type="search" id="search" placeholder="Поиск по каталогу" aria-label="Поиск по каталогу"></label>
+  <button id="toggle-view" class="view-button" aria-label="Переключить подробный и компактный вид" title="Изменить вид"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7" rx=".5"/><rect x="14" y="3" width="7" height="7" rx=".5"/><rect x="3" y="14" width="7" height="7" rx=".5"/><rect x="14" y="14" width="7" height="7" rx=".5"/></svg></button>
+  </div>
+ </section>
+ <div class="results"><span id="result-count" aria-live="polite"></span><button id="reset" hidden>Сбросить фильтры</button></div>
+ <section id="catalog" aria-label="Экземпляры"></section>
+ <section id="summary" class="summary"></section>
+</main>
+<footer class="wrap footer"><span>Коллекции Роса</span><span>Личные заметки и фотографии из исходных каталогов</span></footer>
+<dialog id="detail" aria-labelledby="detail-title">
+ <div class="dialog-inner"><button id="close" class="close" aria-label="Закрыть">×</button><div id="detail-content"></div></div>
+</dialog>
+</body>
+</html>
