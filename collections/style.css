@@ -255,3 +255,20 @@ body[data-collection=knives] .topbar{background:#27292374;border-color:#e1c99b1f
 body .scroll-dock{background:#202f35eb}
 body[data-collection=knives] .scroll-dock{background:#35362deb}
 @media(max-width:650px){body::before{background-size:420px 265px;opacity:.22;height:30rem;background-position:right -105px top -10px}body[data-collection=knives]::before{background-size:360px 315px;opacity:.26}}
+
+
+/* Project details are available in the catalog grid, not just in the photo dialog. */
+.inline-components{width:100%;margin-top:13px;padding-top:0;border:1px solid #ffffff22;border-radius:12px;background:#ffffff08;overflow:hidden}
+.inline-components>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;font-size:14px;color:var(--accent);cursor:pointer}
+.inline-components>summary::-webkit-details-marker{display:none}
+.inline-components>summary::after{content:"";width:8px;height:8px;border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(45deg);margin-right:3px;margin-top:-4px;transition:transform .18s}
+.inline-components[open]>summary::after{transform:rotate(225deg);margin-top:4px}
+.inline-components[open]>summary{background:#ffffff07;border-bottom:1px solid #ffffff1a}
+.inline-components .component-groups{display:grid;grid-template-columns:minmax(0,1fr);gap:17px;margin:0;padding:15px 14px}
+.inline-components .component-group h3{font-size:13px;line-height:1.35}
+.inline-components .component-group li{font-size:12px;gap:8px;line-height:1.5}
+.inline-components .component-status{font-size:10px;flex-shrink:0}
+.inline-components .component-group li:last-child{border-bottom:0}
+.compact .inline-components>summary{font-size:12px;padding:9px}
+.compact .inline-components .component-groups{padding:10px}
+@media(max-width:650px){.compact .inline-components .component-group li{display:block}.compact .inline-components .component-status{display:block;margin-top:3px}}
