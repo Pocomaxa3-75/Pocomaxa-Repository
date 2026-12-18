@@ -21,8 +21,8 @@ function galleryContents(x,i){const ss=slides(x),s=ss[i];return `<button class="
 function card(x){const i=cardIndexes.get(key(x))||0;return `<article class="card"><div class="gallery" data-gallery="${x.id}">${galleryContents(x,i)}</div><div class="card-body"><div class="meta"><span>${state.tab==='airsoft'?`№ ${String(x.id).padStart(2,'0')} · ${esc(x.category)}`:esc(x.brand)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h3>${esc(x.title)}</h3>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}<button class="details" data-detail="${x.id}">${x.note?'Читать историю':'Подробнее'} →</button>${componentsSection(x,true)}</div></article>`}
 function render(){
  document.body.dataset.collection=state.tab; const all=D[state.tab],counts=stats(all),other=state.tab==='airsoft'?'Выбыло':'Вишлист';
- $('#section-name').textContent=state.tab==='airsoft'?'История страйкбола':'Коллекция ножей';
- $('#section-caption').textContent=state.tab==='airsoft'?'От первого привода до коллекционных проектов.':'Коллекция и список желаний по производителям.';
+ $('#section-name').textContent=state.tab==='airsoft'?'Хронология коллекции':'Коллекция ножей';
+ $('#section-caption').textContent=state.tab==='airsoft'?'От первых приводов до индивидуальных сборок.':'Коллекция и список желаний по производителям.';
  $('#stats').innerHTML=counts.map((n,i)=>`<div class="stat ${i===1?'owned':i===2?'other':'total'}"><strong>${n}</strong><small>${['Всего','В коллекции',other][i]}</small></div>`).join('');
  document.querySelectorAll('[data-status=other]').forEach(b=>b.textContent=other);
  document.querySelectorAll('.tab').forEach(b=>{const active=b.dataset.tab===state.tab;b.classList.toggle('active',active);b.setAttribute('aria-selected',active)});

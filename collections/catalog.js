@@ -2444,6 +2444,14 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
+          "src": "assets/personal-bowie-white-cover.webp",
+          "kind": "edited",
+          "tag": "Фото · ИИ",
+          "caption": "Нейтральная обложка на основе фрагмента исторического комплекта. Художественная обработка фона.",
+          "original": "assets/personal-bowie-pirate-crop.webp",
+          "credit": "Личный архив ROS"
+        },
+        {
           "src": "assets/personal-bowie-pirate-crop.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
