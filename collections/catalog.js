@@ -430,10 +430,12 @@ window.CATALOG = {
           "original": "assets/air-70.webp"
         },
         {
-          "src": "assets/v5-personal-pistols-panorama.webp",
+          "src": "assets/personal-pistols-panorama-art.webp",
           "kind": "personal",
-          "caption": "Пистолеты из личной коллекции ROS.",
-          "credit": "Личный архив ROS"
+          "caption": "Пистолеты из личной коллекции ROS. Художественная обработка фона.",
+          "credit": "Личный архив ROS",
+          "original": "assets/v5-personal-pistols-panorama.webp",
+          "tag": "Фото · ИИ"
         },
         {
           "src": "assets/v5-personal-winter-collection.webp",
@@ -448,6 +450,12 @@ window.CATALOG = {
           "kind": "source",
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
+        },
+        {
+          "src": "assets/v5-personal-pistols-panorama.webp",
+          "kind": "personal",
+          "caption": "Пистолеты из личной коллекции ROS.",
+          "credit": "Личный архив ROS"
         }
       ]
     },
@@ -540,16 +548,20 @@ window.CATALOG = {
           "credit": "Личный архив ROS"
         },
         {
-          "src": "assets/v5-personal-urgi-case.webp",
+          "src": "assets/personal-urgi-case-art.webp",
           "kind": "personal",
-          "caption": "Личный комплект в кейсе.",
-          "credit": "Личный архив ROS"
+          "caption": "Личный комплект в кейсе. Художественная обработка фона.",
+          "credit": "Личный архив ROS",
+          "original": "assets/v5-personal-urgi-case.webp",
+          "tag": "Фото · ИИ"
         },
         {
-          "src": "assets/v5-personal-pistols-panorama.webp",
+          "src": "assets/personal-pistols-panorama-art.webp",
           "kind": "personal",
-          "caption": "Пистолеты из личной коллекции ROS.",
-          "credit": "Личный архив ROS"
+          "caption": "Пистолеты из личной коллекции ROS. Художественная обработка фона.",
+          "credit": "Личный архив ROS",
+          "original": "assets/v5-personal-pistols-panorama.webp",
+          "tag": "Фото · ИИ"
         },
         {
           "src": "assets/v5-personal-winter-collection.webp",
@@ -574,6 +586,18 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "heritage-airsoft.com",
           "source": "https://www.heritage-airsoft.com/fr/tokyo-marui-mp9-v-custom-gbb-gaz-07-joule-tan-11572.html"
+        },
+        {
+          "src": "assets/v5-personal-pistols-panorama.webp",
+          "kind": "personal",
+          "caption": "Пистолеты из личной коллекции ROS.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-urgi-case.webp",
+          "kind": "personal",
+          "caption": "Личный комплект в кейсе.",
+          "credit": "Личный архив ROS"
         }
       ]
     },
@@ -646,10 +670,12 @@ window.CATALOG = {
           "original": "assets/v5-personal-colt-detail.webp"
         },
         {
-          "src": "assets/v5-personal-pistols-panorama.webp",
+          "src": "assets/personal-pistols-panorama-art.webp",
           "kind": "personal",
-          "caption": "Пистолеты из личной коллекции ROS.",
-          "credit": "Личный архив ROS"
+          "caption": "Пистолеты из личной коллекции ROS. Художественная обработка фона.",
+          "credit": "Личный архив ROS",
+          "original": "assets/v5-personal-pistols-panorama.webp",
+          "tag": "Фото · ИИ"
         },
         {
           "src": "assets/v5-personal-winter-collection.webp",
@@ -677,6 +703,12 @@ window.CATALOG = {
           "src": "assets/v5-personal-colt-detail.webp",
           "kind": "personal",
           "caption": "Colt Series 70 — личный экземпляр. Исходная фотография до художественной обработки.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-pistols-panorama.webp",
+          "kind": "personal",
+          "caption": "Пистолеты из личной коллекции ROS.",
           "credit": "Личный архив ROS"
         }
       ]
@@ -720,10 +752,12 @@ window.CATALOG = {
           "lift": 1.06
         },
         {
-          "src": "assets/v5-personal-pistols-panorama.webp",
+          "src": "assets/personal-pistols-panorama-art.webp",
           "kind": "personal",
-          "caption": "Пистолеты из личной коллекции ROS.",
-          "credit": "Личный архив ROS"
+          "caption": "Пистолеты из личной коллекции ROS. Художественная обработка фона.",
+          "credit": "Личный архив ROS",
+          "original": "assets/v5-personal-pistols-panorama.webp",
+          "tag": "Фото · ИИ"
         },
         {
           "src": "assets/v5-personal-winter-collection.webp",
@@ -1011,6 +1045,14 @@ window.CATALOG = {
             }
           ]
         }
+      ],
+      "archivedGallery": [
+        {
+          "src": "assets/v5-personal-pistols-panorama.webp",
+          "kind": "personal",
+          "caption": "Пистолеты из личной коллекции ROS.",
+          "credit": "Личный архив ROS"
+        }
       ]
     },
     {
@@ -1041,10 +1083,12 @@ window.CATALOG = {
           "source": "https://www.airgun.jp/products/31590/"
         },
         {
-          "src": "assets/v5-personal-urgi-case.webp",
+          "src": "assets/personal-urgi-case-art.webp",
           "kind": "personal",
-          "caption": "Личный комплект в кейсе.",
-          "credit": "Личный архив ROS"
+          "caption": "Личный комплект в кейсе. Художественная обработка фона.",
+          "credit": "Личный архив ROS",
+          "original": "assets/v5-personal-urgi-case.webp",
+          "tag": "Фото · ИИ"
         },
         {
           "src": "assets/v5-personal-urgi-project.webp",
@@ -1087,6 +1131,12 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "item.rakuten.co.jp",
           "source": "https://item.rakuten.co.jp/auc-hercules-gear/ghk-urgi-145/"
+        },
+        {
+          "src": "assets/v5-personal-urgi-case.webp",
+          "kind": "personal",
+          "caption": "Личный комплект в кейсе.",
+          "credit": "Личный архив ROS"
         }
       ],
       "components": [
@@ -1401,16 +1451,20 @@ window.CATALOG = {
           "source": "https://www.kotte-zeller.de/emg-sti-international-dvc-3-gun-2011-threaded-barrel-vollmetall-gbb-6mm-bb-schwarz"
         },
         {
-          "src": "assets/v5-personal-pistols-panorama.webp",
+          "src": "assets/personal-pistols-panorama-art.webp",
           "kind": "personal",
-          "caption": "Пистолеты из личной коллекции ROS.",
-          "credit": "Личный архив ROS"
+          "caption": "Пистолеты из личной коллекции ROS. Художественная обработка фона.",
+          "credit": "Личный архив ROS",
+          "original": "assets/v5-personal-pistols-panorama.webp",
+          "tag": "Фото · ИИ"
         },
         {
-          "src": "assets/v5-personal-urgi-case.webp",
+          "src": "assets/personal-urgi-case-art.webp",
           "kind": "personal",
-          "caption": "Личный комплект в кейсе.",
-          "credit": "Личный архив ROS"
+          "caption": "Личный комплект в кейсе. Художественная обработка фона.",
+          "credit": "Личный архив ROS",
+          "original": "assets/v5-personal-urgi-case.webp",
+          "tag": "Фото · ИИ"
         },
         {
           "src": "assets/v5-personal-winter-collection.webp",
@@ -1433,6 +1487,18 @@ window.CATALOG = {
           "kind": "source",
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
+        },
+        {
+          "src": "assets/v5-personal-pistols-panorama.webp",
+          "kind": "personal",
+          "caption": "Пистолеты из личной коллекции ROS.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-urgi-case.webp",
+          "kind": "personal",
+          "caption": "Личный комплект в кейсе.",
+          "credit": "Личный архив ROS"
         }
       ],
       "components": [
@@ -1541,10 +1607,12 @@ window.CATALOG = {
           "credit": "Личный архив ROS"
         },
         {
-          "src": "assets/v5-personal-pistols-panorama.webp",
+          "src": "assets/personal-pistols-panorama-art.webp",
           "kind": "personal",
-          "caption": "Пистолеты из личной коллекции ROS.",
-          "credit": "Личный архив ROS"
+          "caption": "Пистолеты из личной коллекции ROS. Художественная обработка фона.",
+          "credit": "Личный архив ROS",
+          "original": "assets/v5-personal-pistols-panorama.webp",
+          "tag": "Фото · ИИ"
         }
       ],
       "archivedGallery": [
@@ -1577,6 +1645,12 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "store.shopping.yahoo.co.jp",
           "source": "https://store.shopping.yahoo.co.jp/geelyy/ghk-052.html"
+        },
+        {
+          "src": "assets/v5-personal-pistols-panorama.webp",
+          "kind": "personal",
+          "caption": "Пистолеты из личной коллекции ROS.",
+          "credit": "Личный архив ROS"
         }
       ],
       "components": [
@@ -2452,11 +2526,11 @@ window.CATALOG = {
           "credit": "Личный архив ROS"
         },
         {
-          "src": "assets/personal-bowie-pirate-crop.webp",
+          "src": "assets/personal-bowie-sheath-art.webp",
           "kind": "personal",
+          "caption": "Боуи в оригинальных кожаных ножнах. Художественная обработка фона.",
           "tag": "Фото · ИИ",
-          "caption": "Боуи в исторической композиции — фрагмент художественно обработанного снимка комплекта.",
-          "original": "assets/v8-tundra-historical-group.webp",
+          "original": "assets/personal-bowie-sheath-original.webp",
           "credit": "Личный архив ROS"
         },
         {
@@ -2487,6 +2561,14 @@ window.CATALOG = {
           "src": "assets/v8-tundra-historical-group.webp",
           "kind": "personal",
           "caption": "Исходная фотография пиратского комплекта."
+        },
+        {
+          "src": "assets/personal-bowie-pirate-crop.webp",
+          "kind": "personal",
+          "tag": "Фото · ИИ",
+          "caption": "Боуи в исторической композиции — фрагмент художественно обработанного снимка комплекта.",
+          "original": "assets/v8-tundra-historical-group.webp",
+          "credit": "Личный архив ROS"
         }
       ]
     },
@@ -2511,36 +2593,36 @@ window.CATALOG = {
           "original": "assets/clean-knife-02.webp"
         },
         {
-          "src": "assets/personal-pirate-set-art.webp",
+          "src": "assets/personal-daga-set-art.webp",
           "kind": "personal",
-          "tag": "Фото · ИИ",
-          "caption": "Сабля, дага, модель кремнёвого пистолета и боуи — исторический комплект. Художественная обработка фона и света.",
-          "original": "assets/v8-tundra-historical-group.webp",
-          "credit": "Личный архив ROS"
+          "caption": "Дага, ножны и модель кремнёвого пистолета работы Кирилла Тундры. Художественная обработка фона.",
+          "credit": "Личный архив ROS",
+          "original": "assets/v5-personal-daga-set.webp",
+          "tag": "Фото · ИИ"
         },
         {
-          "src": "assets/v5-personal-daga-set.webp",
+          "src": "assets/personal-daga-sheathed-art.webp",
           "kind": "personal",
-          "caption": "Дага, ножны и модель кремнёвого пистолета работы Кирилла Тундры.",
-          "credit": "Личный архив ROS"
+          "caption": "Дага в ножнах и историческая модель пистолета. Художественная обработка фона.",
+          "credit": "Личный архив ROS",
+          "original": "assets/v5-personal-daga-sheathed.webp",
+          "tag": "Фото · ИИ"
         },
         {
-          "src": "assets/v5-personal-daga-sheathed.webp",
+          "src": "assets/personal-daga-guard-art.webp",
           "kind": "personal",
-          "caption": "Дага в ножнах и историческая модель пистолета.",
-          "credit": "Личный архив ROS"
+          "caption": "Ажурная гарда ручной работы. Художественная обработка фона.",
+          "credit": "Личный архив ROS",
+          "original": "assets/v5-personal-daga-guard.webp",
+          "tag": "Фото · ИИ"
         },
         {
-          "src": "assets/v5-personal-daga-guard.webp",
+          "src": "assets/personal-daga-blade-art.webp",
           "kind": "personal",
-          "caption": "Ажурная гарда ручной работы.",
-          "credit": "Личный архив ROS"
-        },
-        {
-          "src": "assets/v5-personal-daga-blade.webp",
-          "kind": "personal",
-          "caption": "Гравировка клинка.",
-          "credit": "Личный архив ROS"
+          "caption": "Гравировка клинка. Художественная обработка фона.",
+          "credit": "Личный архив ROS",
+          "original": "assets/v5-personal-daga-blade.webp",
+          "tag": "Фото · ИИ"
         },
         {
           "src": "assets/v5-personal-daga-inscription.webp",
@@ -2593,9 +2675,27 @@ window.CATALOG = {
           "caption": "Необработанное изображение из исходного каталога."
         },
         {
-          "src": "assets/v8-tundra-historical-group.webp",
+          "src": "assets/v5-personal-daga-set.webp",
           "kind": "personal",
-          "caption": "Другие исторические изделия в архиве мастера; не тот же экземпляр даги.",
+          "caption": "Дага, ножны и модель кремнёвого пистолета работы Кирилла Тундры.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-daga-sheathed.webp",
+          "kind": "personal",
+          "caption": "Дага в ножнах и историческая модель пистолета.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-daga-guard.webp",
+          "kind": "personal",
+          "caption": "Ажурная гарда ручной работы.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-daga-blade.webp",
+          "kind": "personal",
+          "caption": "Гравировка клинка.",
           "credit": "Личный архив ROS"
         }
       ]
@@ -3543,6 +3643,14 @@ window.CATALOG = {
           "source": "https://www.knifecountryusa.com/store/product/332062.332065/daggerr-fm033plsw-anaconda-button-lock-knife-purple-g10-handles.html"
         },
         {
+          "src": "assets/personal-daggerr-purple-art.webp",
+          "kind": "personal",
+          "caption": "Anaconda и Ronin 2.0 из личной коллекции. Художественная обработка фона.",
+          "tag": "Фото · ИИ",
+          "original": "assets/personal-daggerr-purple-original.webp",
+          "credit": "Личный архив ROS"
+        },
+        {
           "src": "assets/web-k-25-02.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -3579,6 +3687,14 @@ window.CATALOG = {
           "caption": "Фон удалён с исходного снимка.",
           "cutout": true,
           "original": "assets/knife-264.webp"
+        },
+        {
+          "src": "assets/personal-daggerr-purple-art.webp",
+          "kind": "personal",
+          "caption": "Anaconda и Ronin 2.0 из личной коллекции. Художественная обработка фона.",
+          "tag": "Фото · ИИ",
+          "original": "assets/personal-daggerr-purple-original.webp",
+          "credit": "Личный архив ROS"
         }
       ],
       "archivedGallery": [

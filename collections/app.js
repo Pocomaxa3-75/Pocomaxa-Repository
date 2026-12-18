@@ -76,6 +76,18 @@ window.addEventListener('hashchange',()=>{const t=location.hash.slice(1);if(D[t]
 const featuredData={
   "airsoft": [
     {
+      "id": "pistols",
+      "group": "Пистолеты",
+      "title": "Пистолеты из коллекции",
+      "subtitle": "Шесть реплик — разные проекты",
+      "src": "assets/personal-pistols-panorama-art.webp",
+      "kind": "art-panorama",
+      "tone": "steel",
+      "position": "center",
+      "zoom": "100%",
+      "artwork": true
+    },
+    {
       "id": 20,
       "title": "M4 URGI",
       "subtitle": "Возвращение в страйкбол",
@@ -184,7 +196,7 @@ const featuredData={
 const featured=$('#featured'), featuredStage=$('#featured-stage'), featuredDots=$('#featured-dots');
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)'), mobileFeatured=matchMedia('(max-width:650px)');
 let featuredTab=null,featuredIndex=0,featuredTimer=0,featuredHovered=false,featuredFocus=false,featuredVisible=true,featureTouch=null,featureIgnoreClick=0;
-const currentFeatures=()=>featuredData[state.tab].filter(p=>D[state.tab].some(x=>x.id===p.id&&x.owned));
+const currentFeatures=()=>featuredData[state.tab].filter(p=>p.group?D[state.tab].some(x=>x.category===p.group):D[state.tab].some(x=>x.id===p.id&&x.owned));
 function scheduleFeatured(){
  clearTimeout(featuredTimer);featuredTimer=0;
  if(reducedMotion.matches||featuredHovered||featuredFocus||featureTouch||!featuredVisible||document.hidden||dialog.open||currentFeatures().length<2)return;
@@ -192,7 +204,7 @@ function scheduleFeatured(){
 }
 function createFeatureFrame(p){
  const frame=document.createElement('div');frame.className='feature-slide';
- frame.innerHTML=`<button type="button" class="feature-image-wrap" data-art="${p.kind}" style="--art-zoom:${esc(p.zoom||'100%')}" data-feature-detail="${p.id}" aria-label="Открыть карточку: ${esc(p.title)}"><span class="feature-backdrop" style="background-image:url('${esc(p.src)}')"></span><img src="${esc(p.src)}" alt="${esc(p.title)}" style="object-position:${esc(p.position||'center')}" draggable="false"><span class="feature-scrim" aria-hidden="true"></span><span class="feature-caption"><strong>${esc(p.title)}</strong><span>${esc(p.subtitle)}</span></span></button>`;
+ frame.innerHTML=`<button type="button" class="feature-image-wrap" data-art="${p.kind}" style="--art-zoom:${esc(p.zoom||'100%')}" data-feature-detail="${p.id}" aria-label="${p.group?'Показать категорию: '+esc(p.group):'Открыть карточку: '+esc(p.title)}"><span class="feature-backdrop" style="background-image:url('${esc(p.src)}')"></span><img src="${esc(p.src)}" alt="${esc(p.title)}" style="object-position:${esc(p.position||'center')}" draggable="false"><span class="feature-scrim" aria-hidden="true"></span><span class="feature-caption"><strong>${esc(p.title)}</strong><span>${esc(p.subtitle)}</span></span></button>`;
  if(p.source&&p.licenseUrl){const credit=document.createElement('div');credit.className='feature-credit';credit.innerHTML=`<a target="_blank" rel="noopener" href="${esc(p.source)}">Фото: ${esc(p.externalCredit)}</a> · <a target="_blank" rel="noopener" href="${esc(p.licenseUrl)}">${esc(p.license)}</a>`;frame.append(credit);}
  return frame;
 }
@@ -279,7 +291,10 @@ featuredStage.addEventListener('click',e=>{
  const b=e.target.closest('[data-feature-detail]');if(!b)return;
  const frame=b.closest('[data-mobile-index]');
  if(frame&&Number(frame.dataset.mobileIndex)!==featuredIndex){chooseFeatured(Number(frame.dataset.mobileIndex));return}
- detail(b.dataset.featureDetail);scheduleFeatured();
+ const slide=currentFeatures()[featuredIndex];
+ if(slide?.group){state.group=slide.group;state.status='all';state.query='';$('#search').value='';render();catalog.scrollIntoView({behavior:reducedMotion.matches?'auto':'smooth',block:'start'});}
+ else detail(b.dataset.featureDetail);
+ scheduleFeatured();
 });
 featuredStage.addEventListener('touchstart',e=>{
  if(e.touches.length!==1)return;
