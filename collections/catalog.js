@@ -3149,6 +3149,14 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
+          "src": "assets/web-k-16-08.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
+          "credit": "bladeops.com",
+          "source": "https://bladeops.com/spyderco-police-stainless-steel-manual-folder-knife-plain-edge-c07p/"
+        },
+        {
           "src": "assets/gallery-v13-police.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -3157,14 +3165,6 @@ window.CATALOG = {
           "source": "https://commons.wikimedia.org/wiki/File:Spyderco_Police_diagonal_rechts_2016.jpg",
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "license": "CC BY-SA 4.0"
-        },
-        {
-          "src": "assets/web-k-16-08.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "bladeops.com",
-          "source": "https://bladeops.com/spyderco-police-stainless-steel-manual-folder-knife-plain-edge-c07p/"
         },
         {
           "src": "assets/web-k-16-07.webp",
@@ -3678,10 +3678,12 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
-          "src": "assets/knife-282.webp",
-          "kind": "personal",
+          "src": "assets/v5-cut-knife-282.webp",
+          "kind": "edited",
           "tag": "Из архива",
-          "caption": "Исходное фото Daggerr Navaja de Combate Red."
+          "caption": "Каталожный снимок на нейтральном фоне.",
+          "cutout": true,
+          "original": "assets/knife-282.webp"
         },
         {
           "src": "assets/personal-colt-western-art.webp",
@@ -3716,6 +3718,12 @@ window.CATALOG = {
           "src": "assets/v5-personal-colt-detail.webp",
           "kind": "personal",
           "caption": "Дополнительный ракурс композиции. Исходная фотография до художественной обработки."
+        },
+        {
+          "src": "assets/knife-282.webp",
+          "kind": "personal",
+          "tag": "Из архива",
+          "caption": "Исходное фото Daggerr Navaja de Combate Red."
         }
       ]
     },
@@ -4227,6 +4235,14 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
+          "src": "assets/web-k-44-06.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
+          "credit": "knivesandtools.fr",
+          "source": "https://www.knivesandtools.fr/fr/pt/-buck-110-avec-fourreau-en-kydex-et-pierre-a-aiguiser-skerper-avec-chiffon-micro-fibres.htm"
+        },
+        {
           "src": "assets/gallery-v13-buck.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -4235,14 +4251,6 @@ window.CATALOG = {
           "source": "https://commons.wikimedia.org/wiki/File:Buck_110_Folding_Hunter_%2833685498063%29.jpg",
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
           "license": "CC BY 2.0"
-        },
-        {
-          "src": "assets/web-k-44-06.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "knivesandtools.fr",
-          "source": "https://www.knivesandtools.fr/fr/pt/-buck-110-avec-fourreau-en-kydex-et-pierre-a-aiguiser-skerper-avec-chiffon-micro-fibres.htm"
         },
         {
           "src": "assets/web-k-44-08.webp",
