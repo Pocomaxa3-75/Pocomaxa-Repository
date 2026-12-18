@@ -43,6 +43,22 @@ window.CATALOG = {
           "kind": "source",
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
+        },
+        {
+          "src": "assets/v4-a-02-01.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Реплика M79 той же внешней конфигурации, производитель King Arms.",
+          "credit": "18airsoft.com",
+          "source": "https://www.18airsoft.com/products/king-arms-m79-sawed-off-airsoft-grenade-launcher-cart-04-s"
+        },
+        {
+          "src": "assets/v4-a-02-03.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Реплика M79 той же внешней конфигурации, производитель King Arms.",
+          "credit": "babahi.ru",
+          "source": "https://babahi.ru/product/ruchnoy-granatomet-m79-sawed-off-king-arms"
         }
       ]
     },
@@ -58,12 +74,10 @@ window.CATALOG = {
       "note": "Первый страйкбольный пистолет, приобретённый в первый год увлечения у Бишопа из Барнаула. Спустя несколько лет его команда, моделировавшая рейнджеров, вошла в состав межрегиональной команды, объединившей рейнджеров Сибири, которой командовал Рос. Случайное знакомство переросло в дружбу и совместную командную историю.",
       "gallery": [
         {
-          "src": "assets/web-a-03-01.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "firesupport.uk",
-          "source": "https://www.firesupport.uk/tokyo-marui-m1911a1-gbb-pistol.html"
+          "src": "assets/air-27.webp",
+          "kind": "source",
+          "tag": "Из архива",
+          "caption": "Необработанное изображение из исходного каталога."
         },
         {
           "src": "assets/web-a-03-02.webp",
@@ -72,12 +86,6 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "davescustomairsoft.co.uk",
           "source": "https://www.davescustomairsoft.co.uk/tokyo-marui-m1911a1-colt-government"
-        },
-        {
-          "src": "assets/air-27.webp",
-          "kind": "source",
-          "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ]
     },
@@ -142,6 +150,30 @@ window.CATALOG = {
           "kind": "source",
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
+        },
+        {
+          "src": "assets/v4-a-05-02.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Реплика KAC PDW аналогичной конфигурации, Dboys.",
+          "credit": "airgun.jp",
+          "source": "https://www.airgun.jp/products/28349/"
+        },
+        {
+          "src": "assets/v4-a-05-03.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Реплика KAC PDW аналогичной конфигурации, Dboys.",
+          "credit": "hitman.com.ua",
+          "source": "https://hitman.com.ua/ru_shturmovaya-vintovka-malogabaritnaya-kac-pdw-boyi-dboys"
+        },
+        {
+          "src": "assets/v4-a-05-04.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Реплика KAC PDW аналогичной конфигурации, Dboys.",
+          "credit": "hitman.com.ua",
+          "source": "https://hitman.com.ua/ru_shturmovaya-vintovka-malogabaritnaya-kac-pdw-boyi-dboys"
         }
       ]
     },
@@ -202,12 +234,10 @@ window.CATALOG = {
       "note": "Приобретён в период перехода команды к моделированию в качестве штатного пистолета. В эксплуатации оказался сложным и капризным, что впоследствии стало причиной его продажи.",
       "gallery": [
         {
-          "src": "assets/web-a-07-01.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "strikearms.jp",
-          "source": "https://strikearms.jp/SHOP/JAN-4544416019219.html"
+          "src": "assets/air-49.webp",
+          "kind": "source",
+          "tag": "Из архива",
+          "caption": "Необработанное изображение из исходного каталога."
         },
         {
           "src": "assets/web-a-07-02.webp",
@@ -216,12 +246,6 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "laylaxairsoftparts.com",
           "source": "https://www.laylaxairsoftparts.com/product-page/ksc-airsoft-us-m9-gas-blowback-pistol-heavy-weight-slide"
-        },
-        {
-          "src": "assets/air-49.webp",
-          "kind": "source",
-          "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ]
     },
@@ -334,18 +358,34 @@ window.CATALOG = {
       "note": "Приобретена под впечатлением от фильма «Падение Чёрного ястреба» (Black Hawk Down) и образа снайперской пары Рэнди Шугарта и Гэри Гордона. Планировалось создание аналогичной пары внутри страйкбольной команды.",
       "gallery": [
         {
-          "src": "assets/web-a-11-06.webp",
+          "src": "assets/v4-a-11-04.webp",
           "kind": "web",
           "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "heritage-airsoft.com",
-          "source": "https://www.heritage-airsoft.com/en/pack-complet-m14-slv-bois-1j-16156.html"
+          "caption": "Справочное фото модели.",
+          "credit": "ops-store.com",
+          "source": "https://www.ops-store.com/es/replica-m14-cm032-madera-cyma-aeg-a23596.html"
+        },
+        {
+          "src": "assets/v4-a-11-06.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Справочное фото модели.",
+          "credit": "airgun.jp",
+          "source": "https://www.airgun.jp/products/2050/"
+        },
+        {
+          "src": "assets/v4-a-11-03.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Справочное фото модели.",
+          "credit": "tacticalstore.se",
+          "source": "https://www.tacticalstore.se/airsoft/airsoftgevar/eldrivna-airsoftgevar-aeg/cyma-cm032-m14-wooden-style/"
         },
         {
           "src": "assets/air-69.webp",
           "kind": "source",
           "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
+          "caption": "Исходное изображение из каталога."
         }
       ]
     },
@@ -409,12 +449,6 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "bunnyworkshop.com.hk",
           "source": "https://www.bunnyworkshop.com.hk/products/vfc-gbr-lm4ris2-tb81"
-        },
-        {
-          "src": "assets/air-84.webp",
-          "kind": "source",
-          "tag": "Оригинал",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ]
     },
@@ -434,36 +468,6 @@ window.CATALOG = {
           "kind": "edited",
           "tag": "Моя сборка · ИИ",
           "caption": "Студийная версия фото из архива: фон обработан ИИ. Мелкие детали могут отличаться; оригинал сохранён."
-        },
-        {
-          "src": "assets/web-a-14-01.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "davescustomairsoft.co.uk",
-          "source": "https://www.davescustomairsoft.co.uk/a-and-k-mk46-mod-0-full-metal-lmg-black"
-        },
-        {
-          "src": "assets/web-a-14-02.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "airsoftpro.ro",
-          "source": "https://airsoftpro.ro/ro/arme-airsoft/m249-m60-pkm/kulomet-mk46-s-vysuvnou-pazbou-celokov-detail"
-        },
-        {
-          "src": "assets/web-a-14-03.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "hitman.com.ua",
-          "source": "https://hitman.com.ua/ru_pulemet-h-m-g-m249-mk46-mod-0-sports-line-a-k"
-        },
-        {
-          "src": "assets/air-85.webp",
-          "kind": "source",
-          "tag": "Оригинал",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ]
     },
@@ -479,12 +483,10 @@ window.CATALOG = {
       "note": "Приобретён по рекомендации Константина Ланкастера в поисках более реалистичного, эргономичного и функционального пистолета после Sig Sauer 1911. Оставил положительные впечатления, за исключением пластикового исполнения.",
       "gallery": [
         {
-          "src": "assets/web-a-15-01.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "firesupport.uk",
-          "source": "https://www.firesupport.uk/tokyo-marui-gbb-mp9-mp9-v-custom-tan-gbb-pistol.html"
+          "src": "assets/air-96.webp",
+          "kind": "source",
+          "tag": "Из архива",
+          "caption": "Исходное изображение из каталога."
         },
         {
           "src": "assets/web-a-15-04.webp",
@@ -559,14 +561,6 @@ window.CATALOG = {
           "source": "https://airsoft.hr/a7-180529-colt-m1911-mkiv-series-70-co2-gbb-full-metal-6mm"
         },
         {
-          "src": "assets/web-a-17-06.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "pbsports.com",
-          "source": "https://pbsports.com/products/palco-1911-mkiv-series-70-airsoft-pistol-co2-blowback-stainless-brown-grips"
-        },
-        {
           "src": "assets/web-a-17-05.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -598,20 +592,6 @@ window.CATALOG = {
           "kind": "edited",
           "tag": "Моя сборка · ИИ",
           "caption": "Студийная версия фото из архива: фон обработан ИИ. Мелкие детали могут отличаться; оригинал сохранён."
-        },
-        {
-          "src": "assets/web-a-18-05.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "pnevmat24.ru",
-          "source": "https://pnevmat24.ru/straykbolnyy-avtomat-vfc-kac-pdw-10-std/"
-        },
-        {
-          "src": "assets/air-106.webp",
-          "kind": "source",
-          "tag": "Оригинал",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ]
     },
@@ -631,12 +611,6 @@ window.CATALOG = {
           "kind": "edited",
           "tag": "Моя сборка · ИИ",
           "caption": "Студийная версия фото из архива: фон обработан ИИ. Мелкие детали могут отличаться; оригинал сохранён."
-        },
-        {
-          "src": "assets/air-117.webp",
-          "kind": "source",
-          "tag": "Оригинал",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ]
     },
@@ -751,14 +725,6 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "kotte-zeller.de",
           "source": "https://www.kotte-zeller.de/emg-sti-international-dvc-3-gun-2011-threaded-barrel-vollmetall-gbb-6mm-bb-schwarz"
-        },
-        {
-          "src": "assets/web-a-22-04.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "popularairsoft.com",
-          "source": "https://popularairsoft.com/news/emg-sti-dvc-3-gun-2011-gbb-pistol"
         },
         {
           "src": "assets/air-141.webp",
@@ -936,26 +902,18 @@ window.CATALOG = {
       "note": "Приобретён как дополнение к M4 URGI для создания единой модульной системы. Основной идеей стало использование двух взаимозаменяемых аппер-ресиверов с индивидуальными настройками для дневных и ночных игр, а также двух ловер-ресиверов для эксплуатации на газе или сжатом воздухе. В результате получился универсальный карабин-трансформер.",
       "gallery": [
         {
-          "src": "assets/web-a-27-01.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "izmiravmarket.com",
-          "source": "https://www.izmiravmarket.com/urun/ghk-mk18-mod1-gen3-gbb-airsoft-gbb-tufek-ghk-gbb-mk18m1-v3"
-        },
-        {
-          "src": "assets/web-a-27-04.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "wtd-survival.co.jp",
-          "source": "https://wtd-survival.co.jp/?pid=190182813"
-        },
-        {
           "src": "assets/air-162.webp",
           "kind": "source",
           "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
+          "caption": "Исходное изображение из каталога."
+        },
+        {
+          "src": "assets/v4-a-27-06.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Деталь реплики GHK MK18 MOD1 V3.",
+          "credit": "fortress-web.com",
+          "source": "https://fortress-web.com/products/detail/18158"
         }
       ]
     },
@@ -1033,10 +991,44 @@ window.CATALOG = {
       "note": "Возвращение платформы M&P9 в коллекцию после продажи пластиковой версии Tokyo Marui. Особую коллекционную ценность представляют стальное исполнение, индивидуальные доработки и история боевого прототипа.",
       "gallery": [
         {
-          "src": "assets/air-179.webp",
-          "kind": "source",
-          "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
+          "src": "assets/v4-a-30-02.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Фотография RWC-GBB-238, Costa Steel 4.25″.",
+          "credit": "RWA / Airsoft Surgeon",
+          "source": "https://portal.rwa-group.com/gas-blow-back-pistols-airsoftsurgeon-airsoft-surgeon-costa-steel-4-25-inch-m-p9/"
+        },
+        {
+          "src": "assets/v4-a-30-03.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Фотография RWC-GBB-238, Costa Steel 4.25″.",
+          "credit": "RWA / Airsoft Surgeon",
+          "source": "https://portal.rwa-group.com/gas-blow-back-pistols-airsoftsurgeon-airsoft-surgeon-costa-steel-4-25-inch-m-p9/"
+        },
+        {
+          "src": "assets/v4-a-30-01.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Фотография RWC-GBB-238, Costa Steel 4.25″.",
+          "credit": "RWA / Airsoft Surgeon",
+          "source": "https://portal.rwa-group.com/gas-blow-back-pistols-airsoftsurgeon-airsoft-surgeon-costa-steel-4-25-inch-m-p9/"
+        },
+        {
+          "src": "assets/v4-a-30-04.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Фотография RWC-GBB-238, Costa Steel 4.25″.",
+          "credit": "RWA / Airsoft Surgeon",
+          "source": "https://portal.rwa-group.com/gas-blow-back-pistols-airsoftsurgeon-airsoft-surgeon-costa-steel-4-25-inch-m-p9/"
+        },
+        {
+          "src": "assets/v4-a-30-05.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Фотография RWC-GBB-238, Costa Steel 4.25″.",
+          "credit": "RWA / Airsoft Surgeon",
+          "source": "https://portal.rwa-group.com/gas-blow-back-pistols-airsoftsurgeon-airsoft-surgeon-costa-steel-4-25-inch-m-p9/"
         }
       ]
     },
@@ -1052,12 +1044,10 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
-          "src": "assets/web-a-31-02.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "bbguns4less.co.uk",
-          "source": "https://bbguns4less.co.uk/products/king-arms-saa-45-peacemaker-gas-revolver-in-silver.html"
+          "src": "assets/air-180.webp",
+          "kind": "source",
+          "tag": "Из архива",
+          "caption": "Исходное изображение из каталога."
         },
         {
           "src": "assets/web-a-31-03.webp",
@@ -1074,14 +1064,6 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "dkairsoft.com.br",
           "source": "https://www.dkairsoft.com.br/produtos/kingarms-gbb-saa-45-peacemaker-airsoft-revolver-silver/"
-        },
-        {
-          "src": "assets/web-a-31-06.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "bespokeairsoft.co.uk",
-          "source": "https://www.bespokeairsoft.co.uk/king-arms-saa-45-peacemaker-revolver-m-silver-ka-pg-10-m-sv"
         }
       ]
     }
@@ -1196,14 +1178,6 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "moya-oborona.ru",
           "source": "https://www.moya-oborona.ru/nozhi-po-stranam/amerikanskie-nozhi/cold-steel-2015-03-06/cold-steel/nozh-cold-steel-27tlcvg-recon-1-clip-point-od-green-cts-xhp-detail.html"
-        },
-        {
-          "src": "assets/web-k-04-04.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "dlttrading.com",
-          "source": "https://www.dlttrading.com/cold-steel-recon-1/"
         },
         {
           "src": "assets/knife-46.webp",
@@ -2105,26 +2079,18 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
-          "src": "assets/web-k-29-02.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "forest-home.ru",
-          "source": "https://forest-home.ru/product/nozh-daggerr-navaja-de-combate-stal-vg-10-rukoyat-red-g10/"
-        },
-        {
-          "src": "assets/web-k-29-01.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "daggerrknives.com",
-          "source": "https://www.daggerrknives.com/product/navaja-de-combate-red"
-        },
-        {
           "src": "assets/knife-282.webp",
           "kind": "source",
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
+        },
+        {
+          "src": "assets/v4-k-29-01.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Navaja Clásico Red: клинок Bowie, внешне соответствует каталожному экземпляру.",
+          "credit": "Daggerr",
+          "source": "https://daggerrknives.ru/product/navaja-clasico-red"
         }
       ]
     },
