@@ -75,16 +75,16 @@ window.addEventListener('hashchange',()=>{const t=location.hash.slice(1);if(D[t]
 // Featured collection: each slide links to an actual owned catalog item.
 const featuredData={
  airsoft:[
-  {id:20,title:'M4 URGI',subtitle:'Возвращение в страйкбол',src:'assets/clean-air-20.webp',kind:'studio',tone:'teal'},
+  {id:20,title:'M4 URGI',subtitle:'Возвращение в страйкбол',src:'assets/v5-personal-winter-collection.webp',kind:'photo',tone:'teal',position:'center top'},
   {id:23,title:'Glock 17 Gen5 MOS',subtitle:'Midnight Bronze',src:'assets/v8-glock-top.webp',kind:'photo',tone:'bronze'},
   {id:24,title:'Staccato C',subtitle:'Индивидуальная расцветка Cerakote',src:'assets/v5-personal-staccato-paint.webp',kind:'photo',tone:'teal'},
-  {id:17,title:'Colt Series 70',subtitle:'Классика вестерна',src:'assets/v5-personal-colt-western.webp',kind:'photo',tone:'bronze'},
+  {id:17,title:'Colt Series 70',subtitle:'Классика вестерна',src:'assets/v5-personal-colt-western.webp',kind:'photo',tone:'bronze',position:'center 80%'},
   {id:22,title:'STI DVC 3Gun',subtitle:'Вдохновение эстетикой «Джона Уика»',src:'assets/v5-cut-web-a-22-01.webp',kind:'cut',tone:'steel'},
   {id:30,title:'Chris Costa M&P9',subtitle:'Коллекционная версия ATEi',src:'assets/v5-personal-costa-right.webp',kind:'photo',tone:'steel'},
   {id:14,title:'Mk46 Mod 0',subtitle:'Работа Руслана Гатальского',src:'assets/clean-air-14.webp',kind:'studio',tone:'teal'},
  ],
  knives:[
-  {id:2,title:'Дага Кирилла Тундры',subtitle:'Авторская работа и ажурная гарда',src:'assets/v5-personal-daga-set.webp',kind:'photo',tone:'bronze'},
+  {id:2,title:'Дага Кирилла Тундры',subtitle:'Авторская работа и ажурная гарда',src:'assets/v5-personal-daga-set.webp',kind:'photo',tone:'bronze',position:'center 65%'},
   {id:38,title:'Microtech Bounty Hunter',subtitle:'Фактура и цвет',src:'assets/v5-cut-web-k-38-01.webp',kind:'cut',tone:'olive'},
   {id:29,title:'Daggerr Navaja de Combate',subtitle:'Красная рукоять',src:'assets/knife-282.webp',kind:'photo',tone:'red'},
   {id:1,title:'Боуи Кирилла Тундры',subtitle:'Авторский клинок',src:'assets/v5-cut-knife-19.webp',kind:'cut',tone:'bronze'},
@@ -109,7 +109,7 @@ function showFeatured(i){
  featured.dataset.tone=p.tone;featured.dataset.kind=p.kind;
  const previous=featuredStage.querySelector('.feature-slide');
  const frame=document.createElement('div');frame.className='feature-slide';
- frame.innerHTML=`<button type="button" class="feature-image-wrap" data-art="${p.kind}" data-feature-detail="${p.id}" aria-label="Открыть карточку: ${esc(p.title)}"><span class="feature-backdrop" style="background-image:url('${esc(p.src)}')"></span><img src="${esc(p.src)}" alt="${esc(p.title)}" draggable="false"><span class="feature-scrim" aria-hidden="true"></span><span class="feature-caption"><strong>${esc(p.title)}</strong><span>${esc(p.subtitle)}</span></span></button>`;
+ frame.innerHTML=`<button type="button" class="feature-image-wrap" data-art="${p.kind}" data-feature-detail="${p.id}" aria-label="Открыть карточку: ${esc(p.title)}"><span class="feature-backdrop" style="background-image:url('${esc(p.src)}')"></span><img src="${esc(p.src)}" alt="${esc(p.title)}" style="object-position:${esc(p.position||'center')}" draggable="false"><span class="feature-scrim" aria-hidden="true"></span><span class="feature-caption"><strong>${esc(p.title)}</strong><span>${esc(p.subtitle)}</span></span></button>`;
  if(previous){previous.inert=true;previous.classList.add('feature-out');setTimeout(()=>previous.remove(),380)}
  featuredStage.append(frame);
  requestAnimationFrame(()=>frame.classList.add('feature-in'));
