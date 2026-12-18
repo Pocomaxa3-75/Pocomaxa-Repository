@@ -1917,6 +1917,12 @@ window.CATALOG = {
           "source": "https://www.kotte-zeller.de/king-arms-saa-45-peacemaker-6-zoll-revolver-gas-6mm-bb-electroplating-black"
         },
         {
+          "src": "assets/personal-peacemaker-belt.webp",
+          "kind": "personal",
+          "tag": "Личное фото",
+          "caption": "Ковбойский пояс с патронташем и двумя револьверами в кобурах."
+        },
+        {
           "src": "assets/web-a-25-02.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -2349,6 +2355,12 @@ window.CATALOG = {
           "kind": "source",
           "tag": "Из архива",
           "caption": "Исходное изображение из каталога."
+        },
+        {
+          "src": "assets/personal-peacemaker-belt.webp",
+          "kind": "personal",
+          "tag": "Личное фото",
+          "caption": "Ковбойский пояс с патронташем и двумя револьверами в кобурах."
         },
         {
           "src": "assets/web-a-31-03.webp",
