@@ -74,24 +74,82 @@ window.addEventListener('hashchange',()=>{const t=location.hash.slice(1);if(D[t]
 
 // Featured collection: each slide links to an actual owned catalog item.
 const featuredData={
- airsoft:[
-  {id:20,title:'M4 URGI',subtitle:'Возвращение в страйкбол',src:'assets/v5-personal-winter-collection.webp',kind:'photo',tone:'teal',position:'center top'},
-  {id:23,title:'Glock 17 Gen5 MOS',subtitle:'Midnight Bronze',src:'assets/v8-glock-top.webp',kind:'photo',tone:'bronze'},
-  {id:24,title:'Staccato C',subtitle:'Индивидуальная расцветка Cerakote',src:'assets/v5-personal-staccato-paint.webp',kind:'photo',tone:'teal'},
-  {id:17,title:'Colt Series 70',subtitle:'Классика вестерна',src:'assets/v5-personal-colt-western.webp',kind:'photo',tone:'bronze',position:'center 80%'},
-  {id:22,title:'STI DVC 3Gun',subtitle:'Вдохновение эстетикой «Джона Уика»',src:'assets/v5-cut-web-a-22-01.webp',kind:'cut',tone:'steel'},
-  {id:30,title:'Chris Costa M&P9',subtitle:'Коллекционная версия ATEi',src:'assets/v5-personal-costa-right.webp',kind:'photo',tone:'steel'},
-  {id:14,title:'Mk46 Mod 0',subtitle:'Работа Руслана Гатальского',src:'assets/clean-air-14.webp',kind:'studio',tone:'teal'},
- ],
- knives:[
-  {id:2,title:'Дага Кирилла Тундры',subtitle:'Авторская работа и ажурная гарда',src:'assets/v5-personal-daga-set.webp',kind:'photo',tone:'bronze',position:'center 65%'},
-  {id:38,title:'Microtech Bounty Hunter',subtitle:'Фактура и цвет',src:'assets/v5-cut-web-k-38-01.webp',kind:'cut',tone:'olive'},
-  {id:29,title:'Daggerr Navaja de Combate',subtitle:'Красная рукоять',src:'assets/knife-282.webp',kind:'photo',tone:'red'},
-  {id:1,title:'Боуи Кирилла Тундры',subtitle:'Авторский клинок',src:'assets/v5-cut-knife-19.webp',kind:'cut',tone:'bronze'},
-  {id:3,title:'Cold Steel Espada',subtitle:'Характерный силуэт',src:'assets/web-k-03-04.webp',kind:'studio',tone:'steel'},
-  {id:17,title:'Spyderco Respect',subtitle:'Классический Bowie',src:'assets/web-k-17-01.webp',kind:'studio',tone:'olive'},
-  {id:41,title:'Leatherman Charge Plus',subtitle:'G10 Orange',src:'assets/web-k-41-03.webp',kind:'studio',tone:'red'},
- ]
+  "airsoft": [
+    {
+      "id": 20,
+      "title": "M4 URGI",
+      "subtitle": "Возвращение в страйкбол",
+      "src": "assets/hero-v11-urgi.webp",
+      "kind": "photo",
+      "tone": "steel",
+      "position": "center 42%"
+    },
+    {
+      "id": 23,
+      "title": "Glock 17 Gen5 MOS",
+      "subtitle": "Midnight Bronze",
+      "src": "assets/hero-v11-glock.webp",
+      "kind": "photo",
+      "tone": "steel",
+      "position": "center 42%"
+    },
+    {
+      "id": 17,
+      "title": "Colt Series 70",
+      "subtitle": "Классика вестерна",
+      "src": "assets/hero-v11-colt.webp",
+      "kind": "photo",
+      "tone": "steel",
+      "position": "center 42%"
+    },
+    {
+      "id": 30,
+      "title": "Chris Costa M&P9",
+      "subtitle": "Коллекционная версия ATEi",
+      "src": "assets/hero-v11-costa.webp",
+      "kind": "photo",
+      "tone": "steel",
+      "position": "center 42%"
+    }
+  ],
+  "knives": [
+    {
+      "id": 2,
+      "title": "Дага Кирилла Тундры",
+      "subtitle": "Авторская работа и ажурная гарда",
+      "src": "assets/hero-v11-daga.webp",
+      "kind": "photo",
+      "tone": "bronze",
+      "position": "center 42%"
+    },
+    {
+      "id": 38,
+      "title": "Microtech Bounty Hunter",
+      "subtitle": "Фактура и цвет",
+      "src": "assets/hero-v11-microtech.webp",
+      "kind": "photo",
+      "tone": "bronze",
+      "position": "center 42%"
+    },
+    {
+      "id": 1,
+      "title": "Боуи Кирилла Тундры",
+      "subtitle": "Авторский клинок",
+      "src": "assets/hero-v11-bowie.webp",
+      "kind": "photo",
+      "tone": "bronze",
+      "position": "center 42%"
+    },
+    {
+      "id": 41,
+      "title": "Leatherman Charge Plus",
+      "subtitle": "G10 Orange",
+      "src": "assets/hero-v11-leatherman.webp",
+      "kind": "photo",
+      "tone": "bronze",
+      "position": "center 42%"
+    }
+  ]
 };
 const featured=$('#featured'), featuredStage=$('#featured-stage'), featuredDots=$('#featured-dots');
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
