@@ -52,7 +52,7 @@ function componentsSection(x,inline=false){
   return `<details class="components${inline?' inline-components':''}"><summary>Детализация</summary><div class="component-groups">${x.components.map(group=>`<section class="component-group"><h3>${esc(group.category)}</h3><ul>${group.items.map(item=>`<li>${componentName(item)}<small class="component-status ${item.status==='planned'?'planned':''}">${item.status==='planned'?'В планах':'Куплено'}</small></li>`).join('')}</ul></section>`).join('')}</div></details>`;
 }
 function archiveSection(x){const photos=x.archivedGallery||[];return photos.length?`<details class="originals"><summary>Исходные фотографии и дополнительные ракурсы</summary><div class="original-grid">${photos.map(p=>`<figure><a href="${esc(p.src)}" target="_blank" rel="noopener" title="Открыть фотографию"><img loading="lazy" src="${esc(p.src)}" alt="${esc(x.title)}"></a>${p.caption?`<figcaption>${esc(p.caption)}</figcaption>`:''}</figure>`).join('')}</div></details>`:''}
-function showDetail(){const x=detailItem,ss=slides(x),s=ss[photoIndex];$('#detail-content').innerHTML=`<div class="detail-photo" ${viewAttrs(s)}>${img(x,s,'id="large-photo"')}${buttons(ss.length)}</div><div class="thumbs">${ss.map((p,i)=>`<button class="${i===photoIndex?'active':''}" ${viewAttrs(p)} data-photo="${i}" aria-label="Изображение ${i+1}" aria-pressed="${i===photoIndex}">${img(x,p,'loading="lazy"')}</button>`).join('')}</div>${ss.length>1||s.caption?`<p class="gallery-caption">${ss.length>1?(photoIndex+1)+' / '+ss.length+(s.caption?' · ':''):''}${s.caption?esc(s.caption):''}</p>`:''}<div class="detail-copy"><div class="meta"><span>${state.tab==='airsoft'?'№ '+x.id+' · ':''}${esc(x.category)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h2 id="detail-title">${esc(x.title)}</h2>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}${componentsSection(x)}${archiveSection(x)}</div>`}
+function showDetail(){const x=detailItem,ss=slides(x),s=ss[photoIndex];$('#detail-content').innerHTML=`<div class="detail-photo" ${viewAttrs(s)}>${img(x,s,'id="large-photo"')}${buttons(ss.length)}</div><div class="thumbs">${ss.map((p,i)=>`<button class="${i===photoIndex?'active':''}" ${viewAttrs(p)} data-photo="${i}" aria-label="Изображение ${i+1}" aria-pressed="${i===photoIndex}">${img(x,p,'loading="lazy"')}</button>`).join('')}</div>${ss.length>1||s.caption?`<p class="gallery-caption">${ss.length>1?(photoIndex+1)+' / '+ss.length+(s.caption?' · ':''):''}${s.caption?esc(s.caption):''}${s.licenseUrl&&s.source?` · <a href="${esc(s.source)}" target="_blank" rel="noopener">Источник фото</a> · <a href="${esc(s.licenseUrl)}" target="_blank" rel="noopener">Лицензия</a>`:''}</p>`:''}<div class="detail-copy"><div class="meta"><span>${state.tab==='airsoft'?'№ '+x.id+' · ':''}${esc(x.category)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h2 id="detail-title">${esc(x.title)}</h2>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}${componentsSection(x)}${archiveSection(x)}</div>`}
 function step(n){if(!detailItem)return;photoIndex=(photoIndex+n+slides(detailItem).length)%slides(detailItem).length;showDetail()}
 document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>changeTab(b.dataset.tab)));
 document.querySelectorAll('[data-home]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();changeTab('airsoft')}));
@@ -79,37 +79,45 @@ const featuredData={
       "id": 20,
       "title": "M4 URGI",
       "subtitle": "Возвращение в страйкбол",
-      "src": "assets/hero-v11-urgi.webp",
-      "kind": "photo",
+      "src": "assets/hero-v13-urgi.webp",
+      "kind": "art-panorama",
       "tone": "steel",
-      "position": "center 37%"
+      "position": "center 60%",
+      "zoom": "100%",
+      "artwork": true
     },
     {
       "id": 23,
       "title": "Glock 17 Gen5 MOS",
       "subtitle": "Midnight Bronze",
-      "src": "assets/hero-v11-glock.webp",
-      "kind": "photo",
+      "src": "assets/hero-v13-glock.webp",
+      "kind": "art-full",
       "tone": "steel",
-      "position": "center 37%"
+      "position": "center 49%",
+      "zoom": "143%",
+      "artwork": true
     },
     {
       "id": 17,
       "title": "Colt Series 70",
       "subtitle": "Классика вестерна",
-      "src": "assets/hero-v11-colt.webp",
-      "kind": "photo",
+      "src": "assets/hero-v13-colt.webp",
+      "kind": "art-full",
       "tone": "steel",
-      "position": "center 37%"
+      "position": "center 50%",
+      "zoom": "175%",
+      "artwork": true
     },
     {
       "id": 30,
       "title": "Chris Costa M&P9",
       "subtitle": "Коллекционная версия ATEi",
-      "src": "assets/hero-v11-costa.webp",
-      "kind": "photo",
+      "src": "assets/hero-v13-costa.webp",
+      "kind": "art-full",
       "tone": "steel",
-      "position": "center 37%"
+      "position": "center 52%",
+      "zoom": "125%",
+      "artwork": true
     }
   ],
   "knives": [
@@ -117,37 +125,59 @@ const featuredData={
       "id": 2,
       "title": "Дага Кирилла Тундры",
       "subtitle": "Авторская работа и ажурная гарда",
-      "src": "assets/hero-v12-daga.webp",
-      "kind": "photo",
+      "src": "assets/hero-v13-daga.webp",
+      "kind": "art-full",
       "tone": "bronze",
-      "position": "center 37%"
+      "position": "center 50%",
+      "zoom": "112%",
+      "artwork": true
     },
     {
       "id": 38,
       "title": "Microtech Bounty Hunter",
       "subtitle": "Фактура и цвет",
-      "src": "assets/hero-v11-microtech.webp",
-      "kind": "photo",
+      "src": "assets/hero-v13-microtech.webp",
+      "kind": "art-full",
       "tone": "bronze",
-      "position": "center 37%"
+      "position": "center 50%",
+      "zoom": "158%",
+      "artwork": true
     },
     {
       "id": 1,
       "title": "Боуи Кирилла Тундры",
       "subtitle": "Авторский клинок",
-      "src": "assets/hero-v11-bowie.webp",
-      "kind": "photo",
+      "src": "assets/hero-v13-bowie.webp",
+      "kind": "art-panorama",
       "tone": "bronze",
-      "position": "center 37%"
+      "position": "center 50%",
+      "zoom": "100%",
+      "artwork": true
     },
     {
       "id": 41,
       "title": "Leatherman Charge Plus",
       "subtitle": "G10 Orange",
-      "src": "assets/hero-v11-leatherman.webp",
-      "kind": "photo",
+      "src": "assets/hero-v13-leatherman.webp",
+      "kind": "art-full",
       "tone": "bronze",
-      "position": "center 37%"
+      "position": "center 48%",
+      "zoom": "118%",
+      "artwork": true
+    },
+    {
+      "id": 44,
+      "title": "Buck 110",
+      "subtitle": "Фото модели · James Case, CC BY 2.0",
+      "src": "assets/hero-v13-buck.webp",
+      "kind": "art-full",
+      "tone": "bronze",
+      "position": "center 50%",
+      "zoom": "120%",
+      "externalCredit": "James Case",
+      "source": "https://commons.wikimedia.org/wiki/File:Buck_110_Folding_Hunter_%284968877927%29.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "license": "CC BY 2.0"
     }
   ]
 };
@@ -167,9 +197,10 @@ function showFeatured(i){
  featured.dataset.tone=p.tone;featured.dataset.kind=p.kind;
  const previous=featuredStage.querySelector('.feature-slide');
  const frame=document.createElement('div');frame.className='feature-slide';
- frame.innerHTML=`<button type="button" class="feature-image-wrap" data-art="${p.kind}" data-feature-detail="${p.id}" aria-label="Открыть карточку: ${esc(p.title)}"><span class="feature-backdrop" style="background-image:url('${esc(p.src)}')"></span><img src="${esc(p.src)}" alt="${esc(p.title)}" style="object-position:${esc(p.position||'center')}" draggable="false"><span class="feature-scrim" aria-hidden="true"></span><span class="feature-caption"><strong>${esc(p.title)}</strong><span>${esc(p.subtitle)}</span></span></button>`;
+ frame.innerHTML=`<button type="button" class="feature-image-wrap" data-art="${p.kind}" style="--art-zoom:${esc(p.zoom||'100%')}" data-feature-detail="${p.id}" aria-label="Открыть карточку: ${esc(p.title)}"><span class="feature-backdrop" style="background-image:url('${esc(p.src)}')"></span><img src="${esc(p.src)}" alt="${esc(p.title)}" style="object-position:${esc(p.position||'center')}" draggable="false"><span class="feature-scrim" aria-hidden="true"></span><span class="feature-caption"><strong>${esc(p.title)}</strong><span>${esc(p.subtitle)}</span></span></button>`;
  if(previous){previous.inert=true;previous.classList.add('feature-out');setTimeout(()=>previous.remove(),380)}
  featuredStage.append(frame);
+ if(p.source&&p.licenseUrl){const credit=document.createElement('div');credit.className='feature-credit';credit.innerHTML=`<a target="_blank" rel="noopener" href="${esc(p.source)}">Фото: ${esc(p.externalCredit)}</a> · <a target="_blank" rel="noopener" href="${esc(p.licenseUrl)}">${esc(p.license)}</a>`;frame.append(credit);}
  requestAnimationFrame(()=>frame.classList.add('feature-in'));
  featuredDots.querySelectorAll('button').forEach((b,j)=>{b.classList.toggle('active',j===featuredIndex);b.setAttribute('aria-pressed',String(j===featuredIndex))});
  // Preload the next photo so auto-advance never reveals an empty frame.

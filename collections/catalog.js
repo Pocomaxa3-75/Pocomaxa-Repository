@@ -775,7 +775,7 @@ window.CATALOG = {
               "name": "Камера hop-up Action Army AAP-01 с регулировочным колесом (12092)",
               "status": "owned",
               "links": [
-                      "https://www.ebay.com/itm/266699859664",
+                "https://www.ebay.com/itm/266699859664",
                 "https://www.skirmshop.co.uk/aap01-wheel-adjustable-hop-up-chamber.html"
               ]
             },
@@ -3062,6 +3062,16 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
+          "src": "assets/gallery-v13-police.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Справочное фото модели, не личный экземпляр. Фото: VSchagow · CC BY-SA 4.0 (изменён только размер и формат).",
+          "credit": "VSchagow",
+          "source": "https://commons.wikimedia.org/wiki/File:Spyderco_Police_diagonal_rechts_2016.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "license": "CC BY-SA 4.0"
+        },
+        {
           "src": "assets/web-k-16-08.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -4099,6 +4109,16 @@ window.CATALOG = {
       ],
       "note": "",
       "gallery": [
+        {
+          "src": "assets/gallery-v13-buck.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Справочное фото модели, не личный экземпляр. Фото: James Case · CC BY 2.0 (изменён только размер и формат).",
+          "credit": "James Case",
+          "source": "https://commons.wikimedia.org/wiki/File:Buck_110_Folding_Hunter_%2833685498063%29.jpg",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "license": "CC BY 2.0"
+        },
         {
           "src": "assets/web-k-44-06.webp",
           "kind": "web",

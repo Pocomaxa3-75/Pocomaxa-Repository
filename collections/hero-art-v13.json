@@ -1,0 +1,127 @@
+{
+  "version": 13,
+  "entries": [
+    {
+      "tab": "airsoft",
+      "id": 20,
+      "staged": "assets/hero-v13-urgi.webp",
+      "imagegenOriginal": "exec-d2f2e148-d1e4-472c-bb5e-6b7d6d026623.png",
+      "sourcePhotographs": [
+        "assets/v5-personal-urgi-project.webp",
+        "assets/clean-air-20.webp"
+      ],
+      "userApproved": true,
+      "type": "artistic visualization, not documentary photograph"
+    },
+    {
+      "tab": "airsoft",
+      "id": 23,
+      "staged": "assets/hero-v13-glock.webp",
+      "imagegenOriginal": "exec-e3ec834a-321d-4228-8352-cea48c3057a1.png",
+      "sourcePhotographs": [
+        "assets/v5-personal-glock-right.webp",
+        "assets/v5-personal-glock-holster.webp"
+      ],
+      "userApproved": true,
+      "type": "artistic visualization, not documentary photograph"
+    },
+    {
+      "tab": "airsoft",
+      "id": 17,
+      "staged": "assets/hero-v13-colt.webp",
+      "imagegenOriginal": "exec-f41d3136-0c7b-44f6-924d-580a49cde63e.png",
+      "sourcePhotographs": [
+        "assets/v5-personal-colt-detail.webp",
+        "assets/v5-personal-colt-western.webp"
+      ],
+      "userApproved": true,
+      "type": "artistic visualization, not documentary photograph"
+    },
+    {
+      "tab": "airsoft",
+      "id": 30,
+      "staged": "assets/hero-v13-costa.webp",
+      "imagegenOriginal": "exec-2945d4f6-db9e-4cca-8c9e-58327546d3bf.png",
+      "sourcePhotographs": [
+        "assets/v4-a-30-02.webp",
+        "assets/v5-personal-costa-right.webp"
+      ],
+      "userApproved": false,
+      "type": "artistic visualization, not documentary photograph"
+    },
+    {
+      "tab": "knives",
+      "id": 2,
+      "staged": "assets/hero-v13-daga.webp",
+      "imagegenOriginal": "exec-1b4a9ea9-d96b-49f0-ac2f-73b1697294bf.png",
+      "sourcePhotographs": [
+        "assets/v5-personal-daga-set.webp"
+      ],
+      "userApproved": false,
+      "type": "artistic visualization, not documentary photograph"
+    },
+    {
+      "tab": "knives",
+      "id": 38,
+      "staged": "assets/hero-v13-microtech.webp",
+      "imagegenOriginal": "exec-7cee6223-7fc4-49b2-b011-0da0b25a952f.png",
+      "sourcePhotographs": [
+        "assets/knife-370.webp"
+      ],
+      "userApproved": true,
+      "type": "artistic visualization, not documentary photograph"
+    },
+    {
+      "tab": "knives",
+      "id": 1,
+      "staged": "assets/hero-v13-bowie.webp",
+      "imagegenOriginal": "exec-4a32ddbf-73ae-4927-9246-2c7496e97402.png",
+      "sourcePhotographs": [
+        "assets/knife-19.webp"
+      ],
+      "userApproved": true,
+      "type": "artistic visualization, not documentary photograph"
+    },
+    {
+      "tab": "knives",
+      "id": 41,
+      "staged": "assets/hero-v13-leatherman.webp",
+      "imagegenOriginal": "exec-4a9a0da4-b5d7-4112-8995-2a017178b7c2.png",
+      "sourcePhotographs": [
+        "assets/web-k-41-03.webp"
+      ],
+      "userApproved": true,
+      "type": "artistic visualization, not documentary photograph"
+    },
+    {
+      "file": "Buck 110 Folding Hunter (4968877927).jpg",
+      "dest": "assets/hero-v13-buck.webp",
+      "id": 44,
+      "credit": "James Case",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "role": "showcase",
+      "source": "https://commons.wikimedia.org/wiki/File:Buck_110_Folding_Hunter_%284968877927%29.jpg"
+    },
+    {
+      "file": "Buck 110 Folding Hunter (33685498063).jpg",
+      "dest": "assets/gallery-v13-buck.webp",
+      "id": 44,
+      "credit": "James Case",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "role": "gallery",
+      "source": "https://commons.wikimedia.org/wiki/File:Buck_110_Folding_Hunter_%2833685498063%29.jpg"
+    },
+    {
+      "file": "Spyderco Police diagonal rechts 2016.jpg",
+      "dest": "assets/gallery-v13-police.webp",
+      "id": 16,
+      "credit": "VSchagow",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "role": "gallery",
+      "source": "https://commons.wikimedia.org/wiki/File:Spyderco_Police_diagonal_rechts_2016.jpg"
+    }
+  ]
+}
