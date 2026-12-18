@@ -432,7 +432,8 @@ window.CATALOG = {
           "src": "assets/clean-air-13.webp",
           "kind": "edited",
           "tag": "Моя сборка · ИИ",
-          "caption": "Студийная версия фото из архива: фон обработан ИИ. Мелкие детали могут отличаться; оригинал сохранён."
+          "caption": "Студийная версия фото из архива: фон обработан ИИ. Мелкие детали могут отличаться; оригинал сохранён.",
+          "lift": 1.06
         },
         {
           "src": "assets/web-a-13-04.webp",
@@ -467,7 +468,8 @@ window.CATALOG = {
           "src": "assets/clean-air-14.webp",
           "kind": "edited",
           "tag": "Моя сборка · ИИ",
-          "caption": "Студийная версия фото из архива: фон обработан ИИ. Мелкие детали могут отличаться; оригинал сохранён."
+          "caption": "Студийная версия фото из архива: фон обработан ИИ. Мелкие детали могут отличаться; оригинал сохранён.",
+          "lift": 1.06
         }
       ]
     },
@@ -591,7 +593,8 @@ window.CATALOG = {
           "src": "assets/clean-air-18.webp",
           "kind": "edited",
           "tag": "Моя сборка · ИИ",
-          "caption": "Студийная версия фото из архива: фон обработан ИИ. Мелкие детали могут отличаться; оригинал сохранён."
+          "caption": "Студийная версия фото из архива: фон обработан ИИ. Мелкие детали могут отличаться; оригинал сохранён.",
+          "lift": 1.06
         }
       ]
     },
@@ -610,7 +613,174 @@ window.CATALOG = {
           "src": "assets/clean-air-19.webp",
           "kind": "edited",
           "tag": "Моя сборка · ИИ",
-          "caption": "Студийная версия фото из архива: фон обработан ИИ. Мелкие детали могут отличаться; оригинал сохранён."
+          "caption": "Студийная версия фото из архива: фон обработан ИИ. Мелкие детали могут отличаться; оригинал сохранён.",
+          "lift": 1.06
+        }
+      ],
+      "components": [
+        {
+          "category": "Базовая реплика",
+          "items": [
+            {
+              "name": "Пистолет ACTION ARMY AAP01 ASSASSIN GBB TAN (AAP01-TAN)",
+              "status": "owned"
+            }
+          ]
+        },
+        {
+          "category": "Внешние детали",
+          "items": [
+            {
+              "name": "AiRReX Custom-B Алюминиевый верхний ресивер с ЧПУ, овальный комплект для Action Army AAP-01, серебристый",
+              "status": "owned"
+            },
+            {
+              "name": "COVERT AAP-01 CNC ALU-T6 UPPER RECEIVER BODY BUILDER",
+              "status": "planned"
+            },
+            {
+              "name": "CTM 14568 AAP-01 Pistol Grip",
+              "status": "planned"
+            },
+            {
+              "name": "CTM FUKU-2 AAP-01 RMR Mount - CNC Aluminum",
+              "status": "owned"
+            },
+            {
+              "name": "Action Army AAP-01 & AAP-01C CNC Charging Handle Type 1 - Black",
+              "status": "owned"
+            }
+          ]
+        },
+        {
+          "category": "Страйкбольные внутренние компоненты",
+          "items": [
+            {
+              "name": "Action Army 12092 AAP01 Wheel Adjustable Hop-Up Chamber",
+              "status": "owned"
+            },
+            {
+              "name": "Maple Leaf 12430 131mm Crazy Jet Inner Barrel for AAC AAP-01",
+              "status": "planned"
+            },
+            {
+              "name": "STALKER CNC Aluminium Panthera Fat concave Nub (AAP01, Kraken, MWS, AEG)",
+              "status": "planned"
+            },
+            {
+              "name": "Modify X-Range Hop Up Bucking for GBB/ VSR-10 (55°)",
+              "status": "planned"
+            },
+            {
+              "name": "COWCOW 12906 AAP01 Ultra Lightweight Blowback Unit - Silver CCT-AAP01-016",
+              "status": "planned"
+            },
+            {
+              "name": "COWCOW AAP01 ALUMINIUM GUIDE ROD",
+              "status": "planned"
+            },
+            {
+              "name": "COWCOW COWCOW 13607 AAP01 Aluminum Nozzle Block",
+              "status": "planned"
+            },
+            {
+              "name": "COWCOW 12895 AAP01 Enhance Plastic Nozzle Set CCT-AAP01-003",
+              "status": "planned"
+            },
+            {
+              "name": "STALKER AAP01 Ultimate Spring Set (8pcs)",
+              "status": "planned"
+            },
+            {
+              "name": "CTM AAP-01 7075 Advanced Bolt Lite",
+              "status": "owned"
+            },
+            {
+              "name": "CTM AAP-01/C CNC Aluminium Guide Rod",
+              "status": "owned"
+            },
+            {
+              "name": "CTM AAP-01/C 6061 CNC Nozzle Block",
+              "status": "owned"
+            },
+            {
+              "name": "COWCOW 12911 AAP01 SS Hammer Housing CCT-AAP01-025",
+              "status": "planned"
+            },
+            {
+              "name": "COWCOW AAP01 SS HAMMER SET CCT-AAP01-001",
+              "status": "planned"
+            },
+            {
+              "name": "CTM AAP-01/C Stainless Steel Hammer Set + Fire Pin Lock",
+              "status": "owned"
+            },
+            {
+              "name": "Action Army AAP-01 Trigger Unit",
+              "status": "planned"
+            },
+            {
+              "name": "COWCOW 13468 AAP01 Steel Trigger Lever",
+              "status": "planned"
+            },
+            {
+              "name": "COWCOW AAP01 Aluminum Enhanced Trigger Housing",
+              "status": "planned"
+            },
+            {
+              "name": "Action Army 11823 U01-023-1 AAP01 Adjustable trigger-BK",
+              "status": "planned"
+            },
+            {
+              "name": "CTMA 200% Performance Recoil & Air Nozzle Springs For AAP-01 / AAP-01C",
+              "status": "owned"
+            },
+            {
+              "name": "CTMA 160% Non-Linear Performance Recoil Spring For AAP-01 / AAP-01C",
+              "status": "owned"
+            },
+            {
+              "name": "COWCOW AAP01 Hammer Spring Set CCT-AAP01-045",
+              "status": "planned"
+            },
+            {
+              "name": "COWCOW 14368 AAP01 S.S. Pin Set",
+              "status": "planned"
+            },
+            {
+              "name": "COWCOW AAP01 ALUMINUM UPPER LOCK",
+              "status": "planned"
+            },
+            {
+              "name": "Action Army AAP-01 Safety SWITCH",
+              "status": "planned"
+            },
+            {
+              "name": "STALKER AAP-01 Marine Grade Stainless Steel Screw Set (This set contains high grade A4 stainless steel upgrade screws for the AAP-01 upper receiver and internals)",
+              "status": "planned"
+            },
+            {
+              "name": "Keystone Capa Customs - AAP-01 Screw Replacement Kit",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "category": "Магазины и аксессуары",
+          "items": [
+            {
+              "name": "CTM 14556 AAP-Holster BK",
+              "status": "planned"
+            },
+            {
+              "name": "WE 11800 GAS LONG magazine for Glock 17/18c",
+              "status": "planned"
+            },
+            {
+              "name": "Vector Optics Frenzy Red Dot Pistol Sight Waterproof 1X22X26 MOS FDE SCRD-58",
+              "status": "planned"
+            }
+          ]
         }
       ]
     },
@@ -630,7 +800,8 @@ window.CATALOG = {
           "src": "assets/clean-air-20.webp",
           "kind": "edited",
           "tag": "Моя сборка · ИИ",
-          "caption": "Студийная версия фото из архива: фон обработан ИИ. Мелкие детали могут отличаться; оригинал сохранён."
+          "caption": "Студийная версия фото из архива: фон обработан ИИ. Мелкие детали могут отличаться; оригинал сохранён.",
+          "lift": 1.06
         },
         {
           "src": "assets/web-a-20-03.webp",
@@ -661,6 +832,157 @@ window.CATALOG = {
           "kind": "source",
           "tag": "Оригинал",
           "caption": "Необработанное изображение из исходного каталога."
+        }
+      ],
+      "components": [
+        {
+          "category": "Базовая реплика",
+          "items": [
+            {
+              "name": "GHK 10694 URG-I 14.5 Inch , 6mm GBBR (Colt Licensed) V3",
+              "status": "owned"
+            }
+          ]
+        },
+        {
+          "category": "Внешние компоненты",
+          "items": [
+            {
+              "name": "Magpul MOE SL Carbine Stock - FDE",
+              "status": "owned"
+            },
+            {
+              "name": "BCM Jack Carr Mod 4 Pistol Grip - FDE",
+              "status": "owned"
+            },
+            {
+              "name": "Bravo Company Vertical Grip Mod 3 - FDE",
+              "status": "owned"
+            },
+            {
+              "name": "BCM MCMR 5.5\" Rail Panel Kit - MLOK Compatible - 5 pack Flat Dark Earth",
+              "status": "owned"
+            },
+            {
+              "name": "Magpul QD Sling Swivel",
+              "status": "owned"
+            },
+            {
+              "name": "Sig Sauer ультралёгкий алюминиевый глушитель DE (127г)",
+              "status": "owned"
+            }
+          ]
+        },
+        {
+          "category": "Оптика и аксессуары",
+          "items": [
+            {
+              "name": "SIG SAUER TANGO 6T FFP",
+              "status": "owned"
+            },
+            {
+              "name": "Nightforce Ultra 30mm - Высота 1.93\" (4,9см)",
+              "status": "owned"
+            },
+            {
+              "name": "OLIGHT Odin S",
+              "status": "owned"
+            },
+            {
+              "name": "WarBull 2 Point Rifle Sling",
+              "status": "owned"
+            },
+            {
+              "name": "Eshooter Flare M BT + центрирующий корпус",
+              "status": "owned"
+            }
+          ]
+        },
+        {
+          "category": "Страйкбольные внутренние компоненты и ЗИП",
+          "items": [
+            {
+              "name": "UNICORN 15078 430mm Nitroflon Coating 6.03MM",
+              "status": "owned"
+            },
+            {
+              "name": "Maple Leaf 8214 MR 70 degree Hop Up Bucking for Marui",
+              "status": "owned"
+            },
+            {
+              "name": "Maple Leaf 8214 MR 60 degree Hop Up Bucking for Marui",
+              "status": "owned"
+            },
+            {
+              "name": "Maple Leaf 8214 MR 50 degree Hop Up Bucking for Marui",
+              "status": "owned"
+            },
+            {
+              "name": "4UAD 18446 \"4UANTUM Magnus Pro\" AR TDC HOP-UP Chamber Set",
+              "status": "owned"
+            },
+            {
+              "name": "Стальная педалька для механ G&G",
+              "status": "planned"
+            },
+            {
+              "name": "GHK M4 V3 KIT For GHK M4 GBB (V3 original part / V2 Upgrade Kit)",
+              "status": "owned"
+            },
+            {
+              "name": "SAMOON NPAS Nozzle for GHK (M4 V3)",
+              "status": "owned"
+            },
+            {
+              "name": "M4 Steel Chamber Base for GHK M4",
+              "status": "owned"
+            },
+            {
+              "name": "RA-TECH Magic Pin for GHK M4",
+              "status": "owned"
+            },
+            {
+              "name": "Кольца для фиксации ствола внутри цевья",
+              "status": "owned"
+            }
+          ]
+        },
+        {
+          "category": "Пневматическая система и магазины",
+          "items": [
+            {
+              "name": "Conversion to ABBR",
+              "status": "owned"
+            },
+            {
+              "name": "Доработка магазинов G&G G2",
+              "status": "owned"
+            },
+            {
+              "name": "Линия: прямая и витая",
+              "status": "owned"
+            },
+            {
+              "name": "Регулятор давления I.C.A.R-2 с головой On-Off",
+              "status": "owned"
+            },
+            {
+              "name": "Магазин механический G&G для M4/M16 G2, 90 шаров, Black (G-08-148)",
+              "status": "owned"
+            },
+            {
+              "name": "Транспортный баллон ВВД",
+              "status": "owned"
+            },
+            {
+              "name": "Баллон PowAir ULTIMATE SERIES 1,7 л / 98 куб. см",
+              "status": "owned"
+            },
+            {
+              "name": "Регулятор высокого давления Powair MaxReg с ASA на 360 градусов и двухпозиционным клапаном (300 бар / 4500 фунтов на кв. дюйм)",
+              "status": "owned"
+            }
+          ]
         }
       ]
     },
@@ -743,13 +1065,14 @@ window.CATALOG = {
       "photos": [
         "assets/air-142.webp"
       ],
-      "note": "Индивидуальная покраска Cerakote в бронзовом цвете выполнена Дмитрием из Tactical Colors (Москва).",
+      "note": "Индивидуальная покраска Cerakote в бронзовом цвете выполнена Дмитрием из Tactical Colors (Москва). Покрытие — Cerakote Midnight Bronze (H-294).",
       "gallery": [
         {
           "src": "assets/clean-air-23.webp",
           "kind": "edited",
           "tag": "Моя сборка · ИИ",
-          "caption": "Студийная версия фото из архива: фон обработан ИИ. Мелкие детали могут отличаться; оригинал сохранён."
+          "caption": "Студийная версия фото из архива: фон обработан ИИ. Мелкие детали могут отличаться; оригинал сохранён.",
+          "lift": 1.06
         },
         {
           "src": "assets/web-a-23-03.webp",
@@ -780,6 +1103,77 @@ window.CATALOG = {
           "kind": "source",
           "tag": "Оригинал",
           "caption": "Необработанное изображение из исходного каталога."
+        }
+      ],
+      "components": [
+        {
+          "category": "Базовая реплика",
+          "items": [
+            {
+              "name": "Umarex Glock 17 Gen 5 MOS GBB Airsoft Pistol (GHK) - Cerakote Aluminum Version UMX-26475",
+              "status": "owned"
+            }
+          ]
+        },
+        {
+          "category": "Внешние компоненты и кастомизация",
+          "items": [
+            {
+              "name": "BFA Steel Slide & Outer Barrel for GHK G17 Gen5 MOS GBB Airsoft",
+              "status": "owned"
+            },
+            {
+              "name": "GHK MOS Reflex Sight Adapter Set for Umarex / GHK Glock MOS Model (Glock 17 Gen 5 MOS)",
+              "status": "owned"
+            }
+          ]
+        },
+        {
+          "category": "Страйкбольные внутренние компоненты",
+          "items": [
+            {
+              "name": "4UANTUM Umarex / GHK Glock 17 Gen 5 MOS GBB Magnus Pro Precision TDC Hop Up Chamber",
+              "status": "owned"
+            },
+            {
+              "name": "4UANTUM Trigger for Glock GBB",
+              "status": "owned"
+            },
+            {
+              "name": "BFA Steel Recoil Spring Guide Set for GHK G17 Gen5 MOS GBB Airsoft",
+              "status": "owned"
+            }
+          ]
+        },
+        {
+          "category": "Магазины и аксессуары",
+          "items": [
+            {
+              "name": "Umarex Glock 17 Gen 5 Gas Magazine (20 rounds, by GHK)",
+              "status": "owned"
+            },
+            {
+              "name": "Vector Optics Frenzy Red Dot Pistol Sight Waterproof 1X22X26 AUT FDE SCRD-59",
+              "status": "owned"
+            },
+            {
+              "name": "ACETECH Blaster Tracer Unit",
+              "status": "owned"
+            },
+            {
+              "name": "OLIGHT PL-3R Valkyrie TAN",
+              "status": "owned"
+            }
+          ]
+        },
+        {
+          "category": "Отделка",
+          "items": [
+            {
+              "name": "Cerakote Midnight Bronze (H-294), Tactical Colors",
+              "status": "owned"
+            }
+          ]
         }
       ]
     },
@@ -815,6 +1209,108 @@ window.CATALOG = {
           "kind": "source",
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
+        }
+      ],
+      "components": [
+        {
+          "category": "Базовая реплика и внешние детали",
+          "items": [
+            {
+              "name": "EMG Licensed CNC Steel Staccato C ( RMR Version ) Slide + Aluminum Frame Kit For Marui TM Hi-Capa GBBP Series",
+              "status": "owned"
+            },
+            {
+              "name": "Revanchist Stainless Steel Standard Division Magwell for Hi-Capa Plastic/Polymer Grip",
+              "status": "owned"
+            },
+            {
+              "name": "EMG Staccato Licensed 2011 Pistol Grip for Hi Capa GBB Airsoft Pistol (Master Style)",
+              "status": "planned"
+            },
+            {
+              "name": "Kizuna Works Compensator for Basilisk BSK43 Airsoft Hi-Capa",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "category": "Кастомизация",
+          "items": [
+            {
+              "name": "\"покраска церакотом: - слайд и рама в topo black multicam, - ствол серебристый матовый - мелочь - черный\" Фрезеровка отверстий на слайде Гравировка 3d ranger Bn",
+              "status": "owned"
+            },
+            {
+              "name": "Покраска в черный церакот компенсатора, спускового крючка и фурнитуры",
+              "status": "planned"
+            },
+            {
+              "name": "Работа: Сборка и Отладка пистолета",
+              "status": "planned"
+            },
+            {
+              "name": "Работа: монтаж компенсатора (+изготовление адаптора)",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "category": "Страйкбольные внутренние компоненты",
+          "items": [
+            {
+              "name": "SAVIA Staccato Loading Nozzle Kit for EMG / SAVIA Staccato C2 / XC GBBP ( Replacement #ACC10 )",
+              "status": "owned"
+            },
+            {
+              "name": "SAVIA Staccato Loading Nozzle Kit for EMG / SAVIA Staccato C2 / XC GBBP ( Replacement #ACC10 )",
+              "status": "planned"
+            },
+            {
+              "name": "Nine Ball Enhanced Rubber Gaskets For Hi-Capa Series - PURPLE",
+              "status": "planned"
+            },
+            {
+              "name": "Nine Ball Inner Barrel for Tokyo Marui GBB Pistols (Model: Hi-CAPA 5.1 / 112.5mm / 6.00mm)",
+              "status": "planned"
+            },
+            {
+              "name": "Резинка Decepticon Maple Leaf Жесткость 60",
+              "status": "owned"
+            },
+            {
+              "name": "Резинка Decepticon Maple Leaf Жесткость 50",
+              "status": "owned"
+            }
+          ]
+        },
+        {
+          "category": "Магазины и аксессуары",
+          "items": [
+            {
+              "name": "Пятки для хай-капа VelCustom",
+              "status": "planned"
+            },
+            {
+              "name": "Tokyo Marui 6410 Hi-Capa 5.1 Magazine BLACK",
+              "status": "owned"
+            },
+            {
+              "name": "Облегчённый корпус магазина Guarder для Hi-CAPA 5.1 STI BK TM (CAPA-54(C))",
+              "status": "owned"
+            },
+            {
+              "name": "Scrd-76 Коллиматор Vector frenzy-X 1x24x29 6MOA",
+              "status": "owned"
+            },
+            {
+              "name": "Olight PL-3R Valkyrie",
+              "status": "planned"
+            },
+            {
+              "name": "hagear holster for Staccato P, Right hand, Olight PL-3R",
+              "status": "owned"
+            }
+          ]
         }
       ]
     },
@@ -859,6 +1355,17 @@ window.CATALOG = {
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
         }
+      ],
+      "components": [
+        {
+          "category": "Комплект",
+          "items": [
+            {
+              "name": "Colt SAA Peacemaker 6 inch (King Arms) + 12 шеллов + модель револьвера от Denix",
+              "status": "owned"
+            }
+          ]
+        }
       ]
     },
     {
@@ -888,6 +1395,21 @@ window.CATALOG = {
           "credit": "knifecountryusa.com",
           "source": "https://www.knifecountryusa.com/store/product/120194.120223/denix-1115-double-barrel-coach-shotgun-with-antique-black-finish.html"
         }
+      ],
+      "components": [
+        {
+          "category": "Комплект",
+          "items": [
+            {
+              "name": "Двустволка Denix переделаная под страйкбольные шеллы",
+              "status": "owned"
+            },
+            {
+              "name": "Шеллы",
+              "status": "owned"
+            }
+          ]
+        }
       ]
     },
     {
@@ -914,6 +1436,85 @@ window.CATALOG = {
           "caption": "Деталь реплики GHK MK18 MOD1 V3.",
           "credit": "fortress-web.com",
           "source": "https://fortress-web.com/products/detail/18158"
+        }
+      ],
+      "components": [
+        {
+          "category": "Базовая реплика",
+          "items": [
+            {
+              "name": "GHK m4 Mk18",
+              "status": "owned"
+            }
+          ]
+        },
+        {
+          "category": "Внешние компоненты",
+          "items": [
+            {
+              "name": "Центрирующая вставка в глушитель",
+              "status": "owned"
+            },
+            {
+              "name": "Sig Sauer ультралёгкий алюминиевый глушитель DE (127г)",
+              "status": "owned"
+            },
+            {
+              "name": "NGAL Evolution gear",
+              "status": "owned"
+            }
+          ]
+        },
+        {
+          "category": "Оптика и аксессуары",
+          "items": [
+            {
+              "name": "Eshooter Flare M BT + центрирующий корпус",
+              "status": "owned"
+            },
+            {
+              "name": "HTi HT-C19 25мм тепловизионный прицел",
+              "status": "owned"
+            },
+            {
+              "name": "Комплект оригинальных доп. аккумуляторов",
+              "status": "owned"
+            },
+            {
+              "name": "Повышающая планка + килфлэш + неродные аккумуляторы",
+              "status": "owned"
+            }
+          ]
+        },
+        {
+          "category": "Страйкбольные внутренние компоненты",
+          "items": [
+            {
+              "name": "UNICORN 15078 370mm Nitroflon Coating 6.03MM",
+              "status": "owned"
+            },
+            {
+              "name": "4UAD \"4UANTUM Magnus Pro\" AR TDC HOP-UP Chamber Set",
+              "status": "owned"
+            },
+            {
+              "name": "Кольца для фиксации ствола внутри цевья",
+              "status": "owned"
+            },
+            {
+              "name": "M4 Steel Chamber Base for GHK M4",
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "category": "Пневматическая система",
+          "items": [
+            {
+              "name": "Перевод на ВВД аппера, отладка",
+              "status": "planned"
+            }
+          ]
         }
       ]
     },
@@ -977,6 +1578,30 @@ window.CATALOG = {
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
         }
+      ],
+      "components": [
+        {
+          "category": "Базовая реплика",
+          "items": [
+            {
+              "name": "Пистолет Army Armament Colt 1911 GBB L (AA-R31-L)",
+              "status": "owned"
+            }
+          ]
+        },
+        {
+          "category": "Магазины и кобура",
+          "items": [
+            {
+              "name": "Магазин газовый Army Armament для Colt 1911 MEU (AA-A-60)",
+              "status": "planned"
+            },
+            {
+              "name": "Пояс с кобурами + кобура для 1911",
+              "status": "owned"
+            }
+          ]
+        }
       ]
     },
     {
@@ -988,7 +1613,7 @@ window.CATALOG = {
       "photos": [
         "assets/air-179.webp"
       ],
-      "note": "Возвращение платформы M&P9 в коллекцию после продажи пластиковой версии Tokyo Marui. Особую коллекционную ценность представляют стальное исполнение, индивидуальные доработки и история боевого прототипа.",
+      "note": "Возвращение платформы M&P9 в коллекцию после продажи пластиковой версии Tokyo Marui. Особую коллекционную ценность представляют стальное исполнение, индивидуальные доработки и история боевого прототипа. В личном экземпляре использован стальной комплект деталей; в комплекте три магазина.",
       "gallery": [
         {
           "src": "assets/v4-a-30-02.webp",
@@ -1030,6 +1655,26 @@ window.CATALOG = {
           "credit": "RWA / Airsoft Surgeon",
           "source": "https://portal.rwa-group.com/gas-blow-back-pistols-airsoftsurgeon-airsoft-surgeon-costa-steel-4-25-inch-m-p9/"
         }
+      ],
+      "components": [
+        {
+          "category": "Базовая реплика и комплект",
+          "items": [
+            {
+              "name": "Cris Cista M&P9 ATEi 4.25 inch (RWC Airsoft Surgeon VFC) + 2 доп. магазина",
+              "status": "owned"
+            }
+          ]
+        },
+        {
+          "category": "Кастомизация",
+          "items": [
+            {
+              "name": "Стальное исполнение и маркировки ATEi / Chris Costa",
+              "status": "owned"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1065,6 +1710,25 @@ window.CATALOG = {
           "credit": "dkairsoft.com.br",
           "source": "https://www.dkairsoft.com.br/produtos/kingarms-gbb-saa-45-peacemaker-airsoft-revolver-silver/"
         }
+      ],
+      "components": [
+        {
+          "category": "Базовая реплика и комплектующие",
+          "items": [
+            {
+              "name": "Cybergun x Colt SAA .45 Peacemaker Gas Powered Airsoft Revolver - King Arms (Model: Cavalry Barrel / Silver)",
+              "status": "owned"
+            },
+            {
+              "name": "King Arms Grip Panel Set for SAA .45 Series Gas Airsoft Revolver (Color: Ivory)",
+              "status": "owned"
+            },
+            {
+              "name": "King Arms Spare Hammer Spring for SAA .45 Peacemaker Airsoft Revolver",
+              "status": "owned"
+            }
+          ]
+        }
       ]
     }
   ],
@@ -1099,7 +1763,7 @@ window.CATALOG = {
       "photos": [
         "assets/knife-20.webp"
       ],
-      "note": "",
+      "note": "Авторская дага, изготовленная Кириллом Тундрой. Сохранились фотографии работы мастера над ажурной гардой, гравировки клинка и готового экземпляра с ножнами.",
       "gallery": [
         {
           "src": "assets/clean-knife-02.webp",

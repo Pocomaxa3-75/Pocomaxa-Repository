@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f2f5f8">
+<meta name="theme-color" content="#101b30">
 <meta name="description" content="Личный иллюстрированный каталог ROS: страйкбольные реплики и ножи.">
 <title>ROS — коллекции</title>
-<link rel="stylesheet" href="style.css?v=4">
-<script defer src="catalog.js?v=4"></script><script defer src="app.js?v=4"></script>
+<link rel="stylesheet" href="style.css?v=5">
+<script defer src="catalog.js?v=5"></script><script defer src="app.js?v=5"></script>
 </head>
 <body>
 <header class="topbar">
@@ -17,6 +17,13 @@
   <div class="nav-total"><span id="hero-count">82</span> в архиве</div>
  </div>
 </header>
+<div class="scroll-dock" id="scroll-dock" aria-hidden="true" inert>
+ <div class="wrap scroll-inner">
+  <a class="wordmark" href="#airsoft" data-home>ROS<span>.</span></a>
+  <nav class="tabs dock-tabs" aria-label="Коллекции"><button data-tab="airsoft" class="tab active" aria-selected="true">Страйкбол</button><button data-tab="knives" class="tab" aria-selected="false">Ножи</button></nav>
+  <div class="status-tabs dock-status" aria-label="Статус"><button data-status="all" class="selected">Все</button><button data-status="owned">В коллекции</button><button data-status="other">Выбыло</button></div>
+ </div>
+</div>
 <main class="wrap">
  <section class="section-header">
   <div class="heading-copy"><h1 id="section-name"></h1><p id="section-caption"></p></div>
@@ -38,5 +45,6 @@
 <dialog id="detail" aria-labelledby="detail-title">
  <div class="dialog-inner"><button id="close" class="close" aria-label="Закрыть">×</button><div id="detail-content"></div></div>
 </dialog>
+<button id="to-top" class="to-top" aria-label="Вернуться наверх" title="Наверх" aria-hidden="true" tabindex="-1"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 14 6-6 6 6"/></svg></button>
 </body>
 </html>

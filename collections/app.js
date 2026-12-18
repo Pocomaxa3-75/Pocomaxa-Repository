@@ -14,17 +14,17 @@ function slides(x){
 }
 const at=(x,i)=>slides(x)[i]||slides(x)[0];
 const img=(x,s,extra='')=>`<img src="${esc(s.src)}" alt="${esc(x.title)}" ${extra} draggable="false">`;
-function viewAttrs(s){return `data-kind="${s.kind}" style="--origin:${s.origin||'center'}"`}
+function viewAttrs(s){return `data-kind="${s.kind}" data-cut="${s.cutout===true}" style="--origin:${s.origin||'center'};--bg-lift:${s.lift||1}"`}
 function buttons(n){return n>1?`<button class="gallery-nav prev" data-step="-1" aria-label="Предыдущее фото">‹</button><button class="gallery-nav next" data-step="1" aria-label="Следующее фото">›</button>`:''}
 function dots(n,i){return n>1?`<div class="gallery-dots" aria-label="Изображения">${Array.from({length:n},(_,j)=>`<button data-index="${j}" class="${i===j?'active':''}" aria-label="Изображение ${j+1}" aria-pressed="${i===j}"></button>`).join('')}</div>`:''}
 function galleryContents(x,i){const ss=slides(x),s=ss[i];return `<button class="photo" data-detail="${x.id}" ${viewAttrs(s)} aria-label="Открыть галерею: ${esc(x.title)}">${img(x,s,'loading="lazy"')}</button>${ss.length>1?`<span class="photo-num">${i+1} / ${ss.length}</span>`: ''}${buttons(ss.length)}${dots(ss.length,i)}`}
-function card(x){const i=cardIndexes.get(key(x))||0;return `<article class="card"><div class="gallery" data-gallery="${x.id}">${galleryContents(x,i)}</div><div class="card-body"><div class="meta"><span>${state.tab==='airsoft'?`№ ${String(x.id).padStart(2,'0')} · ${esc(x.category)}`:esc(x.brand)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h3>${esc(x.title)}</h3>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}<button class="details" data-detail="${x.id}">${x.note?'Читать историю':'Подробнее'} →</button></div></article>`}
+function card(x){const i=cardIndexes.get(key(x))||0;return `<article class="card"><div class="gallery" data-gallery="${x.id}">${galleryContents(x,i)}</div><div class="card-body"><div class="meta"><span>${state.tab==='airsoft'?`№ ${String(x.id).padStart(2,'0')} · ${esc(x.category)}`:esc(x.brand)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h3>${esc(x.title)}</h3>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}<button class="details" data-detail="${x.id}">${x.components?.length?(x.note?'История и состав':'Состав проекта'):(x.note?'Читать историю':'Подробнее')} →</button></div></article>`}
 function render(){
  document.body.dataset.collection=state.tab; const all=D[state.tab],counts=stats(all),other=state.tab==='airsoft'?'Выбыло':'Вишлист';
  $('#section-name').textContent=state.tab==='airsoft'?'История страйкбола':'Коллекция ножей';
  $('#section-caption').textContent=state.tab==='airsoft'?'От первого привода до коллекционных проектов.':'Коллекция и список желаний по производителям.';
  $('#stats').innerHTML=counts.map((n,i)=>`<div class="stat ${i===1?'owned':i===2?'other':'total'}"><strong>${n}</strong><small>${['Всего','В коллекции',other][i]}</small></div>`).join('');
- $('#other-label').textContent=other;
+ document.querySelectorAll('[data-status=other]').forEach(b=>b.textContent=other);
  document.querySelectorAll('.tab').forEach(b=>{const active=b.dataset.tab===state.tab;b.classList.toggle('active',active);b.setAttribute('aria-selected',active)});
  document.querySelectorAll('[data-status]').forEach(b=>{const active=b.dataset.status===state.status;b.classList.toggle('selected',active);b.setAttribute('aria-pressed',active)});
  const options=state.tab==='airsoft'?groups(all):[...new Set(all.map(x=>x.brand))];
@@ -41,7 +41,12 @@ function render(){
 function changeTab(t){if(!D[t])return;state.tab=t;state.status='all';state.group='all';state.query='';$('#search').value='';history.replaceState(null,'','#'+t);render();window.scrollTo({top:0,behavior:'auto'})}
 function setCard(g,i,relative=false){const x=itemById(g.dataset.gallery);if(!x)return;const n=slides(x).length;const current=cardIndexes.get(key(x))||0;const index=((relative?current+i:i)+n)%n;cardIndexes.set(key(x),index);const focused=g.contains(document.activeElement);const oldStep=document.activeElement?.dataset?.step;const oldDot=document.activeElement?.dataset?.index;g.innerHTML=galleryContents(x,index);if(focused){if(oldStep!==undefined)g.querySelector(`[data-step="${oldStep}"]`)?.focus({preventScroll:true});else if(oldDot!==undefined)g.querySelector(`[data-index="${index}"]`)?.focus({preventScroll:true})}}
 function detail(id){detailItem=itemById(id);if(!detailItem)return;photoIndex=cardIndexes.get(key(detailItem))||0;showDetail();dialog.showModal();document.body.style.overflow='hidden'}
-function showDetail(){const x=detailItem,ss=slides(x),s=ss[photoIndex];$('#detail-content').innerHTML=`<div class="detail-photo" ${viewAttrs(s)}>${img(x,s,'id="large-photo"')}${buttons(ss.length)}</div><div class="thumbs">${ss.map((p,i)=>`<button class="${i===photoIndex?'active':''}" ${viewAttrs(p)} data-photo="${i}" aria-label="Изображение ${i+1}" aria-pressed="${i===photoIndex}">${img(x,p,'loading="lazy"')}</button>`).join('')}</div>${ss.length>1?`<p class="gallery-caption">${photoIndex+1} / ${ss.length}</p>`:''}<div class="detail-copy"><div class="meta"><span>${state.tab==='airsoft'?'№ '+x.id+' · ':''}${esc(x.category)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h2 id="detail-title">${esc(x.title)}</h2>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}</div>`}
+function componentsSection(x){
+  if(!x.components?.length)return '';
+  return `<details class="components"><summary>Состав проекта</summary><div class="component-groups">${x.components.map(group=>`<section class="component-group"><h3>${esc(group.category)}</h3><ul>${group.items.map(item=>`<li><span>${esc(item.name)}</span><small class="component-status ${item.status==='planned'?'planned':''}">${item.status==='planned'?'В планах':'Куплено'}</small></li>`).join('')}</ul></section>`).join('')}</div></details>`;
+}
+function archiveSection(x){const photos=x.archivedGallery||[];return photos.length?`<details class="originals"><summary>Исходные фотографии и дополнительные ракурсы</summary><div class="original-grid">${photos.map(p=>`<a href="${esc(p.src)}" target="_blank" rel="noopener" title="Открыть фотографию"><img loading="lazy" src="${esc(p.src)}" alt="${esc(x.title)}"></a>`).join('')}</div></details>`:''}
+function showDetail(){const x=detailItem,ss=slides(x),s=ss[photoIndex];$('#detail-content').innerHTML=`<div class="detail-photo" ${viewAttrs(s)}>${img(x,s,'id="large-photo"')}${buttons(ss.length)}</div><div class="thumbs">${ss.map((p,i)=>`<button class="${i===photoIndex?'active':''}" ${viewAttrs(p)} data-photo="${i}" aria-label="Изображение ${i+1}" aria-pressed="${i===photoIndex}">${img(x,p,'loading="lazy"')}</button>`).join('')}</div>${ss.length>1?`<p class="gallery-caption">${photoIndex+1} / ${ss.length}${s.kind==='personal'&&s.caption?' · '+esc(s.caption):''}</p>`:''}<div class="detail-copy"><div class="meta"><span>${state.tab==='airsoft'?'№ '+x.id+' · ':''}${esc(x.category)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h2 id="detail-title">${esc(x.title)}</h2>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}${componentsSection(x)}${archiveSection(x)}</div>`}
 function step(n){if(!detailItem)return;photoIndex=(photoIndex+n+slides(detailItem).length)%slides(detailItem).length;showDetail()}
 document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>changeTab(b.dataset.tab)));
 document.querySelectorAll('[data-home]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();changeTab('airsoft')}));
@@ -61,3 +66,26 @@ $('#close').addEventListener('click',()=>dialog.close());dialog.addEventListener
 document.addEventListener('keydown',e=>{if(!dialog.open)return;if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}if(e.key==='ArrowRight'){e.preventDefault();step(1)}});
 window.addEventListener('hashchange',()=>{const t=location.hash.slice(1);if(D[t]&&t!==state.tab)changeTab(t)});
 $('#hero-count').textContent=D.airsoft.length+D.knives.length;render();
+
+// Direction-aware return navigation; original filters stay at the top of the document.
+const dock=$('#scroll-dock'), toTop=$('#to-top');
+let previousY=Math.max(0,window.scrollY), scrollTick=false, shownDock=false;
+function setDock(show){
+ if(shownDock===show)return;shownDock=show;dock.classList.toggle('visible',show);
+ dock.inert=!show;dock.setAttribute('aria-hidden',String(!show));
+}
+function updateScrollUI(){
+ scrollTick=false;
+ const y=Math.max(0,window.scrollY),diff=y-previousY;
+ if(y<220)setDock(false);
+ else if(diff>8)setDock(false);
+ else if(diff< -8)setDock(true);
+ if(Math.abs(diff)>8||y<220) previousY=y;
+ const floating=y>Math.max(500,window.innerHeight*.8);
+ toTop.classList.toggle('visible',floating);toTop.setAttribute('aria-hidden',String(!floating));toTop.tabIndex=floating?0:-1;
+}
+window.addEventListener('scroll',()=>{if(!scrollTick){scrollTick=true;requestAnimationFrame(updateScrollUI)}},{passive:true});
+window.addEventListener('resize',updateScrollUI,{passive:true});
+toTop.addEventListener('click',()=>{setDock(false);window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})});
+dock.querySelectorAll('[data-status]').forEach(b=>b.addEventListener('click',()=>window.scrollTo({top:0,behavior:'instant'})));
+updateScrollUI();
