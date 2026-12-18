@@ -76,3 +76,6 @@ dialog::backdrop{background:#0e182ac0;backdrop-filter:blur(8px)}.dialog-inner{po
 /* Studio renditions retain the complete silhouette, even for extra-wide replicas. */
 .photo[data-kind=studio]{background:#c8cbd0;padding:0}
 .photo[data-kind=studio] img{object-fit:contain}
+
+/* Consistent studio backdrop for reference photography; original photos remain unaltered. */
+:root{--photo:#f1f2f3}.photo[data-kind=edited]{background:#f1f2f3;padding:5px 8px 15px}.photo[data-kind=edited] img{object-fit:contain;mix-blend-mode:multiply}.detail-photo,.thumbs button{background:#f1f2f3}.detail-photo[data-kind=edited]{padding:10px}.photo[data-kind=web] img{object-fit:contain}.gallery-caption{line-height:1.55}
