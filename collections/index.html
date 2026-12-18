@@ -6,8 +6,8 @@
 <meta name="theme-color" content="#101b30">
 <meta name="description" content="Личный иллюстрированный каталог ROS: страйкбольные реплики и ножи.">
 <title>ROS — коллекции</title>
-<link rel="stylesheet" href="style.css?v=7">
-<script defer src="catalog.js?v=5"></script><script defer src="app.js?v=7"></script>
+<link rel="stylesheet" href="style.css?v=8">
+<script defer src="catalog.js?v=8"></script><script defer src="app.js?v=8"></script>
 </head>
 <body>
 <header class="topbar">
@@ -28,6 +28,15 @@
  <section class="section-header">
   <div class="heading-copy"><h1 id="section-name"></h1><p id="section-caption"></p></div>
   <div class="stats" id="stats"></div>
+ </section>
+ <section class="featured" id="featured" aria-label="Избранное из коллекции">
+  <div class="featured-stage" id="featured-stage"></div>
+  <div class="featured-nav">
+   <button id="featured-prev" class="featured-arrow" aria-label="Предыдущий экспонат">‹</button>
+   <div id="featured-dots" class="featured-dots" aria-label="Выбор экспоната"></div>
+   <button id="featured-next" class="featured-arrow" aria-label="Следующий экспонат">›</button>
+   <button id="featured-pause" class="featured-pause" aria-label="Приостановить автопоказ" title="Приостановить автопоказ"></button>
+  </div>
  </section>
  <section class="controls" aria-label="Фильтры">
   <div class="status-tabs" id="status-tabs"><button data-status="all" class="selected">Все</button><button data-status="owned">В коллекции</button><button data-status="other" id="other-label">Выбыло</button></div>

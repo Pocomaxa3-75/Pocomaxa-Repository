@@ -39,12 +39,6 @@ window.CATALOG = {
       "note": "Приобретён под впечатлением от фильма «Терминатор 2: Судный день», запомнившегося ещё с детства.",
       "gallery": [
         {
-          "src": "assets/air-26.webp",
-          "kind": "source",
-          "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
-        },
-        {
           "src": "assets/v4-a-02-01.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -59,6 +53,14 @@ window.CATALOG = {
           "caption": "Реплика M79 той же внешней конфигурации, производитель King Arms.",
           "credit": "babahi.ru",
           "source": "https://babahi.ru/product/ruchnoy-granatomet-m79-sawed-off-king-arms"
+        }
+      ],
+      "archivedGallery": [
+        {
+          "src": "assets/air-26.webp",
+          "kind": "source",
+          "tag": "Из архива",
+          "caption": "Необработанное изображение из исходного каталога."
         }
       ]
     },
@@ -189,6 +191,13 @@ window.CATALOG = {
       "note": "Приобретён специально для ролевого проекта, в котором требовался дробовик для отыгрыша роли монстробоя, а привычный пулемёт не соответствовал специфике игры.",
       "gallery": [
         {
+          "src": "assets/v5-reference-benelli.webp",
+          "kind": "web",
+          "credit": "airsoftzone.com",
+          "source": "https://www.airsoftzone.com/en/p/cm360l-3-shot-shotgun-110684/",
+          "caption": "Справочная фотография модели."
+        },
+        {
           "src": "assets/web-a-06-02.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -203,7 +212,9 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "pnevmat24.ru",
           "source": "https://pnevmat24.ru/straykbolny-drobovik-cyma-benelli-m3-super-90-cm360l/"
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/web-a-06-03.webp",
           "kind": "web",
@@ -269,6 +280,12 @@ window.CATALOG = {
           "source": "https://www.replicaairguns.ca/kwc-g1911-co2-airsoft-gun"
         },
         {
+          "src": "assets/air-57.webp",
+          "kind": "source",
+          "tag": "Из архива",
+          "caption": "Необработанное изображение из исходного каталога."
+        },
+        {
           "src": "assets/web-a-08-05.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -283,12 +300,6 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "replicaairguns.ca",
           "source": "https://www.replicaairguns.ca/kwc-g1911-co2-airsoft-gun"
-        },
-        {
-          "src": "assets/air-57.webp",
-          "kind": "source",
-          "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ]
     },
@@ -380,7 +391,9 @@ window.CATALOG = {
           "caption": "Справочное фото модели.",
           "credit": "tacticalstore.se",
           "source": "https://www.tacticalstore.se/airsoft/airsoftgevar/eldrivna-airsoftgevar-aeg/cyma-cm032-m14-wooden-style/"
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/air-69.webp",
           "kind": "source",
@@ -408,6 +421,28 @@ window.CATALOG = {
           "credit": "replicaairguns.ca",
           "source": "https://www.replicaairguns.ca/m9a1-we-gas-airsoft-pistol-26"
         },
+        {
+          "src": "assets/v5-cut-air-70.webp",
+          "kind": "edited",
+          "tag": "Из архива",
+          "caption": "Фон удалён с исходного снимка.",
+          "cutout": true,
+          "original": "assets/air-70.webp"
+        },
+        {
+          "src": "assets/v5-personal-pistols-panorama.webp",
+          "kind": "personal",
+          "caption": "Пистолеты из личной коллекции ROS.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-winter-collection.webp",
+          "kind": "personal",
+          "caption": "Общая фотография коллекции.",
+          "credit": "Личный архив ROS"
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/air-70.webp",
           "kind": "source",
@@ -499,6 +534,32 @@ window.CATALOG = {
           "source": "https://airsofthispana.com/Armas-airsoft/9346-mp9-v-custom.html"
         },
         {
+          "src": "assets/v5-personal-glock-mp9.webp",
+          "kind": "personal",
+          "caption": "Glock 17 и песочный M&P9.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-urgi-case.webp",
+          "kind": "personal",
+          "caption": "Личный комплект в кейсе.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-pistols-panorama.webp",
+          "kind": "personal",
+          "caption": "Пистолеты из личной коллекции ROS.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-winter-collection.webp",
+          "kind": "personal",
+          "caption": "Общая фотография коллекции.",
+          "credit": "Личный архив ROS"
+        }
+      ],
+      "archivedGallery": [
+        {
           "src": "assets/web-a-15-05.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -555,6 +616,12 @@ window.CATALOG = {
       "note": "Приобретён по рекомендации Константина Ланкастера на его YouTube-канале. Примечательно, что пистолет приехал в первый день после возвращения из свадебного путешествия.",
       "gallery": [
         {
+          "src": "assets/air-105.webp",
+          "kind": "source",
+          "tag": "Из архива",
+          "caption": "Необработанное изображение из исходного каталога."
+        },
+        {
           "src": "assets/web-a-17-04.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -563,18 +630,38 @@ window.CATALOG = {
           "source": "https://airsoft.hr/a7-180529-colt-m1911-mkiv-series-70-co2-gbb-full-metal-6mm"
         },
         {
+          "src": "assets/v5-personal-colt-western.webp",
+          "kind": "personal",
+          "caption": "Colt Series 70 и элементы вестерн-кита.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-colt-detail.webp",
+          "kind": "personal",
+          "caption": "Colt Series 70 — личный экземпляр.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-pistols-panorama.webp",
+          "kind": "personal",
+          "caption": "Пистолеты из личной коллекции ROS.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-winter-collection.webp",
+          "kind": "personal",
+          "caption": "Общая фотография коллекции.",
+          "credit": "Личный архив ROS"
+        }
+      ],
+      "archivedGallery": [
+        {
           "src": "assets/web-a-17-05.webp",
           "kind": "web",
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "pbsports.com",
           "source": "https://pbsports.com/products/palco-colt-1911-mkiv-series-70-co2-full-metal-blowback-stainless-airsoft-pistol"
-        },
-        {
-          "src": "assets/air-105.webp",
-          "kind": "source",
-          "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ]
     },
@@ -615,6 +702,18 @@ window.CATALOG = {
           "tag": "Моя сборка · ИИ",
           "caption": "Студийная версия фото из архива: фон обработан ИИ. Мелкие детали могут отличаться; оригинал сохранён.",
           "lift": 1.06
+        },
+        {
+          "src": "assets/v5-personal-pistols-panorama.webp",
+          "kind": "personal",
+          "caption": "Пистолеты из личной коллекции ROS.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-winter-collection.webp",
+          "kind": "personal",
+          "caption": "Общая фотография коллекции.",
+          "credit": "Личный архив ROS"
         }
       ],
       "components": [
@@ -812,6 +911,38 @@ window.CATALOG = {
           "source": "https://www.airgun.jp/products/31590/"
         },
         {
+          "src": "assets/v5-personal-urgi-case.webp",
+          "kind": "personal",
+          "caption": "Личный комплект в кейсе.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-urgi-project.webp",
+          "kind": "personal",
+          "caption": "GHK URGI в процессе работы над проектом.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-urgi-stage.webp",
+          "kind": "personal",
+          "caption": "URGI — фотография из личного архива.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-winter-collection.webp",
+          "kind": "personal",
+          "caption": "Общая фотография коллекции.",
+          "credit": "Личный архив ROS"
+        }
+      ],
+      "archivedGallery": [
+        {
+          "src": "assets/air-128.webp",
+          "kind": "source",
+          "tag": "Оригинал",
+          "caption": "Необработанное изображение из исходного каталога."
+        },
+        {
           "src": "assets/web-a-20-01.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -826,12 +957,6 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "item.rakuten.co.jp",
           "source": "https://item.rakuten.co.jp/auc-hercules-gear/ghk-urgi-145/"
-        },
-        {
-          "src": "assets/air-128.webp",
-          "kind": "source",
-          "tag": "Оригинал",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ],
       "components": [
@@ -1012,7 +1137,9 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "blackblitzairsoft.com",
           "source": "https://blackblitzairsoft.com/products/novritsch-ssp18-gbb-pistol-black-tan-green-grey"
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/air-129.webp",
           "kind": "source",
@@ -1033,12 +1160,14 @@ window.CATALOG = {
       "note": "Приобретён под впечатлением от серии фильмов «Джон Уик» и эстетики современных спортивных пистолетов.",
       "gallery": [
         {
-          "src": "assets/web-a-22-01.webp",
-          "kind": "web",
+          "src": "assets/v5-cut-web-a-22-01.webp",
+          "kind": "edited",
           "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
+          "caption": "Фон удалён с исходного снимка.",
           "credit": "evike.com",
-          "source": "https://www.evike.com/products/44789/"
+          "source": "https://www.evike.com/products/44789/",
+          "cutout": true,
+          "original": "assets/web-a-22-01.webp"
         },
         {
           "src": "assets/web-a-22-03.webp",
@@ -1047,6 +1176,34 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "kotte-zeller.de",
           "source": "https://www.kotte-zeller.de/emg-sti-international-dvc-3-gun-2011-threaded-barrel-vollmetall-gbb-6mm-bb-schwarz"
+        },
+        {
+          "src": "assets/v5-personal-pistols-panorama.webp",
+          "kind": "personal",
+          "caption": "Пистолеты из личной коллекции ROS.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-urgi-case.webp",
+          "kind": "personal",
+          "caption": "Личный комплект в кейсе.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-winter-collection.webp",
+          "kind": "personal",
+          "caption": "Общая фотография коллекции.",
+          "credit": "Личный архив ROS"
+        }
+      ],
+      "archivedGallery": [
+        {
+          "src": "assets/web-a-22-01.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
+          "credit": "evike.com",
+          "source": "https://www.evike.com/products/44789/"
         },
         {
           "src": "assets/air-141.webp",
@@ -1075,21 +1232,55 @@ window.CATALOG = {
           "lift": 1.06
         },
         {
-          "src": "assets/web-a-23-03.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "store.shopping.yahoo.co.jp",
-          "source": "https://store.shopping.yahoo.co.jp/geelyy/ghk-052.html"
+          "src": "assets/v5-personal-glock-right.webp",
+          "kind": "personal",
+          "caption": "Личный Glock 17 — другая сторона.",
+          "credit": "Личный архив ROS"
         },
         {
-          "src": "assets/web-a-23-02.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "item.rakuten.co.jp",
-          "source": "https://item.rakuten.co.jp/auc-hercules-gear/ghk-g17g5-mos/"
+          "src": "assets/v5-personal-glock-left.webp",
+          "kind": "personal",
+          "caption": "Личный Glock 17 — ракурс.",
+          "credit": "Личный архив ROS"
         },
+        {
+          "src": "assets/v8-glock-top.webp",
+          "kind": "personal",
+          "caption": "Glock 17 — общий вид в личном архиве.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-glock-holster.webp",
+          "kind": "personal",
+          "caption": "Glock 17 с кобурой.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v8-glock-optic.webp",
+          "kind": "web",
+          "caption": "Коллиматор Vector Optics — справочная фотография.",
+          "credit": "Справочное изображение, предоставленное владельцем"
+        },
+        {
+          "src": "assets/v8-glock-midnight-bronze.webp",
+          "kind": "web",
+          "caption": "Образец оттенка Cerakote Midnight Bronze H-294.",
+          "credit": "Справочное изображение, предоставленное владельцем"
+        },
+        {
+          "src": "assets/v5-personal-glock-mp9.webp",
+          "kind": "personal",
+          "caption": "Glock 17 и песочный M&P9.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-pistols-panorama.webp",
+          "kind": "personal",
+          "caption": "Пистолеты из личной коллекции ROS.",
+          "credit": "Личный архив ROS"
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/web-a-23-01.webp",
           "kind": "web",
@@ -1103,6 +1294,22 @@ window.CATALOG = {
           "kind": "source",
           "tag": "Оригинал",
           "caption": "Необработанное изображение из исходного каталога."
+        },
+        {
+          "src": "assets/web-a-23-02.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
+          "credit": "item.rakuten.co.jp",
+          "source": "https://item.rakuten.co.jp/auc-hercules-gear/ghk-g17g5-mos/"
+        },
+        {
+          "src": "assets/web-a-23-03.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
+          "credit": "store.shopping.yahoo.co.jp",
+          "source": "https://store.shopping.yahoo.co.jp/geelyy/ghk-052.html"
         }
       ],
       "components": [
@@ -1189,6 +1396,48 @@ window.CATALOG = {
       "note": "Приобретён из стремления максимально полно передать премиальный характер боевого семейства Staccato в страйкбольном исполнении. Редкая версия со стальными внешними и внутренними компонентами, на момент поиска оставалось всего два доступных экземпляра. После отказа нескольких байеров приобретён и доставлен через «Лавку Маклауда». Индивидуальное оформление заказано у Дмитрия из Tactical Colors (Москва): сложная покраска Cerakote, сочетающая Black Multicam и геометрический камуфляж GEO.",
       "gallery": [
         {
+          "src": "assets/v5-cut-web-a-24-01.webp",
+          "kind": "edited",
+          "tag": "Фото модели",
+          "caption": "Фон удалён с исходного снимка.",
+          "credit": "emgarms.com",
+          "source": "https://www.emgarms.com/105741/",
+          "cutout": true,
+          "original": "assets/web-a-24-01.webp"
+        },
+        {
+          "src": "assets/air-152.webp",
+          "kind": "source",
+          "tag": "Из архива",
+          "caption": "Необработанное изображение из исходного каталога."
+        },
+        {
+          "src": "assets/v5-personal-staccato-holster.webp",
+          "kind": "personal",
+          "caption": "Кобура для проекта Staccato.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-staccato-paint.webp",
+          "kind": "personal",
+          "caption": "Индивидуальная покраска Cerakote.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-staccato-side.webp",
+          "kind": "personal",
+          "caption": "Вид сбоку на окрашенные детали.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-staccato-top.webp",
+          "kind": "personal",
+          "caption": "Детали рисунка Cerakote.",
+          "credit": "Личный архив ROS"
+        }
+      ],
+      "archivedGallery": [
+        {
           "src": "assets/web-a-24-01.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -1203,12 +1452,6 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "popularairsoft.com",
           "source": "https://www.popularairsoft.com/news/emg-x-savia-staccato-c-cnc-steel-slide-and-frame-kit"
-        },
-        {
-          "src": "assets/air-152.webp",
-          "kind": "source",
-          "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ],
       "components": [
@@ -1632,6 +1875,38 @@ window.CATALOG = {
           "source": "https://portal.rwa-group.com/gas-blow-back-pistols-airsoftsurgeon-airsoft-surgeon-costa-steel-4-25-inch-m-p9/"
         },
         {
+          "src": "assets/v5-personal-costa-right.webp",
+          "kind": "personal",
+          "caption": "Chris Costa M&P9 — другая сторона.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-costa-left.webp",
+          "kind": "personal",
+          "caption": "Chris Costa M&P9 — личный экземпляр.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v8-costa-kit.webp",
+          "kind": "personal",
+          "caption": "Архивный снимок комплекта и комментарии механика.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-costa-markings.webp",
+          "kind": "personal",
+          "caption": "Маркировка ATEi крупным планом.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-costa-rear.webp",
+          "kind": "personal",
+          "caption": "Детали личного экземпляра.",
+          "credit": "Личный архив ROS"
+        }
+      ],
+      "archivedGallery": [
+        {
           "src": "assets/v4-a-30-01.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -1746,6 +2021,16 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
+          "src": "assets/v5-cut-knife-19.webp",
+          "kind": "edited",
+          "tag": "Из архива",
+          "caption": "Фон удалён с исходного снимка.",
+          "cutout": true,
+          "original": "assets/knife-19.webp"
+        }
+      ],
+      "archivedGallery": [
+        {
           "src": "assets/knife-19.webp",
           "kind": "source",
           "tag": "Из архива",
@@ -1766,6 +2051,76 @@ window.CATALOG = {
       "note": "Авторская дага, изготовленная Кириллом Тундрой. Сохранились фотографии работы мастера над ажурной гардой, гравировки клинка и готового экземпляра с ножнами.",
       "gallery": [
         {
+          "src": "assets/v5-cut-clean-knife-02.webp",
+          "kind": "edited",
+          "tag": "Фото · ИИ",
+          "caption": "Фон удалён с исходного снимка.",
+          "cutout": true,
+          "original": "assets/clean-knife-02.webp"
+        },
+        {
+          "src": "assets/v5-personal-daga-set.webp",
+          "kind": "personal",
+          "caption": "Дага, ножны и модель кремнёвого пистолета работы Кирилла Тундры.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-daga-sheathed.webp",
+          "kind": "personal",
+          "caption": "Дага в ножнах и историческая модель пистолета.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-daga-guard.webp",
+          "kind": "personal",
+          "caption": "Ажурная гарда ручной работы.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-daga-blade.webp",
+          "kind": "personal",
+          "caption": "Гравировка клинка.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-daga-inscription.webp",
+          "kind": "personal",
+          "caption": "Декоративная надпись на гарде.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-daga-pommel.webp",
+          "kind": "personal",
+          "caption": "Навершие и ажурная гарда — крупный план.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-daga-workshop.webp",
+          "kind": "personal",
+          "caption": "Дага в мастерской.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v8-daga-guard-detail.webp",
+          "kind": "personal",
+          "caption": "Крупный план отделки гарды в мастерской.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-daga-forge.webp",
+          "kind": "personal",
+          "caption": "Гарда в кузнице Кирилла Тундры.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v8-daga-forge-angle.webp",
+          "kind": "personal",
+          "caption": "Гарда в кузнице — другой ракурс.",
+          "credit": "Личный архив ROS"
+        }
+      ],
+      "archivedGallery": [
+        {
           "src": "assets/clean-knife-02.webp",
           "kind": "edited",
           "tag": "Фото · ИИ",
@@ -1776,6 +2131,12 @@ window.CATALOG = {
           "kind": "source",
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
+        },
+        {
+          "src": "assets/v8-tundra-historical-group.webp",
+          "kind": "personal",
+          "caption": "Другие исторические изделия в архиве мастера; не тот же экземпляр даги.",
+          "credit": "Личный архив ROS"
         }
       ]
     },
@@ -1814,7 +2175,9 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "cold-steel.de",
           "source": "https://www.cold-steel.de/en/espada-folding-knife-large-s35vn-steel"
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/knife-45.webp",
           "kind": "source",
@@ -1842,7 +2205,9 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "moya-oborona.ru",
           "source": "https://www.moya-oborona.ru/nozhi-po-stranam/amerikanskie-nozhi/cold-steel-2015-03-06/cold-steel/nozh-cold-steel-27tlcvg-recon-1-clip-point-od-green-cts-xhp-detail.html"
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/knife-46.webp",
           "kind": "source",
@@ -1936,20 +2301,22 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
-          "src": "assets/web-k-07-02.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "ncblade.com",
-          "source": "https://ncblade.com/products/cold-steel-ti-lite-zytel-handles-w-6-aus-10a"
-        },
-        {
           "src": "assets/web-k-07-05.webp",
           "kind": "web",
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "coldsteel.com",
           "source": "https://www.coldsteel.com/6-zytel-handle-ti-lite-kris-blade/"
+        }
+      ],
+      "archivedGallery": [
+        {
+          "src": "assets/web-k-07-02.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
+          "credit": "ncblade.com",
+          "source": "https://ncblade.com/products/cold-steel-ti-lite-zytel-handles-w-6-aus-10a"
         }
       ]
     },
@@ -2055,20 +2422,20 @@ window.CATALOG = {
           "source": "https://www.midwayusa.com/product/1023438818"
         },
         {
-          "src": "assets/web-k-10-04.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "knivesandtools.com",
-          "source": "https://www.knivesandtools.com/en/pt/-cold-steel-laredo-bowie-3v-16dl-survival-knife.htm"
-        },
-        {
           "src": "assets/web-k-10-02.webp",
           "kind": "web",
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "outdoor-arsenal.de",
           "source": "https://www.outdoor-arsenal.de/ausruestung/messer/feststehende-messer/survival-messer/2994/cold-steel-laredo-bowie-aus-cpm-3v-stahl"
+        },
+        {
+          "src": "assets/web-k-10-04.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
+          "credit": "knivesandtools.com",
+          "source": "https://www.knivesandtools.com/en/pt/-cold-steel-laredo-bowie-3v-16dl-survival-knife.htm"
         }
       ]
     },
@@ -2085,7 +2452,7 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
-          "src": "assets/web-k-11-01.webp",
+          "src": "assets/web-k-11-02.webp",
           "kind": "web",
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
@@ -2093,7 +2460,7 @@ window.CATALOG = {
           "source": "https://www.midwayusa.com/product/1015593124"
         },
         {
-          "src": "assets/web-k-11-02.webp",
+          "src": "assets/web-k-11-01.webp",
           "kind": "web",
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
@@ -2107,7 +2474,9 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "airgunshop.gr",
           "source": "https://airgunshop.gr/7.-sougiades-mahairia-poluergaleia/cold-steel/mahairia-el/cold-steel-1917-frontier-bowie-88csab-el/"
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/web-k-11-08.webp",
           "kind": "web",
@@ -2147,20 +2516,20 @@ window.CATALOG = {
           "source": "https://www.tractorsupply.com/tsc/product/cold-steel-wild-west-bowie-knife-cs-81b"
         },
         {
-          "src": "assets/web-k-12-06.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "knivesandtools.com",
-          "source": "https://www.knivesandtools.com/en/pt/-cold-steel-wild-west-bowie-81b-bowie-knife.htm"
-        },
-        {
           "src": "assets/web-k-12-09.webp",
           "kind": "web",
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "salvos.eu",
           "source": "https://salvos.eu/es/cold-steel-wild-west-bowie/"
+        },
+        {
+          "src": "assets/web-k-12-06.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
+          "credit": "knivesandtools.com",
+          "source": "https://www.knivesandtools.com/en/pt/-cold-steel-wild-west-bowie-81b-bowie-knife.htm"
         }
       ]
     },
@@ -2182,7 +2551,8 @@ window.CATALOG = {
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "benchmade.com",
-          "source": "https://www.benchmade.com/products/15085-2"
+          "source": "https://www.benchmade.com/products/15085-2",
+          "lift": 1.06
         },
         {
           "src": "assets/web-k-13-05.webp",
@@ -2193,18 +2563,20 @@ window.CATALOG = {
           "source": "https://armesbastille.com/fr/5610-mini-crooked-river-first-production-15085-2-benchmade-occasion.html"
         },
         {
+          "src": "assets/knife-137.webp",
+          "kind": "source",
+          "tag": "Из архива",
+          "caption": "Необработанное изображение из исходного каталога."
+        }
+      ],
+      "archivedGallery": [
+        {
           "src": "assets/web-k-13-04.webp",
           "kind": "web",
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "blessthisstuff.com",
           "source": "https://www.blessthisstuff.com/stuff/wear/acessories/benchmade-mini-crooked-river/"
-        },
-        {
-          "src": "assets/knife-137.webp",
-          "kind": "source",
-          "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ]
     },
@@ -2265,18 +2637,20 @@ window.CATALOG = {
           "source": "https://www.dlttrading.com/spyderco-paramilitary-2-digital-camo-g-10"
         },
         {
+          "src": "assets/knife-154.webp",
+          "kind": "source",
+          "tag": "Из архива",
+          "caption": "Необработанное изображение из исходного каталога."
+        }
+      ],
+      "archivedGallery": [
+        {
           "src": "assets/web-k-15-12.webp",
           "kind": "web",
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "knivesofpearland.com",
           "source": "https://knivesofpearland.com/products/spyderco-3"
-        },
-        {
-          "src": "assets/knife-154.webp",
-          "kind": "source",
-          "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ]
     },
@@ -2309,18 +2683,20 @@ window.CATALOG = {
           "source": "https://mujnuz.cz/spyderco-police-model-644/"
         },
         {
+          "src": "assets/knife-173.webp",
+          "kind": "source",
+          "tag": "Из архива",
+          "caption": "Необработанное изображение из исходного каталога."
+        }
+      ],
+      "archivedGallery": [
+        {
           "src": "assets/web-k-16-05.webp",
           "kind": "web",
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "cutleryshoppe.com",
           "source": "https://cutleryshoppe.com/spyderco-c07p-police-model-4-13-plain-edge-vg-10-blade-stainless-steel-handle/"
-        },
-        {
-          "src": "assets/knife-173.webp",
-          "kind": "source",
-          "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ]
     },
@@ -2359,7 +2735,9 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "knivesandtools.com",
           "source": "https://www.knivesandtools.com/en/pt/-spyderco-respect-fb44gp-bowie-knife.htm"
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/web-k-17-06.webp",
           "kind": "web",
@@ -2471,7 +2849,9 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "knivesandtools.at",
           "source": "https://www.knivesandtools.at/de/pt/-rick-hinderer-eklipse-30-20cv-harpoon-spanto-stonewash-od-green-taschenmesser.htm"
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/knife-213.webp",
           "kind": "source",
@@ -2506,7 +2886,8 @@ window.CATALOG = {
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "recon1.com",
-          "source": "https://recon1.com/products/hinderer-knives-eklipse-3-5-s45vn-spearpoint-tri-way-working-finish-blue-black-g10"
+          "source": "https://recon1.com/products/hinderer-knives-eklipse-3-5-s45vn-spearpoint-tri-way-working-finish-blue-black-g10",
+          "lift": 1.06
         },
         {
           "src": "assets/web-k-21-03.webp",
@@ -2514,7 +2895,8 @@ window.CATALOG = {
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "recon1.com",
-          "source": "https://recon1.com/products/hinderer-knives-eklipse-3-5-s45vn-spearpoint-tri-way-working-finish-blue-black-g10"
+          "source": "https://recon1.com/products/hinderer-knives-eklipse-3-5-s45vn-spearpoint-tri-way-working-finish-blue-black-g10",
+          "lift": 1.06
         },
         {
           "src": "assets/web-k-21-07.webp",
@@ -2522,7 +2904,8 @@ window.CATALOG = {
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "recon1.com",
-          "source": "https://recon1.com/products/hinderer-knives-eklipse-3-5-s45vn-spearpoint-tri-way-battle-bronze-black-g10"
+          "source": "https://recon1.com/products/hinderer-knives-eklipse-3-5-s45vn-spearpoint-tri-way-battle-bronze-black-g10",
+          "lift": 1.06
         }
       ]
     },
@@ -2575,13 +2958,23 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
+          "src": "assets/v5-cut-knife-231.webp",
+          "kind": "edited",
+          "tag": "Из архива",
+          "caption": "Фон удалён с исходного снимка.",
+          "cutout": true,
+          "original": "assets/knife-231.webp"
+        },
+        {
           "src": "assets/web-k-23-07.webp",
           "kind": "web",
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "bladehq.com",
           "source": "https://www.bladehq.com/item--Daggerr-Knives-Parrot-Liner-Lock--169657"
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/knife-231.webp",
           "kind": "source",
@@ -2637,7 +3030,9 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "atlanticknife.com",
           "source": "https://atlanticknife.com/products/daggerr-knives-anaconda-button-lock-purple-g10-folding-vg-10-pocket-knife-rfm033plsw"
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/knife-248.webp",
           "kind": "source",
@@ -2658,6 +3053,16 @@ window.CATALOG = {
       ],
       "note": "",
       "gallery": [
+        {
+          "src": "assets/v5-cut-knife-264.webp",
+          "kind": "edited",
+          "tag": "Из архива",
+          "caption": "Фон удалён с исходного снимка.",
+          "cutout": true,
+          "original": "assets/knife-264.webp"
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/knife-264.webp",
           "kind": "source",
@@ -2685,7 +3090,9 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "forest-home.ru",
           "source": "https://forest-home.ru/product/nozh-daggerr-tesak-dl-blackwash-stal-8cr14mov-rukoyat-black-frn/"
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/web-k-27-03.webp",
           "kind": "web",
@@ -2715,18 +3122,27 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
-          "src": "assets/web-k-28-05.webp",
+          "src": "assets/v5-reference-toothpick.webp",
           "kind": "web",
+          "credit": "forest-home.ru",
+          "source": "https://forest-home.ru/product/nozh-daggerr-toothpick-dl-blackwash-stal-8cr14mov-rukoyat-yellow-frn/",
+          "caption": "Справочная фотография модели."
+        }
+      ],
+      "archivedGallery": [
+        {
+          "src": "assets/knife-281.webp",
+          "kind": "personal",
+          "tag": "Из архива",
+          "caption": "Необработанное изображение из исходного каталога."
+        },
+        {
+          "src": "assets/web-k-28-05.webp",
+          "kind": "personal",
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "discountcutlery.net",
           "source": "https://www.discountcutlery.net/DGRTPFYLSW-Daggerr-Toothpick-Linerlock-Pocket-Knife-Yellow_p_140764.html"
-        },
-        {
-          "src": "assets/knife-281.webp",
-          "kind": "source",
-          "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ]
     },
@@ -2742,6 +3158,16 @@ window.CATALOG = {
       ],
       "note": "",
       "gallery": [
+        {
+          "src": "assets/v5-cut-knife-282.webp",
+          "kind": "edited",
+          "tag": "Из архива",
+          "caption": "Фон удалён с исходного снимка.",
+          "cutout": true,
+          "original": "assets/knife-282.webp"
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/knife-282.webp",
           "kind": "source",
@@ -2771,6 +3197,16 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
+          "src": "assets/v5-cut-knife-298.webp",
+          "kind": "edited",
+          "tag": "Из архива",
+          "caption": "Фон удалён с исходного снимка.",
+          "cutout": true,
+          "original": "assets/knife-298.webp"
+        }
+      ],
+      "archivedGallery": [
+        {
           "src": "assets/knife-298.webp",
           "kind": "source",
           "tag": "Из архива",
@@ -2791,6 +3227,24 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
+          "src": "assets/knife-299.webp",
+          "kind": "source",
+          "tag": "Из архива",
+          "caption": "Необработанное изображение из исходного каталога."
+        },
+        {
+          "src": "assets/v5-cut-web-k-31-05.webp",
+          "kind": "edited",
+          "tag": "Фото модели",
+          "caption": "Фон удалён с исходного снимка.",
+          "credit": "kizlyarextreme.ru",
+          "source": "https://www.kizlyarextreme.ru/product/turisticheskiy-nozh-bastardo-420-hc",
+          "cutout": true,
+          "original": "assets/web-k-31-05.webp"
+        }
+      ],
+      "archivedGallery": [
+        {
           "src": "assets/web-k-31-02.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -2805,12 +3259,6 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "kizlyarextreme.ru",
           "source": "https://www.kizlyarextreme.ru/product/turisticheskiy-nozh-bastardo-420-hc"
-        },
-        {
-          "src": "assets/knife-299.webp",
-          "kind": "source",
-          "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ]
     },
@@ -2827,6 +3275,25 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
+          "src": "assets/v5-reference-malibu.webp",
+          "kind": "web",
+          "credit": "arizonacustomknives.com",
+          "source": "https://www.arizonacustomknives.com/products/1097066/",
+          "caption": "Справочная фотография модели."
+        },
+        {
+          "src": "assets/v5-cut-web-k-32-01.webp",
+          "kind": "edited",
+          "tag": "Фото модели",
+          "caption": "Фон удалён с исходного снимка.",
+          "credit": "americanedgeknives.com",
+          "source": "https://www.americanedgeknives.com/pro-tech-staccato-malibu-button-lock-flipper-reverse-tanto-burnt-copper-slide-serration-texture-handle-dlc-20cv-blade-staccato-malibu-2-consignment/",
+          "cutout": true,
+          "original": "assets/web-k-32-01.webp"
+        }
+      ],
+      "archivedGallery": [
+        {
           "src": "assets/web-k-32-01.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -2836,7 +3303,7 @@ window.CATALOG = {
         },
         {
           "src": "assets/knife-320.webp",
-          "kind": "source",
+          "kind": "personal",
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
         }
@@ -2882,7 +3349,9 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "knivesandtools.fr",
           "source": "https://www.knivesandtools.fr/fr/pt/-bradford-knives-guardian-3-3s-102-mc-3d-od-green-micarta-cpm-magnacut-sabre-grind-stonewash-finish-couteau-fixe.htm"
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/knife-336.webp",
           "kind": "source",
@@ -2924,7 +3393,9 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "whitemountainknives.com",
           "source": "https://whitemountainknives.com/giant-mouse-gmf1-elmax-satin-blade-brass-handle-fixed-blade-gmf1-xl-brass/"
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/knife-350.webp",
           "kind": "source",
@@ -2968,7 +3439,9 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "knifestorecanada.ca",
           "source": "https://www.knifestorecanada.ca/obake-crkt"
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/web-k-36-08.webp",
           "kind": "web",
@@ -3014,7 +3487,9 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "salvos.eu",
           "source": "https://salvos.eu/es/fox-meskwaki-folding-fx-500/"
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/knife-369.webp",
           "kind": "source",
@@ -3036,6 +3511,25 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
+          "src": "assets/v5-cut-web-k-38-01.webp",
+          "kind": "edited",
+          "tag": "Фото модели",
+          "caption": "Фон удалён с исходного снимка.",
+          "credit": "tristaredge.com",
+          "source": "https://www.tristaredge.com/products/microtech-ultratech-bounty-hunter-t-e-apocalyptic-123-10-bh",
+          "cutout": true,
+          "original": "assets/web-k-38-01.webp"
+        },
+        {
+          "src": "assets/knife-370.webp",
+          "kind": "source",
+          "tag": "Из архива",
+          "caption": "Необработанное изображение из исходного каталога.",
+          "lift": 1.06
+        }
+      ],
+      "archivedGallery": [
+        {
           "src": "assets/web-k-38-01.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -3050,12 +3544,6 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "wayofknife.com",
           "source": "https://www.wayofknife.com/copy-of-microtech-ultratech-s-e-merlot-standard-121-1-mr-otf/"
-        },
-        {
-          "src": "assets/knife-370.webp",
-          "kind": "source",
-          "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ]
     },
@@ -3077,7 +3565,9 @@ window.CATALOG = {
           "kind": "source",
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/knife-386.webp",
           "kind": "source",
@@ -3163,7 +3653,7 @@ window.CATALOG = {
       "gallery": [
         {
           "src": "assets/knife-416.webp",
-          "kind": "source",
+          "kind": "personal",
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
         }
@@ -3216,7 +3706,9 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "knivesandtools.dk",
           "source": "https://www.knivesandtools.dk/en/pt/-buck-110-with-kydex-holster-and-skerper-sharpening-stone-and-microfibre-cloth.htm"
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/web-k-44-04.webp",
           "kind": "web",
@@ -3248,20 +3740,20 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
-          "src": "assets/web-k-45-03.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "knivbutik.se",
-          "source": "https://www.knivbutik.se/product/crkt-ceo/"
-        },
-        {
           "src": "assets/web-k-45-04.webp",
           "kind": "web",
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "knivesandtools.com",
           "source": "https://www.knivesandtools.com/en/ct/spotlight-crkt-ceo.htm"
+        },
+        {
+          "src": "assets/web-k-45-03.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
+          "credit": "knivbutik.se",
+          "source": "https://www.knivbutik.se/product/crkt-ceo/"
         },
         {
           "src": "assets/web-k-45-08.webp",
@@ -3297,8 +3789,11 @@ window.CATALOG = {
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "whitemountainknives.com",
-          "source": "https://whitemountainknives.com/maxace-ubume-fixed-blade-knife-g10-handle-sld-magic-blade-oa04-1a/"
-        },
+          "source": "https://whitemountainknives.com/maxace-ubume-fixed-blade-knife-g10-handle-sld-magic-blade-oa04-1a/",
+          "lift": 1.06
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/knife-451.webp",
           "kind": "source",
@@ -3337,18 +3832,20 @@ window.CATALOG = {
           "source": "https://www.tenableknives.com/products/tenable-loki-liner-lock-knife-3-0-rose-gold-nitro-v-blade-olive-green-g10-handle-steven-dunnuck-design-b1058a4"
         },
         {
+          "src": "assets/knife-452.webp",
+          "kind": "source",
+          "tag": "Из архива",
+          "caption": "Необработанное изображение из исходного каталога."
+        }
+      ],
+      "archivedGallery": [
+        {
           "src": "assets/web-k-47-12.webp",
           "kind": "web",
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "heinnie.com",
           "source": "https://heinnie.com/tenable-loki-g10-fixed-blade/"
-        },
-        {
-          "src": "assets/knife-452.webp",
-          "kind": "source",
-          "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ]
     },
@@ -3371,7 +3868,9 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "forest-home.ru",
           "source": "https://forest-home.ru/product/nozh-mr-blade-rexbo-gen-2-dessert-warrior-blue-stal-d2-rukoyat-donut-g10/"
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/knife-473.webp",
           "kind": "source",
@@ -3437,13 +3936,23 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
+          "src": "assets/v5-cut-knife-487.webp",
+          "kind": "edited",
+          "tag": "Из архива",
+          "caption": "Фон удалён с исходного снимка.",
+          "cutout": true,
+          "original": "assets/knife-487.webp"
+        },
+        {
           "src": "assets/web-k-50-01.webp",
           "kind": "web",
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "mkm.it",
           "source": "https://www.mkm.it/en/edcoutdoor/viper-drop-fold-knife-ssct-damascus-bld-resinfeather-hdl-wooden-case-winlaid-logo-tc-va5730in-p1048393"
-        },
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/knife-487.webp",
           "kind": "source",
@@ -3465,6 +3974,16 @@ window.CATALOG = {
       ],
       "note": "",
       "gallery": [
+        {
+          "src": "assets/v5-cut-knife-502.webp",
+          "kind": "edited",
+          "tag": "Из архива",
+          "caption": "Фон удалён с исходного снимка.",
+          "cutout": true,
+          "original": "assets/knife-502.webp"
+        }
+      ],
+      "archivedGallery": [
         {
           "src": "assets/knife-502.webp",
           "kind": "source",

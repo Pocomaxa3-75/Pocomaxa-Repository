@@ -37,6 +37,7 @@ function render(){
  else catalog.innerHTML='<div class="card-grid">'+visible.map(card).join('')+'</div>';
  $('#summary').innerHTML=`<h2>Итого: ${counts[1]} / ${counts[0]}</h2><div class="summary-grid">${groups(all).map(g=>{const s=stats(all.filter(x=>x.category===g));return `<div class="summary-row"><span>${esc(g)}</span><span>${s[1]} / ${s[0]}</span></div>`}).join('')}</div>`;
  catalog.classList.toggle('compact',state.compact);
+  renderFeatured();
 }
 function changeTab(t){if(!D[t])return;state.tab=t;state.status='all';state.group='all';state.query='';$('#search').value='';history.replaceState(null,'','#'+t);render();window.scrollTo({top:0,behavior:'auto'})}
 function setCard(g,i,relative=false){const x=itemById(g.dataset.gallery);if(!x)return;const n=slides(x).length;const current=cardIndexes.get(key(x))||0;const index=((relative?current+i:i)+n)%n;cardIndexes.set(key(x),index);const focused=g.contains(document.activeElement);const oldStep=document.activeElement?.dataset?.step;const oldDot=document.activeElement?.dataset?.index;g.innerHTML=galleryContents(x,index);if(focused){if(oldStep!==undefined)g.querySelector(`[data-step="${oldStep}"]`)?.focus({preventScroll:true});else if(oldDot!==undefined)g.querySelector(`[data-index="${index}"]`)?.focus({preventScroll:true})}}
@@ -46,7 +47,7 @@ function componentsSection(x,inline=false){
   return `<details class="components${inline?' inline-components':''}"><summary>Детализация</summary><div class="component-groups">${x.components.map(group=>`<section class="component-group"><h3>${esc(group.category)}</h3><ul>${group.items.map(item=>`<li><span>${esc(item.name)}</span><small class="component-status ${item.status==='planned'?'planned':''}">${item.status==='planned'?'В планах':'Куплено'}</small></li>`).join('')}</ul></section>`).join('')}</div></details>`;
 }
 function archiveSection(x){const photos=x.archivedGallery||[];return photos.length?`<details class="originals"><summary>Исходные фотографии и дополнительные ракурсы</summary><div class="original-grid">${photos.map(p=>`<a href="${esc(p.src)}" target="_blank" rel="noopener" title="Открыть фотографию"><img loading="lazy" src="${esc(p.src)}" alt="${esc(x.title)}"></a>`).join('')}</div></details>`:''}
-function showDetail(){const x=detailItem,ss=slides(x),s=ss[photoIndex];$('#detail-content').innerHTML=`<div class="detail-photo" ${viewAttrs(s)}>${img(x,s,'id="large-photo"')}${buttons(ss.length)}</div><div class="thumbs">${ss.map((p,i)=>`<button class="${i===photoIndex?'active':''}" ${viewAttrs(p)} data-photo="${i}" aria-label="Изображение ${i+1}" aria-pressed="${i===photoIndex}">${img(x,p,'loading="lazy"')}</button>`).join('')}</div>${ss.length>1?`<p class="gallery-caption">${photoIndex+1} / ${ss.length}${s.kind==='personal'&&s.caption?' · '+esc(s.caption):''}</p>`:''}<div class="detail-copy"><div class="meta"><span>${state.tab==='airsoft'?'№ '+x.id+' · ':''}${esc(x.category)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h2 id="detail-title">${esc(x.title)}</h2>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}${componentsSection(x)}${archiveSection(x)}</div>`}
+function showDetail(){const x=detailItem,ss=slides(x),s=ss[photoIndex];$('#detail-content').innerHTML=`<div class="detail-photo" ${viewAttrs(s)}>${img(x,s,'id="large-photo"')}${buttons(ss.length)}</div><div class="thumbs">${ss.map((p,i)=>`<button class="${i===photoIndex?'active':''}" ${viewAttrs(p)} data-photo="${i}" aria-label="Изображение ${i+1}" aria-pressed="${i===photoIndex}">${img(x,p,'loading="lazy"')}</button>`).join('')}</div>${ss.length>1?`<p class="gallery-caption">${photoIndex+1} / ${ss.length}${s.caption?' · '+esc(s.caption):''}</p>`:''}<div class="detail-copy"><div class="meta"><span>${state.tab==='airsoft'?'№ '+x.id+' · ':''}${esc(x.category)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h2 id="detail-title">${esc(x.title)}</h2>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}${componentsSection(x)}${archiveSection(x)}</div>`}
 function step(n){if(!detailItem)return;photoIndex=(photoIndex+n+slides(detailItem).length)%slides(detailItem).length;showDetail()}
 document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>changeTab(b.dataset.tab)));
 document.querySelectorAll('[data-home]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();changeTab('airsoft')}));
@@ -65,6 +66,85 @@ addSwipe($('#detail-content'),'.detail-photo',(_g,dir)=>step(dir));
 $('#close').addEventListener('click',()=>dialog.close());dialog.addEventListener('close',()=>{document.body.style.overflow=''});dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close()});
 document.addEventListener('keydown',e=>{if(!dialog.open)return;if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}if(e.key==='ArrowRight'){e.preventDefault();step(1)}});
 window.addEventListener('hashchange',()=>{const t=location.hash.slice(1);if(D[t]&&t!==state.tab)changeTab(t)});
+
+// Featured collection: each slide links to an actual owned catalog item.
+const featuredData={
+ airsoft:[
+  {id:20,title:'M4 URGI',subtitle:'Возвращение в страйкбол',src:'assets/clean-air-20.webp',kind:'studio',tone:'teal'},
+  {id:23,title:'Glock 17 Gen5 MOS',subtitle:'Midnight Bronze',src:'assets/v8-glock-top.webp',kind:'photo',tone:'bronze'},
+  {id:24,title:'Staccato C',subtitle:'Индивидуальная расцветка Cerakote',src:'assets/v5-personal-staccato-paint.webp',kind:'photo',tone:'teal'},
+  {id:17,title:'Colt Series 70',subtitle:'Классика вестерна',src:'assets/v5-personal-colt-western.webp',kind:'photo',tone:'bronze'},
+  {id:22,title:'STI DVC 3Gun',subtitle:'Вдохновение эстетикой «Джона Уика»',src:'assets/v5-cut-web-a-22-01.webp',kind:'cut',tone:'steel'},
+  {id:30,title:'Chris Costa M&P9',subtitle:'Коллекционная версия ATEi',src:'assets/v5-personal-costa-right.webp',kind:'photo',tone:'steel'},
+  {id:14,title:'Mk46 Mod 0',subtitle:'Работа Руслана Гатальского',src:'assets/clean-air-14.webp',kind:'studio',tone:'teal'},
+ ],
+ knives:[
+  {id:2,title:'Дага Кирилла Тундры',subtitle:'Авторская работа и ажурная гарда',src:'assets/v5-personal-daga-set.webp',kind:'photo',tone:'bronze'},
+  {id:38,title:'Microtech Bounty Hunter',subtitle:'Фактура и цвет',src:'assets/v5-cut-web-k-38-01.webp',kind:'cut',tone:'olive'},
+  {id:29,title:'Daggerr Navaja de Combate',subtitle:'Красная рукоять',src:'assets/v5-cut-knife-282.webp',kind:'cut',tone:'red'},
+  {id:1,title:'Боуи Кирилла Тундры',subtitle:'Авторский клинок',src:'assets/v5-cut-knife-19.webp',kind:'cut',tone:'bronze'},
+  {id:3,title:'Cold Steel Espada',subtitle:'Характерный силуэт',src:'assets/web-k-03-04.webp',kind:'studio',tone:'steel'},
+  {id:17,title:'Spyderco Respect',subtitle:'Классический Bowie',src:'assets/web-k-17-01.webp',kind:'studio',tone:'olive'},
+  {id:41,title:'Leatherman Charge Plus',subtitle:'G10 Orange',src:'assets/web-k-41-03.webp',kind:'studio',tone:'red'},
+ ]
+};
+const featured=$('#featured'), featuredStage=$('#featured-stage'), featuredDots=$('#featured-dots'), featurePause=$('#featured-pause');
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+let featuredTab=null,featuredIndex=0,featuredTimer=0,featureManualPause=reducedMotion.matches,featuredHovered=false,featuredFocus=false,featuredVisible=true,featureTouch=null,featureIgnoreClick=0;
+const currentFeatures=()=>featuredData[state.tab].filter(p=>D[state.tab].some(x=>x.id===p.id&&x.owned));
+function featurePauseUI(){
+ featurePause.innerHTML=featureManualPause?'▶':'<span aria-hidden="true">Ⅱ</span>';
+ featurePause.setAttribute('aria-label',featureManualPause?'Возобновить автопоказ':'Приостановить автопоказ');
+ featurePause.title=featurePause.getAttribute('aria-label');
+ featurePause.setAttribute('aria-pressed',String(featureManualPause));
+}
+function scheduleFeatured(){
+ clearTimeout(featuredTimer);featuredTimer=0;
+ if(featureManualPause||featuredHovered||featuredFocus||!featuredVisible||document.hidden||dialog.open||currentFeatures().length<2)return;
+ featuredTimer=setTimeout(()=>{showFeatured(featuredIndex+1);},4000);
+}
+function showFeatured(i){
+ const slides=currentFeatures();if(!slides.length){featured.hidden=true;return}
+ featured.hidden=false;featuredIndex=(i+slides.length)%slides.length;
+ const p=slides[featuredIndex];
+ featured.dataset.tone=p.tone;featured.dataset.kind=p.kind;
+ const previous=featuredStage.querySelector('.feature-slide');
+ const frame=document.createElement('div');frame.className='feature-slide';
+ frame.innerHTML=`<div class="feature-art" data-art="${p.kind}"><button type="button" class="feature-image-wrap" data-feature-detail="${p.id}" aria-label="Открыть карточку: ${esc(p.title)}"><img src="${esc(p.src)}" alt="" draggable="false"></button></div><div class="feature-copy"><div class="feature-overline">Избранное из коллекции</div><h2>${esc(p.title)}</h2><p>${esc(p.subtitle)}</p><button class="feature-open" data-feature-detail="${p.id}">Открыть карточку <span aria-hidden="true">↗</span></button></div>`;
+ if(previous){previous.inert=true;previous.classList.add('feature-out');setTimeout(()=>previous.remove(),380)}
+ featuredStage.append(frame);
+ requestAnimationFrame(()=>frame.classList.add('feature-in'));
+ featuredDots.querySelectorAll('button').forEach((b,j)=>{b.classList.toggle('active',j===featuredIndex);b.setAttribute('aria-pressed',String(j===featuredIndex))});
+ // Preload the next photo so auto-advance never reveals an empty frame.
+ const next=new Image();next.src=slides[(featuredIndex+1)%slides.length].src;
+ scheduleFeatured();
+}
+function renderFeatured(){
+ if(featuredTab===state.tab)return;
+ featuredTab=state.tab;featuredStage.innerHTML='';featuredIndex=0;
+ const slides=currentFeatures();
+ featuredDots.innerHTML=slides.map((p,i)=>`<button data-feature-index="${i}" aria-label="${esc(p.title)}" aria-pressed="false"></button>`).join('');
+ featurePauseUI();showFeatured(0)
+}
+function chooseFeatured(i){showFeatured(i)}
+$('#featured-prev').addEventListener('click',()=>chooseFeatured(featuredIndex-1));
+$('#featured-next').addEventListener('click',()=>chooseFeatured(featuredIndex+1));
+featuredDots.addEventListener('click',e=>{const b=e.target.closest('[data-feature-index]');if(b)chooseFeatured(Number(b.dataset.featureIndex))});
+featurePause.addEventListener('click',()=>{featureManualPause=!featureManualPause;featurePauseUI();scheduleFeatured()});
+featuredStage.addEventListener('click',e=>{if(Date.now()<featureIgnoreClick)return;const b=e.target.closest('[data-feature-detail]');if(b){detail(b.dataset.featureDetail);scheduleFeatured()}});
+featuredStage.addEventListener('touchstart',e=>{if(e.touches.length===1)featureTouch={x:e.touches[0].clientX,y:e.touches[0].clientY};},{passive:true});
+featuredStage.addEventListener('touchend',e=>{if(!featureTouch||!e.changedTouches.length)return;let dx=e.changedTouches[0].clientX-featureTouch.x,dy=e.changedTouches[0].clientY-featureTouch.y;featureTouch=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.4){featureIgnoreClick=Date.now()+350;chooseFeatured(featuredIndex+(dx<0?1:-1));}},{passive:true});
+featuredStage.addEventListener('touchcancel',()=>{featureTouch=null},{passive:true});
+featured.addEventListener('mouseenter',()=>{featuredHovered=true;scheduleFeatured()});
+featured.addEventListener('mouseleave',()=>{featuredHovered=false;scheduleFeatured()});
+featured.addEventListener('focusin',()=>{featuredFocus=true;scheduleFeatured()});
+featured.addEventListener('focusout',e=>{if(!featured.contains(e.relatedTarget)){featuredFocus=false;scheduleFeatured()}});
+featured.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();chooseFeatured(featuredIndex+(e.key==='ArrowLeft'?-1:1))}});
+document.addEventListener('visibilitychange',scheduleFeatured);
+dialog.addEventListener('close',scheduleFeatured);
+if('IntersectionObserver' in window)new IntersectionObserver(entries=>{featuredVisible=entries[0].isIntersecting;scheduleFeatured()},{threshold:.15}).observe(featured);
+reducedMotion.addEventListener?.('change',()=>{if(reducedMotion.matches){featureManualPause=true;featurePauseUI();scheduleFeatured()}});
+
 $('#hero-count').textContent=D.airsoft.length+D.knives.length;render();
 
 // Direction-aware return navigation; original filters stay at the top of the document.
