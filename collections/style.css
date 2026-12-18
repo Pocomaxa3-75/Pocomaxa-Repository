@@ -397,3 +397,7 @@ body[data-collection=knives] .scroll-dock{background:#35362deb}
   .feature-caption>span{font-size:11px}
 }
 @media(min-width:651px) and (max-width:1000px){.featured-stage{height:clamp(255px,35vw,340px)}}
+/* V12: enough vertical safety margin for the whole original silhouette. */
+@media(min-width:1001px){.featured-stage{height:clamp(325px,30.5vw,460px)}}
+.feature-image-wrap[data-art="photo"] img{object-position:center 37%!important}
+@media(max-width:650px){.feature-image-wrap[data-art="photo"] img{object-position:center!important}}

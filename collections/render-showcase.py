@@ -1,6 +1,6 @@
 # Render the website's nondestructive photographic composition: original image + generated background.
 # Original files are read-only. Mask applied as a display clipping path, not generative reconstruction.
-import json, pathlib, subprocess, base64, tempfile, io
+import json, pathlib, subprocess, base64, tempfile, io, sys
 from PIL import Image
 from xml.sax.saxutils import escape
 root=pathlib.Path(__file__).parent
@@ -9,6 +9,7 @@ assets=root/'assets'
 def dataurl(p):
     buf=io.BytesIO(); Image.open(p).convert('RGB').save(buf,format='PNG'); return 'data:image/png;base64,'+base64.b64encode(buf.getvalue()).decode()
 for name,p in items.items():
+    if len(sys.argv)>1 and name not in sys.argv[1:]: continue
     src=assets/p['original']; bg=assets/f"hero-bg-v11-{p['background']}.webp"
     iw,ih=Image.open(src).size; crop=p.get('crop',[0,0,iw,ih])
     scale=600/(crop[2]-crop[0]); x,y=-crop[0]*scale,-crop[1]*scale
@@ -23,5 +24,5 @@ for name,p in items.items():
     with tempfile.TemporaryDirectory() as td:
         path=pathlib.Path(td)/'scene.svg'; path.write_text(svg); dest=pathlib.Path(td)/'scene.png'
         subprocess.run(['inkscape',str(path),'--export-filename='+str(dest)],check=True,capture_output=True)
-        im=Image.open(dest).convert('RGB'); im.save(assets/f'hero-v11-{name}.webp',quality=88,method=6)
+        im=Image.open(dest).convert('RGB'); im.thumbnail((1400,1050)); im.save(assets/p['processed'],quality=84,method=6)
     print(name,flush=True)

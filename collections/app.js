@@ -82,7 +82,7 @@ const featuredData={
       "src": "assets/hero-v11-urgi.webp",
       "kind": "photo",
       "tone": "steel",
-      "position": "center 42%"
+      "position": "center 37%"
     },
     {
       "id": 23,
@@ -91,7 +91,7 @@ const featuredData={
       "src": "assets/hero-v11-glock.webp",
       "kind": "photo",
       "tone": "steel",
-      "position": "center 42%"
+      "position": "center 37%"
     },
     {
       "id": 17,
@@ -100,7 +100,7 @@ const featuredData={
       "src": "assets/hero-v11-colt.webp",
       "kind": "photo",
       "tone": "steel",
-      "position": "center 42%"
+      "position": "center 37%"
     },
     {
       "id": 30,
@@ -109,7 +109,7 @@ const featuredData={
       "src": "assets/hero-v11-costa.webp",
       "kind": "photo",
       "tone": "steel",
-      "position": "center 42%"
+      "position": "center 37%"
     }
   ],
   "knives": [
@@ -117,10 +117,10 @@ const featuredData={
       "id": 2,
       "title": "Дага Кирилла Тундры",
       "subtitle": "Авторская работа и ажурная гарда",
-      "src": "assets/hero-v11-daga.webp",
+      "src": "assets/hero-v12-daga.webp",
       "kind": "photo",
       "tone": "bronze",
-      "position": "center 42%"
+      "position": "center 37%"
     },
     {
       "id": 38,
@@ -129,7 +129,7 @@ const featuredData={
       "src": "assets/hero-v11-microtech.webp",
       "kind": "photo",
       "tone": "bronze",
-      "position": "center 42%"
+      "position": "center 37%"
     },
     {
       "id": 1,
@@ -138,7 +138,7 @@ const featuredData={
       "src": "assets/hero-v11-bowie.webp",
       "kind": "photo",
       "tone": "bronze",
-      "position": "center 42%"
+      "position": "center 37%"
     },
     {
       "id": 41,
@@ -147,7 +147,7 @@ const featuredData={
       "src": "assets/hero-v11-leatherman.webp",
       "kind": "photo",
       "tone": "bronze",
-      "position": "center 42%"
+      "position": "center 37%"
     }
   ]
 };
