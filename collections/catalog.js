@@ -721,8 +721,11 @@ window.CATALOG = {
           "category": "Базовая реплика",
           "items": [
             {
-              "name": "Пистолет ACTION ARMY AAP01 ASSASSIN GBB TAN (AAP01-TAN)",
-              "status": "owned"
+              "name": "Газовый пистолет Action Army AAP-01 Assassin, TAN",
+              "status": "owned",
+              "links": [
+                "https://airsoft-rus.ru/catalog/1030/474518/"
+              ]
             }
           ]
         },
@@ -730,24 +733,72 @@ window.CATALOG = {
           "category": "Внешние детали",
           "items": [
             {
-              "name": "AiRReX Custom-B Алюминиевый верхний ресивер с ЧПУ, овальный комплект для Action Army AAP-01, серебристый",
+              "name": "Верхний ресивер AiRReX Custom-B, овальный, CNC алюминий, серебристый",
               "status": "owned"
             },
             {
-              "name": "COVERT AAP-01 CNC ALU-T6 UPPER RECEIVER BODY BUILDER",
+              "name": "Верхний ресивер COVERT Body Builder, CNC алюминий T6",
               "status": "planned"
             },
             {
-              "name": "CTM 14568 AAP-01 Pistol Grip",
-              "status": "planned"
+              "name": "Рукоять CTM для AAP-01 (14568)",
+              "status": "planned",
+              "links": [
+                "https://zorg.pro/catalog/?q=CTM+AAP-01+Pistol+Grip&s=%D0%9D%D0%B0%D0%B9%D1%82%D0%B8"
+              ]
             },
             {
-              "name": "CTM FUKU-2 AAP-01 RMR Mount - CNC Aluminum",
+              "name": "Крепление коллиматора CTM FUKU-2 RMR, CNC алюминий",
+              "status": "owned",
+              "links": [
+                "https://zorg.pro/catalog/action_army_aap01/ctm_14616_aap_01_cnc_rmr_mount_black/"
+              ]
+            },
+            {
+              "name": "Рукоятка Action Army AAP-01/AAP-01C, Type 1, CNC, чёрная",
               "status": "owned"
             },
             {
-              "name": "Action Army AAP-01 & AAP-01C CNC Charging Handle Type 1 - Black",
-              "status": "owned"
+              "name": "Удлинённая рукоятка TTI для AAP-01, чёрная (TTI-P0002-BK)",
+              "status": "planned",
+              "links": [
+                "https://zorg.pro/catalog/action_army_aap01/tti_14487_selector_switch_charge_handle_bk/",
+                "https://airsoft-rus.ru/catalog/22762/492994/"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "Hop-up",
+          "items": [
+            {
+              "name": "Камера hop-up Action Army AAP-01 с регулировочным колесом (12092)",
+              "status": "owned",
+              "links": [
+                      "https://www.ebay.com/itm/266699859664",
+                "https://www.skirmshop.co.uk/aap01-wheel-adjustable-hop-up-chamber.html"
+              ]
+            },
+            {
+              "name": "Внутренний ствол Maple Leaf Crazy Jet, 131 мм (12430)",
+              "status": "planned",
+              "links": [
+                "https://zorg.pro/catalog/action_army_aap01/maple_leaf_12430_131mm_crazy_jet_inner_barrel_for_aac_aap_01/"
+              ]
+            },
+            {
+              "name": "Вогнутый прижим Stalker Panthera Fat, CNC алюминий",
+              "status": "planned",
+              "links": [
+                "https://www.skirmshop.es/en/cnc-aluminium-panthera-fat-concave-nub-aap-01-krak.html"
+              ]
+            },
+            {
+              "name": "Резинка hop-up Modify X-Range GBB/VSR-10, 55°",
+              "status": "planned",
+              "links": [
+                "https://www.modify-tech.co/products/x-range-hop-up-bucking"
+              ]
             }
           ]
         },
@@ -755,112 +806,166 @@ window.CATALOG = {
           "category": "Страйкбольные внутренние компоненты",
           "items": [
             {
-              "name": "Action Army 12092 AAP01 Wheel Adjustable Hop-Up Chamber",
+              "name": "Облегчённый газовый блок COWCOW, серебристый (CCT-AAP01-016)",
+              "status": "planned",
+              "links": [
+                "https://zorg.pro/catalog/?q=COWCOW+AAP01+Ultra+Lightweight+Blowback+Unit&s=%D0%9D%D0%B0%D0%B9%D1%82%D0%B8"
+              ]
+            },
+            {
+              "name": "Алюминиевая направляющая COWCOW",
+              "status": "planned",
+              "links": [
+                "https://zorg.pro/catalog/action_army_aap01/cowcow_12899_aap01_aluminium_guide_rod_set_black_cct_aap01_007/"
+              ]
+            },
+            {
+              "name": "Алюминиевый блок сопла COWCOW (13607)",
+              "status": "planned",
+              "links": [
+                "https://zorg.pro/catalog/action_army_aap01/cowcow_13607_aap01_aluminum_nozzle_block/"
+              ]
+            },
+            {
+              "name": "Комплект пластикового сопла COWCOW (CCT-AAP01-003)",
+              "status": "planned",
+              "links": [
+                "https://zorg.pro/catalog/action_army_aap01/cowcow_12895_aap01_enhance_plastic_nozzle_set_cct_aap01_003/",
+                "https://www.ebay.com/itm/394920733497"
+              ]
+            },
+            {
+              "name": "Стальная пластина CTM AAP-01/C, CNC",
+              "status": "planned",
+              "links": [
+                "https://zorg.pro/catalog/action_army_aap01/aap_01_stainless_steel_selector_plate/",
+                "https://shop.jkarmy.com/ctm-tac-aap-01-6061-selector-platefor-action-army-aap01-pistol-airsoft.html"
+              ]
+            },
+            {
+              "name": "Комплект пружин Stalker Ultimate, 8 шт.",
+              "status": "planned",
+              "links": [
+                "https://www.skirmshop.es/es/aap-01-ultimate-spring-set-8pcs.html"
+              ]
+            },
+            {
+              "name": "Облегчённый затвор CTM Advanced Bolt Lite, алюминий 7075",
+              "status": "owned",
+              "links": [
+                "https://zorg.pro/catalog/action_army_aap01/ctm_14578_aap_01_7075_advanced_bolt_lite_sv/"
+              ]
+            },
+            {
+              "name": "Алюминиевая направляющая CTM AAP-01/C, CNC",
+              "status": "owned",
+              "links": [
+                "https://zorg.pro/catalog/?q=CTM+AAP-01+CNC+Aluminium+Guide+Rod&s=%D0%9D%D0%B0%D0%B9%D1%82%D0%B8"
+              ]
+            },
+            {
+              "name": "Блок сопла CTM AAP-01/C, алюминий 6061 CNC",
+              "status": "owned",
+              "links": [
+                "https://zorg.pro/catalog/?q=CTM+AAP-01%2FC+6061+CNC+Nozzle+Block&s=%D0%9D%D0%B0%D0%B9%D1%82%D0%B8"
+              ]
+            },
+            {
+              "name": "Стальной корпус механизма COWCOW (CCT-AAP01-025)",
+              "status": "planned",
+              "links": [
+                "https://zorg.pro/catalog/action_army_aap01/cowcow_12911_aap01_ss_hammer_housing_cct_aap01_025/"
+              ]
+            },
+            {
+              "name": "Стальной комплект механизма COWCOW (CCT-AAP01-001)",
+              "status": "planned",
+              "links": [
+                "https://zorg.pro/catalog/action_army_aap01/cowcow_12893_aap01_ss_hammer_set_cct_aap01_001/"
+              ]
+            },
+            {
+              "name": "Стальной комплект механизма CTM AAP-01/C с фиксатором",
+              "status": "owned",
+              "links": [
+                "https://zorg.pro/catalog/action_army_aap01/ctm_14566_aap_01_stainless_steel_hammer_set_fire_pin_lock/",
+                "https://shop.jkarmy.com/ctm-0133.html"
+              ]
+            },
+            {
+              "name": "Спусковой блок Action Army AAP-01",
+              "status": "planned",
+              "links": [
+                "https://umbrellaarmory.eu/products/aap01-trigger-unit"
+              ]
+            },
+            {
+              "name": "Стальной спусковой рычаг COWCOW (13468)",
+              "status": "planned",
+              "links": [
+                "https://zorg.pro/catalog/action_army_aap01/cowcow_13468_aap01_steel_trigger_lever/"
+              ]
+            },
+            {
+              "name": "Алюминиевый корпус спускового блока COWCOW",
+              "status": "planned",
+              "links": [
+                "https://zorg.pro/catalog/action_army_aap01/cowcow_14362_aap01_aluminum_enhanced_trigger_housing_silver/"
+              ]
+            },
+            {
+              "name": "Регулируемый спусковой крючок Action Army, чёрный (U01-023-1)",
+              "status": "planned",
+              "links": [
+                "https://zorg.pro/catalog/action_army_aap01/action_army_11823_u01_023_1_aap01_adjustable_trigger_bk/"
+              ]
+            },
+            {
+              "name": "Комплект пружин CTM AAP-01/AAP-01C, 200%",
               "status": "owned"
             },
             {
-              "name": "Maple Leaf 12430 131mm Crazy Jet Inner Barrel for AAC AAP-01",
-              "status": "planned"
-            },
-            {
-              "name": "STALKER CNC Aluminium Panthera Fat concave Nub (AAP01, Kraken, MWS, AEG)",
-              "status": "planned"
-            },
-            {
-              "name": "Modify X-Range Hop Up Bucking for GBB/ VSR-10 (55°)",
-              "status": "planned"
-            },
-            {
-              "name": "COWCOW 12906 AAP01 Ultra Lightweight Blowback Unit - Silver CCT-AAP01-016",
-              "status": "planned"
-            },
-            {
-              "name": "COWCOW AAP01 ALUMINIUM GUIDE ROD",
-              "status": "planned"
-            },
-            {
-              "name": "COWCOW COWCOW 13607 AAP01 Aluminum Nozzle Block",
-              "status": "planned"
-            },
-            {
-              "name": "COWCOW 12895 AAP01 Enhance Plastic Nozzle Set CCT-AAP01-003",
-              "status": "planned"
-            },
-            {
-              "name": "STALKER AAP01 Ultimate Spring Set (8pcs)",
-              "status": "planned"
-            },
-            {
-              "name": "CTM AAP-01 7075 Advanced Bolt Lite",
+              "name": "Нелинейная возвратная пружина CTM AAP-01/AAP-01C, 160%",
               "status": "owned"
             },
             {
-              "name": "CTM AAP-01/C CNC Aluminium Guide Rod",
-              "status": "owned"
+              "name": "Комплект пружин COWCOW (CCT-AAP01-045)",
+              "status": "planned",
+              "links": [
+                "https://zorg.pro/catalog/action_army_aap01/cowcow_14371_aap01_hammer_spring_set/"
+              ]
             },
             {
-              "name": "CTM AAP-01/C 6061 CNC Nozzle Block",
-              "status": "owned"
-            },
-            {
-              "name": "COWCOW 12911 AAP01 SS Hammer Housing CCT-AAP01-025",
+              "name": "Комплект стальных штифтов COWCOW (14368)",
               "status": "planned"
             },
             {
-              "name": "COWCOW AAP01 SS HAMMER SET CCT-AAP01-001",
-              "status": "planned"
+              "name": "Алюминиевый фиксатор верхнего ресивера COWCOW",
+              "status": "planned",
+              "links": [
+                "https://zorg.pro/catalog/?q=COWCOW+AAP01+Upper+Lock&s=%D0%9D%D0%B0%D0%B9%D1%82%D0%B8"
+              ]
             },
             {
-              "name": "CTM AAP-01/C Stainless Steel Hammer Set + Fire Pin Lock",
-              "status": "owned"
+              "name": "Переключатель предохранителя Action Army",
+              "status": "planned",
+              "links": [
+                "https://umbrellaarmory.eu/products/aap01-safety-switch?variant=46933111767374"
+              ]
             },
             {
-              "name": "Action Army AAP-01 Trigger Unit",
-              "status": "planned"
+              "name": "Комплект винтов Stalker A4 из нержавеющей стали",
+              "status": "planned",
+              "links": [
+                "https://www.skirmshop.nl/en/aap-01-marine-grade-stainless-steel-screw-set.html"
+              ]
             },
             {
-              "name": "COWCOW 13468 AAP01 Steel Trigger Lever",
-              "status": "planned"
-            },
-            {
-              "name": "COWCOW AAP01 Aluminum Enhanced Trigger Housing",
-              "status": "planned"
-            },
-            {
-              "name": "Action Army 11823 U01-023-1 AAP01 Adjustable trigger-BK",
-              "status": "planned"
-            },
-            {
-              "name": "CTMA 200% Performance Recoil & Air Nozzle Springs For AAP-01 / AAP-01C",
-              "status": "owned"
-            },
-            {
-              "name": "CTMA 160% Non-Linear Performance Recoil Spring For AAP-01 / AAP-01C",
-              "status": "owned"
-            },
-            {
-              "name": "COWCOW AAP01 Hammer Spring Set CCT-AAP01-045",
-              "status": "planned"
-            },
-            {
-              "name": "COWCOW 14368 AAP01 S.S. Pin Set",
-              "status": "planned"
-            },
-            {
-              "name": "COWCOW AAP01 ALUMINUM UPPER LOCK",
-              "status": "planned"
-            },
-            {
-              "name": "Action Army AAP-01 Safety SWITCH",
-              "status": "planned"
-            },
-            {
-              "name": "STALKER AAP-01 Marine Grade Stainless Steel Screw Set (This set contains high grade A4 stainless steel upgrade screws for the AAP-01 upper receiver and internals)",
-              "status": "planned"
-            },
-            {
-              "name": "Keystone Capa Customs - AAP-01 Screw Replacement Kit",
-              "status": "planned"
+              "name": "Комплект запасных винтов Keystone Capa Customs",
+              "status": "planned",
+              "links": [
+                "https://takeoneairsoft.com/products/keystone-capa-customs-aap-01-screw-replacement-kit"
+              ]
             }
           ]
         },
@@ -868,16 +973,25 @@ window.CATALOG = {
           "category": "Магазины и аксессуары",
           "items": [
             {
-              "name": "CTM 14556 AAP-Holster BK",
-              "status": "planned"
+              "name": "Кобура CTM AAP-Holster, чёрная (14556)",
+              "status": "planned",
+              "links": [
+                "https://zorg.pro/catalog/kabury_podsumki/ctm_14556_aap_holster_bk/"
+              ]
             },
             {
-              "name": "WE 11800 GAS LONG magazine for Glock 17/18c",
-              "status": "planned"
+              "name": "Удлинённый газовый магазин WE для Glock 17/18C (11800)",
+              "status": "planned",
+              "links": [
+                "https://zorg.pro/catalog/magaziny_gbb_i_nbb_pistolety/we_11800_gas_long_magazine_for_glock_17_18c/"
+              ]
             },
             {
-              "name": "Vector Optics Frenzy Red Dot Pistol Sight Waterproof 1X22X26 MOS FDE SCRD-58",
-              "status": "planned"
+              "name": "Коллиматор Vector Optics Frenzy 1×22×26 MOS, FDE (SCRD-58)",
+              "status": "planned",
+              "links": [
+                "https://www.ebay.com/itm/126326059145"
+              ]
             }
           ]
         }
@@ -964,36 +1078,45 @@ window.CATALOG = {
           "category": "Базовая реплика",
           "items": [
             {
-              "name": "GHK 10694 URG-I 14.5 Inch , 6mm GBBR (Colt Licensed) V3",
-              "status": "owned"
+              "name": "Газовый карабин GHK URG-I V3, 14,5″, лицензия Colt",
+              "status": "owned",
+              "links": [
+                "https://zorg.pro/catalog/avtomaty_gbb/ghk_10694_urg_i_14_5_inch_6mm_gbbr_colt_licensed_v2/"
+              ]
             }
           ]
         },
         {
-          "category": "Внешние компоненты",
+          "category": "Внешнее оснащение",
           "items": [
             {
-              "name": "Magpul MOE SL Carbine Stock - FDE",
+              "name": "Лёгкий алюминиевый имитатор глушителя SIG Sauer, DE, 127 г",
               "status": "owned"
             },
             {
-              "name": "BCM Jack Carr Mod 4 Pistol Grip - FDE",
+              "name": "Быстросъёмный имитатор SureFire RC3 от Angru Gun",
               "status": "owned"
             },
             {
-              "name": "Bravo Company Vertical Grip Mod 3 - FDE",
+              "name": "Двухточечный ремень WarBull",
+              "status": "owned",
+              "links": [
+                "https://www.amazon.com/dp/B0CGX7HDDR"
+              ]
+            },
+            {
+              "name": "Быстросъёмная антабка Magpul QD",
+              "status": "owned",
+              "links": [
+                "https://www.amazon.com/gp/product/B00HKBSQ26"
+              ]
+            },
+            {
+              "name": "Приклад Magpul MOE SL, FDE",
               "status": "owned"
             },
             {
-              "name": "BCM MCMR 5.5\" Rail Panel Kit - MLOK Compatible - 5 pack Flat Dark Earth",
-              "status": "owned"
-            },
-            {
-              "name": "Magpul QD Sling Swivel",
-              "status": "owned"
-            },
-            {
-              "name": "Sig Sauer ультралёгкий алюминиевый глушитель DE (127г)",
+              "name": "Накладки на цевьё BCM MCMR M-LOK, 5,5″, FDE, 5 шт.",
               "status": "owned"
             }
           ]
@@ -1002,109 +1125,193 @@ window.CATALOG = {
           "category": "Оптика и аксессуары",
           "items": [
             {
-              "name": "SIG SAUER TANGO 6T FFP",
-              "status": "owned"
+              "name": "Трассерная насадка Eshooter Flare M BT с центрирующим корпусом",
+              "status": "owned",
+              "links": [
+                "https://eshooter-world.com/products/eshooter-flare-m-bt-tracer-unit"
+              ]
             },
             {
-              "name": "Nightforce Ultra 30mm - Высота 1.93\" (4,9см)",
-              "status": "owned"
+              "name": "Оптический прицел SIG Sauer TANGO 6T FFP",
+              "status": "owned",
+              "links": [
+                "https://vk.com/photo-203488348_457239900"
+              ]
             },
             {
-              "name": "OLIGHT Odin S",
-              "status": "owned"
+              "name": "Кронштейн Nightforce Ultra, 30 мм, высота 1,93″ (4,9 см)",
+              "status": "owned",
+              "links": [
+                "https://vk.com/photo-203488348_457241799"
+              ]
             },
             {
-              "name": "WarBull 2 Point Rifle Sling",
-              "status": "owned"
-            },
-            {
-              "name": "Eshooter Flare M BT + центрирующий корпус",
-              "status": "owned"
+              "name": "Фонарь Olight Odin S",
+              "status": "owned",
+              "links": [
+                "https://www.amazon.com/dp/B0D1FHCN5P"
+              ]
             }
           ]
         },
         {
-          "category": "Страйкбольные внутренние компоненты и ЗИП",
+          "category": "Магазины",
           "items": [
             {
-              "name": "UNICORN 15078 430mm Nitroflon Coating 6.03MM",
+              "name": "Механический магазин G&G G2 для M4/M16, 90 шаров, чёрный (G-08-148)",
               "status": "owned"
             },
             {
-              "name": "Maple Leaf 8214 MR 70 degree Hop Up Bucking for Marui",
-              "status": "owned"
-            },
-            {
-              "name": "Maple Leaf 8214 MR 60 degree Hop Up Bucking for Marui",
-              "status": "owned"
-            },
-            {
-              "name": "Maple Leaf 8214 MR 50 degree Hop Up Bucking for Marui",
-              "status": "owned"
-            },
-            {
-              "name": "4UAD 18446 \"4UANTUM Magnus Pro\" AR TDC HOP-UP Chamber Set",
-              "status": "owned"
-            },
-            {
-              "name": "Стальная педалька для механ G&G",
-              "status": "planned"
-            },
-            {
-              "name": "GHK M4 V3 KIT For GHK M4 GBB (V3 original part / V2 Upgrade Kit)",
-              "status": "owned"
-            },
-            {
-              "name": "SAMOON NPAS Nozzle for GHK (M4 V3)",
-              "status": "owned"
-            },
-            {
-              "name": "M4 Steel Chamber Base for GHK M4",
-              "status": "owned"
-            },
-            {
-              "name": "RA-TECH Magic Pin for GHK M4",
-              "status": "owned"
-            },
-            {
-              "name": "Кольца для фиксации ствола внутри цевья",
-              "status": "owned"
+              "name": "Облегчённый газовый магазин GHK GMAG V3 для M4/G5, 35 шаров, чёрный",
+              "status": "owned",
+              "links": [
+                "https://samoon.com.tw/gmag-gas-mag-v3"
+              ]
             }
           ]
         },
         {
-          "category": "Пневматическая система и магазины",
+          "category": "Страйкбольные внутренние компоненты",
           "items": [
             {
-              "name": "Conversion to ABBR",
-              "status": "owned"
+              "name": "Внутренний ствол Unicorn Nitroflon, 430 мм, 6,03 мм (15078)",
+              "status": "owned",
+              "links": [
+                "https://zorg.pro/catalog/stvoliki_vsr/unicorn_16883_430mm_nitroflon_coating_6_03mm_ultimate_precision_inner_barrel_for_vsr/"
+              ]
+            },
+            {
+              "name": "Резинка hop-up Maple Leaf MR, 70°",
+              "status": "owned",
+              "links": [
+                "https://zorg.pro/catalog/rezinki_hop_up_gbb/maple_leaf_8212_mr_70_degree_hop_up_bucking_for_marui_we_vsr_10/"
+              ]
+            },
+            {
+              "name": "Резинка hop-up Maple Leaf MR, 60°",
+              "status": "owned",
+              "links": [
+                "https://zorg.pro/catalog/rezinki_hop_up_gbb/maple_leaf_8213_mr_60_degree_hop_up_bucking_for_marui_we_vsr_10/"
+              ]
+            },
+            {
+              "name": "Резинка hop-up Maple Leaf MR, 50°",
+              "status": "owned",
+              "links": [
+                "https://zorg.pro/catalog/rezinki_hop_up_gbb/maple_leaf_8214_mr_50_degree_hop_up_bucking_for_marui_we_vsr_10/"
+              ]
+            },
+            {
+              "name": "Регулятор газового сопла SAMOON NPAS (15975)",
+              "status": "owned",
+              "links": [
+                "https://zorg.pro/catalog/ghk_m4/samoon_npas_15975_nozzle_regulator_for_ghk_ghk_patented_authorization/"
+              ]
+            },
+            {
+              "name": "Газовое сопло SAMOON NPAS для GHK M4 (15964)",
+              "status": "owned",
+              "links": [
+                "https://zorg.pro/catalog/ghk_m4/samoon_15964_npas_nozzle_for_ghk_m4/"
+              ]
+            },
+            {
+              "name": "Камера hop-up Maple Leaf для GHK M4 GBB",
+              "status": "owned",
+              "links": [
+                "https://zorg.pro/catalog/vfc_m4_gbb/maple_leaf_16434_aluminum_cnc_hop_up_chamber_set_for_vfc_ghk_m4_ar_gbb/"
+              ]
+            },
+            {
+              "name": "Камера hop-up 4UAD 4UANTUM Magnus Pro AR TDC",
+              "status": "owned",
+              "links": [
+                "https://zorg.pro/catalog/vfc_m4_gbb/4uad_18446_4uantum_magnus_pro_ar_tdc_hop_up_chamber_set_knob_adjustment_for_vfc_ghk_ar_m4_gbb_series/"
+              ]
+            },
+            {
+              "name": "Комплект GHK M4 V3 (оригинальные детали V3 / комплект обновления V2)",
+              "status": "owned",
+              "links": [
+                "https://samoon.com.tw/m4v3-kit"
+              ]
+            },
+            {
+              "name": "Газовое сопло SAMOON NPAS для GHK M4 V3",
+              "status": "owned",
+              "links": [
+                "https://samoon.com.tw/samoon-npas-noz"
+              ]
+            },
+            {
+              "name": "Стальная основа камеры GHK M4",
+              "status": "owned",
+              "links": [
+                "https://samoon.com.tw/m4-steel-chamber"
+              ]
+            },
+            {
+              "name": "Штифт RA-TECH Magic Pin для GHK M4",
+              "status": "planned",
+              "links": [
+                "https://samoon.com.tw/ra-m4-pin"
+              ]
+            },
+            {
+              "name": "Центрирующие кольца внутреннего ствола",
+              "status": "owned",
+              "links": [
+                "https://www.ozon.ru/product/igrushechnoe-oruzhie-3945740522/?at=1vKi1RHF4SvwHxTaKiWYHaUdj8w83Bxz&sh=bxIdV6qATw&__rr=1"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "Система ВВД",
+          "items": [
+            {
+              "name": "Комплект перевода страйкбольной реплики на ABBR",
+              "status": "owned",
+              "links": [
+                "https://vk.com/iva_custom?trackcode=ddbdac4dSSg36GYGhdbVuL1z1Fc2OEi_w7Bbi8xDXKW-pTR4hBONQ5hgqinrqum6pn_VTT8OUbfPrQf_H8GtLdDI&from=groups"
+              ]
             },
             {
               "name": "Доработка магазинов G&G G2",
               "status": "owned"
             },
             {
-              "name": "Линия: прямая и витая",
+              "name": "Магистрали ВВД: прямая и витая",
               "status": "owned"
             },
             {
-              "name": "Регулятор давления I.C.A.R-2 с головой On-Off",
-              "status": "owned"
+              "name": "Регулятор давления I.C.A.R-2 с клапаном On-Off",
+              "status": "owned",
+              "links": [
+                "https://vk.com/market/product/regulyator-davlenia-icar-2-bez-linii-163902272-8802714"
+              ]
             },
             {
-              "name": "Магазин механический G&G для M4/M16 G2, 90 шаров, Black (G-08-148)",
-              "status": "owned"
+              "name": "Стальная деталь магазина G&G",
+              "status": "planned",
+              "links": [
+                "https://vk.ru/wall-163902272_1579"
+              ]
             },
             {
               "name": "Транспортный баллон ВВД",
               "status": "owned"
             },
             {
-              "name": "Баллон PowAir ULTIMATE SERIES 1,7 л / 98 куб. см",
+              "name": "Баллон PowAir Ultimate Series, 1,7 л",
               "status": "owned"
             },
             {
-              "name": "Регулятор высокого давления Powair MaxReg с ASA на 360 градусов и двухпозиционным клапаном (300 бар / 4500 фунтов на кв. дюйм)",
+              "name": "Регулятор PowAir MaxReg, 300 бар / 4500 psi, ASA 360°, клапан On-Off",
+              "status": "owned"
+            },
+            {
+              "name": "Регулятор PowAir Performance Line, 0–230 psi, магистраль TwisterFlex",
               "status": "owned"
             }
           ]
@@ -1210,6 +1417,50 @@ window.CATALOG = {
           "kind": "source",
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
+        }
+      ],
+      "components": [
+        {
+          "category": "Базовая реплика",
+          "items": [
+            {
+              "name": "Газовый пистолет EMG STI DVC 3-GUN 2011 Hi-Capa 5.1",
+              "status": "owned",
+              "links": [
+                "https://www.redwolfairsoft.com/gas-blow-back-pistols-emg-emg-sti-international-dvc-3-gun-2011-gbb-pistol-threaded-barrel-version.html"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "Магазины и аксессуары",
+          "items": [
+            {
+              "name": "Газовый магазин EMG STI / TTI JW3 2011, Green Gas, 29 шаров",
+              "status": "owned",
+              "links": [
+                "https://www.redwolfairsoft.com/emg-tti-29rds-gas-magazine-for-emg-tti-2011-combat-master-island-barrel-version-standard.html"
+              ]
+            },
+            {
+              "name": "Пятка магазина EMG / STI 2011, чёрная, для TM/AW/WE/SAI DS 2011",
+              "status": "owned",
+              "links": [
+                "https://www.redwolfairsoft.com/emg-sti-international-2011-magazine-base-plate-for-tokoy-marui-aw-we-sai-ds-2011-gas-magazine-black.html"
+              ]
+            },
+            {
+              "name": "Удлинённый газовый магазин AW Custom Hi-Capa, Green Gas, 50 шаров",
+              "status": "owned",
+              "links": [
+                "https://www.redwolfairsoft.com/magazines-aw-custom-armorer-works-aw-custom-50-rds-green-gas-extended-magazine-for-tokyo-marui-we-aw-hi-capa-5-1.html"
+              ]
+            },
+            {
+              "name": "Кобура",
+              "status": "owned"
+            }
+          ]
         }
       ]
     },
@@ -1317,21 +1568,53 @@ window.CATALOG = {
           "category": "Базовая реплика",
           "items": [
             {
-              "name": "Umarex Glock 17 Gen 5 MOS GBB Airsoft Pistol (GHK) - Cerakote Aluminum Version UMX-26475",
+              "name": "Газовый пистолет Umarex / GHK Glock 17 Gen5 MOS, алюминиевый затвор Cerakote (UMX-26475)",
+              "status": "owned",
+              "links": [
+                "https://www.bangbang.com.hk/products/umarex-glock-17-gen-5-mos-gbb-airsoft-pistol-ghk-cerakote-aluminum-version?_pos=2&_sid=fb2ae45fb&_ss=r"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "Внешние детали",
+          "items": [
+            {
+              "name": "Комплект BFA: стальной затвор и внешний ствол для GHK G17 Gen5 MOS",
+              "status": "owned",
+              "links": [
+                "https://www.wgcshop.com/products/bfa-g175-kit-01"
+              ]
+            },
+            {
+              "name": "Стальная направляющая возвратной пружины BFA для GHK G17 Gen5 MOS",
+              "status": "owned",
+              "links": [
+                "https://www.wgcshop.com/products/bfa-g175-kit-02"
+              ]
+            },
+            {
+              "name": "Комплект адаптеров коллиматора GHK для Glock 17 Gen5 MOS",
+              "status": "owned",
+              "links": [
+                "https://www.bangbang.com.hk/products/ghk-mos-reflex-sight-adapter-set-for-umarex-ghk-glock-mos-model-glock-17-gen-5-mos-pre-order?_pos=36&_sid=fb2ae45fb&_ss=r"
+              ]
+            },
+            {
+              "name": "Покрытие Cerakote Midnight Bronze H-294",
               "status": "owned"
             }
           ]
         },
         {
-          "category": "Внешние компоненты и кастомизация",
+          "category": "Магазины",
           "items": [
             {
-              "name": "BFA Steel Slide & Outer Barrel for GHK G17 Gen5 MOS GBB Airsoft",
-              "status": "owned"
-            },
-            {
-              "name": "GHK MOS Reflex Sight Adapter Set for Umarex / GHK Glock MOS Model (Glock 17 Gen 5 MOS)",
-              "status": "owned"
+              "name": "Газовый магазин Umarex / GHK Glock 17 Gen5, 20 шаров",
+              "status": "owned",
+              "links": [
+                "https://www.bangbang.com.hk/products/umarex-glock-17-gen-5-gas-magazine-20-rounds-by-ghk?_pos=47&_sid=fb2ae45fb&_ss=r"
+              ]
             }
           ]
         },
@@ -1339,46 +1622,44 @@ window.CATALOG = {
           "category": "Страйкбольные внутренние компоненты",
           "items": [
             {
-              "name": "4UANTUM Umarex / GHK Glock 17 Gen 5 MOS GBB Magnus Pro Precision TDC Hop Up Chamber",
-              "status": "owned"
+              "name": "Камера hop-up 4UANTUM Magnus Pro TDC для GHK Glock 17 Gen5 MOS",
+              "status": "owned",
+              "links": [
+                "https://www.bangbang.com.hk/products/accessories-gbb-hop-ups-related-parts-4uantum-umarex-ghk-glock-17-gen-5-mos-gbb-magnus-pro-precision-tdc-hop-up-chamber?_pos=89&_sid=4f198bd81&_ss=r"
+              ]
             },
             {
-              "name": "4UANTUM Trigger for Glock GBB",
-              "status": "owned"
-            },
-            {
-              "name": "BFA Steel Recoil Spring Guide Set for GHK G17 Gen5 MOS GBB Airsoft",
-              "status": "owned"
+              "name": "Спусковой крючок 4UANTUM для Glock GBB",
+              "status": "owned",
+              "links": [
+                "https://barryboot.ru/shop/tproduct/759190968512-4uantum-trigger-for-glock-gbb"
+              ]
             }
           ]
         },
         {
-          "category": "Магазины и аксессуары",
+          "category": "Оптика и аксессуары",
           "items": [
             {
-              "name": "Umarex Glock 17 Gen 5 Gas Magazine (20 rounds, by GHK)",
-              "status": "owned"
+              "name": "Коллиматор Vector Optics Frenzy 1×22×26 AUT, FDE (SCRD-59)",
+              "status": "owned",
+              "links": [
+                "https://www.ebay.com/itm/125737920304"
+              ]
             },
             {
-              "name": "Vector Optics Frenzy Red Dot Pistol Sight Waterproof 1X22X26 AUT FDE SCRD-59",
-              "status": "owned"
+              "name": "Трассерная насадка Acetech Blaster",
+              "status": "owned",
+              "links": [
+                "https://www.ebay.com/itm/156815381682"
+              ]
             },
             {
-              "name": "ACETECH Blaster Tracer Unit",
-              "status": "owned"
-            },
-            {
-              "name": "OLIGHT PL-3R Valkyrie TAN",
-              "status": "owned"
-            }
-          ]
-        },
-        {
-          "category": "Отделка",
-          "items": [
-            {
-              "name": "Cerakote Midnight Bronze (H-294), Tactical Colors",
-              "status": "owned"
+              "name": "Фонарь Olight PL-3R Valkyrie, TAN",
+              "status": "owned",
+              "links": [
+                "https://www.amazon.com/gp/product/B0BTDQ9NNQ/"
+              ]
             }
           ]
         }
@@ -1452,6 +1733,16 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "popularairsoft.com",
           "source": "https://www.popularairsoft.com/news/emg-x-savia-staccato-c-cnc-steel-slide-and-frame-kit"
+        },
+        {
+          "src": "assets/v9-staccato-5815.webp",
+          "kind": "personal",
+          "caption": "Дополнительный авторский ракурс."
+        },
+        {
+          "src": "assets/v9-staccato-5817.webp",
+          "kind": "personal",
+          "caption": "Дополнительный авторский ракурс."
         }
       ],
       "components": [
@@ -1459,41 +1750,67 @@ window.CATALOG = {
           "category": "Базовая реплика и внешние детали",
           "items": [
             {
-              "name": "EMG Licensed CNC Steel Staccato C ( RMR Version ) Slide + Aluminum Frame Kit For Marui TM Hi-Capa GBBP Series",
+              "name": "Комплект EMG Staccato C RMR: стальной затвор CNC и алюминиевая рама для TM Hi-Capa",
+              "status": "owned",
+              "links": [
+                "https://prozishop.com/products/nova-emg-kit-stc-st#"
+              ]
+            },
+            {
+              "name": "Стальная воронка магазина Revanchist Standard Division для полимерной рукояти Hi-Capa",
               "status": "owned"
             },
             {
-              "name": "Revanchist Stainless Steel Standard Division Magwell for Hi-Capa Plastic/Polymer Grip",
-              "status": "owned"
-            },
-            {
-              "name": "EMG Staccato Licensed 2011 Pistol Grip for Hi Capa GBB Airsoft Pistol (Master Style)",
+              "name": "Рукоять EMG Staccato 2011 Master Style для Hi-Capa GBB",
               "status": "planned"
             },
             {
-              "name": "Kizuna Works Compensator for Basilisk BSK43 Airsoft Hi-Capa",
+              "name": "Компенсатор Kizuna Works Basilisk BSK43 для страйкбольной Hi-Capa",
               "status": "planned"
             }
           ]
         },
         {
-          "category": "Кастомизация",
+          "category": "Магазины",
           "items": [
             {
-              "name": "\"покраска церакотом: - слайд и рама в topo black multicam, - ствол серебристый матовый - мелочь - черный\" Фрезеровка отверстий на слайде Гравировка 3d ranger Bn",
-              "status": "owned"
+              "name": "Газовый магазин SAVIA / EMG Staccato CS High Flow, 125 мм, 24 шара, алюминий",
+              "status": "owned",
+              "links": [
+                "https://prozishop.com/products/emg-mag02-cnc-gg-v2"
+              ]
             },
             {
-              "name": "Покраска в черный церакот компенсатора, спускового крючка и фурнитуры",
+              "name": "Газовый магазин SAVIA для TM Hi-Capa, 170 мм, 40 шаров, серебристый алюминий",
+              "status": "owned",
+              "links": [
+                "https://prozishop.com/products/sa-hcp034?srsltid=AfmBOooJt-7sNEazW4thUw2-6eQePh81JeaAlfsDBjAQRw8zh-rCFpF5"
+              ]
+            },
+            {
+              "name": "Газовый магазин Tokyo Marui Hi-Capa 5.1, чёрный (6410)",
+              "status": "owned",
+              "links": [
+                "https://zorg.pro/catalog/magaziny_gbb_nbb_pistolety/tokyo_marui_6410_hi_capa_5_1_magazine_black/"
+              ]
+            },
+            {
+              "name": "Облегчённый корпус магазина Guarder для Hi-Capa 5.1 STI, чёрный (CAPA-54(C))",
+              "status": "owned",
+              "links": [
+                "https://airsoft-rus.ru/catalog/22746/541787/"
+              ]
+            },
+            {
+              "name": "Уплотнители магазина Nine Ball для Hi-Capa, фиолетовые",
               "status": "planned"
             },
             {
-              "name": "Работа: Сборка и Отладка пистолета",
-              "status": "planned"
-            },
-            {
-              "name": "Работа: монтаж компенсатора (+изготовление адаптора)",
-              "status": "planned"
+              "name": "Пятки магазинов VelCustom для Hi-Capa",
+              "status": "planned",
+              "links": [
+                "https://vk.ru/market/product/pyatki-dlya-khay-kapa-chernye-2-sht-230613913-15189364"
+              ]
             }
           ]
         },
@@ -1501,57 +1818,80 @@ window.CATALOG = {
           "category": "Страйкбольные внутренние компоненты",
           "items": [
             {
-              "name": "SAVIA Staccato Loading Nozzle Kit for EMG / SAVIA Staccato C2 / XC GBBP ( Replacement #ACC10 )",
-              "status": "owned"
+              "name": "Комплект газового сопла SAVIA для Staccato C2/XC GBB (ACC10) — основной",
+              "status": "owned",
+              "links": [
+                "https://prozishop.com/products/emg-sto-nozzle"
+              ]
             },
             {
-              "name": "SAVIA Staccato Loading Nozzle Kit for EMG / SAVIA Staccato C2 / XC GBBP ( Replacement #ACC10 )",
+              "name": "Комплект газового сопла SAVIA для Staccato C2/XC GBB (ACC10) — дополнительный",
               "status": "planned"
             },
             {
-              "name": "Nine Ball Enhanced Rubber Gaskets For Hi-Capa Series - PURPLE",
+              "name": "Внутренний ствол Nine Ball для TM Hi-Capa 5.1, 112,5 мм, 6,00 мм",
               "status": "planned"
             },
             {
-              "name": "Nine Ball Inner Barrel for Tokyo Marui GBB Pistols (Model: Hi-CAPA 5.1 / 112.5mm / 6.00mm)",
-              "status": "planned"
+              "name": "Резинка hop-up Maple Leaf Decepticon, 60°",
+              "status": "owned",
+              "links": [
+                "https://www.ozon.ru/product/rezinka-hop-ap-decepticons-dlya-spring-i-gbb-maple-leaf-zhestkost-60-1919490632/?at=qQtJrDAXzcY4RAW2i1zo5V1s35GQRwfyn67o0IBY62JP"
+              ]
             },
             {
-              "name": "Резинка Decepticon Maple Leaf Жесткость 60",
-              "status": "owned"
-            },
-            {
-              "name": "Резинка Decepticon Maple Leaf Жесткость 50",
-              "status": "owned"
+              "name": "Резинка hop-up Maple Leaf Decepticon, 50°",
+              "status": "owned",
+              "links": [
+                "https://www.ozon.ru/product/rezinka-hop-ap-decepticons-dlya-spring-i-gbb-maple-leaf-zhestkost-50-1919485847/?at=Y7tjZQRANuP76xWWiX6E6kJTLnMYGGc8Xwrj9Tz2opmn"
+              ]
             }
           ]
         },
         {
-          "category": "Магазины и аксессуары",
+          "category": "Оптика и аксессуары",
           "items": [
             {
-              "name": "Пятки для хай-капа VelCustom",
+              "name": "Коллиматор Vector Optics Frenzy-X 1×24×29, 6 MOA (SCRD-76)",
+              "status": "owned",
+              "links": [
+                "https://www.avito.ru/moskva/ohota_i_rybalka/scrd-76_kollimator_vector_frenzy-x_1x24x29_6moa_7378504209"
+              ]
+            },
+            {
+              "name": "Фонарь Olight PL-3R Valkyrie",
+              "status": "planned",
+              "links": [
+                "https://www.avito.ru/pyatigorsk/kollektsionirovanie/fonar_pistoletnyy_7706781212"
+              ]
+            },
+            {
+              "name": "Правосторонняя кобура Hagear для Staccato P с Olight PL-3R",
+              "status": "owned",
+              "links": [
+                "https://www.hagear.com/product/staccato-2011-with-olight-turbo-light-kydex-holster/"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "Индивидуальная отделка и работы",
+          "items": [
+            {
+              "name": "Cerakote: Topo Black Multicam на затворе и раме, серебристый матовый ствол, чёрная фурнитура; декоративные отверстия и гравировка Ranger Bn",
+              "status": "owned"
+            },
+            {
+              "name": "Чёрное покрытие Cerakote компенсатора, спускового крючка и фурнитуры",
               "status": "planned"
             },
             {
-              "name": "Tokyo Marui 6410 Hi-Capa 5.1 Magazine BLACK",
-              "status": "owned"
-            },
-            {
-              "name": "Облегчённый корпус магазина Guarder для Hi-CAPA 5.1 STI BK TM (CAPA-54(C))",
-              "status": "owned"
-            },
-            {
-              "name": "Scrd-76 Коллиматор Vector frenzy-X 1x24x29 6MOA",
-              "status": "owned"
-            },
-            {
-              "name": "Olight PL-3R Valkyrie",
+              "name": "Сборка и отладка страйкбольной реплики",
               "status": "planned"
             },
             {
-              "name": "hagear holster for Staccato P, Right hand, Olight PL-3R",
-              "status": "owned"
+              "name": "Работы по установке компенсатора",
+              "status": "planned"
             }
           ]
         }
@@ -1604,7 +1944,7 @@ window.CATALOG = {
           "category": "Комплект",
           "items": [
             {
-              "name": "Colt SAA Peacemaker 6 inch (King Arms) + 12 шеллов + модель револьвера от Denix",
+              "name": "Газовый револьвер King Arms Colt SAA Peacemaker, 6″, 12 страйкбольных шеллов; модель Denix",
               "status": "owned"
             }
           ]
@@ -1644,12 +1984,18 @@ window.CATALOG = {
           "category": "Комплект",
           "items": [
             {
-              "name": "Двустволка Denix переделаная под страйкбольные шеллы",
-              "status": "owned"
+              "name": "Модель двуствольного ружья Denix для страйкбольных шеллов",
+              "status": "owned",
+              "links": [
+                "https://vk.ru/otwinta_club"
+              ]
             },
             {
-              "name": "Шеллы",
-              "status": "owned"
+              "name": "Страйкбольные шеллы",
+              "status": "owned",
+              "links": [
+                "https://vk.ru/wint18"
+              ]
             }
           ]
         }
@@ -1686,45 +2032,46 @@ window.CATALOG = {
           "category": "Базовая реплика",
           "items": [
             {
-              "name": "GHK m4 Mk18",
+              "name": "Газовый карабин GHK M4 Mk18",
               "status": "owned"
             }
           ]
         },
         {
-          "category": "Внешние компоненты",
+          "category": "Внешнее оснащение и оптика",
           "items": [
             {
-              "name": "Центрирующая вставка в глушитель",
+              "name": "Центрирующая вставка для имитатора глушителя",
               "status": "owned"
             },
             {
-              "name": "Sig Sauer ультралёгкий алюминиевый глушитель DE (127г)",
+              "name": "Лёгкий алюминиевый имитатор глушителя SIG Sauer, DE, 127 г",
               "status": "owned"
             },
             {
-              "name": "NGAL Evolution gear",
-              "status": "owned"
-            }
-          ]
-        },
-        {
-          "category": "Оптика и аксессуары",
-          "items": [
+              "name": "Трассерная насадка Eshooter Flare M BT с центрирующим корпусом",
+              "status": "owned",
+              "links": [
+                "https://eshooter-world.com/products/eshooter-flare-m-bt-tracer-unit"
+              ]
+            },
             {
-              "name": "Eshooter Flare M BT + центрирующий корпус",
+              "name": "Блок NGAL Evolution Gear",
+              "status": "owned",
+              "links": [
+                "https://vk.com/photo-203488348_457241862"
+              ]
+            },
+            {
+              "name": "Тепловизионный прицел HTi HT-C19, 25 мм",
               "status": "owned"
             },
             {
-              "name": "HTi HT-C19 25мм тепловизионный прицел",
+              "name": "Комплект оригинальных дополнительных аккумуляторов",
               "status": "owned"
             },
             {
-              "name": "Комплект оригинальных доп. аккумуляторов",
-              "status": "owned"
-            },
-            {
-              "name": "Повышающая планка + килфлэш + неродные аккумуляторы",
+              "name": "Повышающая планка, антибликовая насадка и дополнительные аккумуляторы",
               "status": "owned"
             }
           ]
@@ -1733,28 +2080,37 @@ window.CATALOG = {
           "category": "Страйкбольные внутренние компоненты",
           "items": [
             {
-              "name": "UNICORN 15078 370mm Nitroflon Coating 6.03MM",
+              "name": "Внутренний ствол Unicorn Nitroflon, 370 мм, 6,03 мм (15078)",
+              "status": "owned",
+              "links": [
+                "https://zorg.pro/catalog/stvoliki_gbb/unicorn_15078_370mm_nitroflon_coating_6_03mm_ultimate_precision_inner_barrel_for_gbb/"
+              ]
+            },
+            {
+              "name": "Камера hop-up 4UAD 4UANTUM Magnus Pro AR TDC",
               "status": "owned"
             },
             {
-              "name": "4UAD \"4UANTUM Magnus Pro\" AR TDC HOP-UP Chamber Set",
-              "status": "owned"
+              "name": "Центрирующие кольца внутреннего ствола",
+              "status": "owned",
+              "links": [
+                "https://www.ozon.ru/product/igrushechnoe-oruzhie-3945740522/?at=1vKi1RHF4SvwHxTaKiWYHaUdj8w83Bxz&sh=bxIdV6qATw&__rr=1"
+              ]
             },
             {
-              "name": "Кольца для фиксации ствола внутри цевья",
-              "status": "owned"
-            },
-            {
-              "name": "M4 Steel Chamber Base for GHK M4",
-              "status": "planned"
+              "name": "Стальная основа камеры GHK M4",
+              "status": "planned",
+              "links": [
+                "https://samoon.com.tw/m4-steel-chamber"
+              ]
             }
           ]
         },
         {
-          "category": "Пневматическая система",
+          "category": "Система ВВД",
           "items": [
             {
-              "name": "Перевод на ВВД аппера, отладка",
+              "name": "Перевод страйкбольной реплики на ВВД и настройка",
               "status": "planned"
             }
           ]
@@ -1794,6 +2150,20 @@ window.CATALOG = {
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
         }
+      ],
+      "components": [
+        {
+          "category": "Базовая реплика",
+          "items": [
+            {
+              "name": "Страйкбольный пистолет Maxtact Remington Model 95 Derringer Double Barrel",
+              "status": "owned",
+              "links": [
+                "https://www.evike.com/products/63284/Maxtact-Gas-Powered-Full-Metal-Derringer-Airsoft-Double-Barrel-Pistol-Color-Black/"
+              ]
+            }
+          ]
+        }
       ]
     },
     {
@@ -1827,20 +2197,26 @@ window.CATALOG = {
           "category": "Базовая реплика",
           "items": [
             {
-              "name": "Пистолет Army Armament Colt 1911 GBB L (AA-R31-L)",
-              "status": "owned"
+              "name": "Газовый пистолет Army Armament Colt 1911 GBB L (AA-R31-L)",
+              "status": "owned",
+              "links": [
+                "https://airsoft-rus.ru/catalog/1030/551997/"
+              ]
             }
           ]
         },
         {
-          "category": "Магазины и кобура",
+          "category": "Магазины и аксессуары",
           "items": [
             {
-              "name": "Магазин газовый Army Armament для Colt 1911 MEU (AA-A-60)",
-              "status": "planned"
+              "name": "Газовый магазин Army Armament Colt 1911 MEU (AA-A-60)",
+              "status": "planned",
+              "links": [
+                "https://airsoft-rus.ru/catalog/1081/552696/"
+              ]
             },
             {
-              "name": "Пояс с кобурами + кобура для 1911",
+              "name": "Пояс с кобурами и отдельная кобура для 1911",
               "status": "owned"
             }
           ]
@@ -1929,6 +2305,11 @@ window.CATALOG = {
           "caption": "Фотография RWC-GBB-238, Costa Steel 4.25″.",
           "credit": "RWA / Airsoft Surgeon",
           "source": "https://portal.rwa-group.com/gas-blow-back-pistols-airsoftsurgeon-airsoft-surgeon-costa-steel-4-25-inch-m-p9/"
+        },
+        {
+          "src": "assets/v9-costa-mechanic.webp",
+          "kind": "personal",
+          "caption": "Архивный снимок страйкбольной реплики с комментариями механика."
         }
       ],
       "components": [
@@ -1936,16 +2317,16 @@ window.CATALOG = {
           "category": "Базовая реплика и комплект",
           "items": [
             {
-              "name": "Cris Cista M&P9 ATEi 4.25 inch (RWC Airsoft Surgeon VFC) + 2 доп. магазина",
+              "name": "Газовый пистолет RWC Airsoft Surgeon / VFC Chris Costa M&P9 ATEi, 4,25″, плюс 2 дополнительных магазина",
               "status": "owned"
             }
           ]
         },
         {
-          "category": "Кастомизация",
+          "category": "Индивидуальное исполнение",
           "items": [
             {
-              "name": "Стальное исполнение и маркировки ATEi / Chris Costa",
+              "name": "Стальное исполнение: затвор, прицельные, внешний ствол и внутренние детали; маркировки ATEi / Chris Costa",
               "status": "owned"
             }
           ]
@@ -1988,19 +2369,33 @@ window.CATALOG = {
       ],
       "components": [
         {
-          "category": "Базовая реплика и комплектующие",
+          "category": "Базовая реплика",
           "items": [
             {
-              "name": "Cybergun x Colt SAA .45 Peacemaker Gas Powered Airsoft Revolver - King Arms (Model: Cavalry Barrel / Silver)",
-              "status": "owned"
+              "name": "Газовый револьвер Cybergun / King Arms Colt SAA .45 Peacemaker, Cavalry Barrel, серебристый",
+              "status": "owned",
+              "links": [
+                "https://www.evike.com/products/92282/Cybergun-x-Colt-SAA-.45-Peacemaker-Gas-Powered-Airsoft-Revolver-King-Arms-Model-Cavalry-Barrel-Silver/"
+              ]
+            }
+          ]
+        },
+        {
+          "category": "Комплектующие",
+          "items": [
+            {
+              "name": "Накладки рукояти King Arms SAA .45, цвет слоновой кости",
+              "status": "owned",
+              "links": [
+                "https://www.evike.com/products/37623/King-Arms-Grip-Panel-Set-for-SAA-.45-Series-Gas-Airsoft-Revolver-Color-Ivory/"
+              ]
             },
             {
-              "name": "King Arms Grip Panel Set for SAA .45 Series Gas Airsoft Revolver (Color: Ivory)",
-              "status": "owned"
-            },
-            {
-              "name": "King Arms Spare Hammer Spring for SAA .45 Peacemaker Airsoft Revolver",
-              "status": "owned"
+              "name": "Запасная пружина King Arms SAA .45 Peacemaker",
+              "status": "owned",
+              "links": [
+                "https://www.evike.com/products/14116/King-Arms-Spare-Hammer-Spring-for-SAA-.45-Peacemaker-Airsoft-Revolver/"
+              ]
             }
           ]
         }
@@ -2746,6 +3141,17 @@ window.CATALOG = {
           "credit": "arizonacustomknives.com",
           "source": "https://www.arizonacustomknives.com/products/414649/"
         }
+      ],
+      "components": [
+        {
+          "category": "Комплект",
+          "items": [
+            {
+              "name": "Реплика ножа Spyderco Respect",
+              "status": "owned"
+            }
+          ]
+        }
       ]
     },
     {
@@ -3159,21 +3565,23 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
-          "src": "assets/v5-cut-knife-282.webp",
-          "kind": "edited",
+          "src": "assets/knife-282.webp",
+          "kind": "personal",
           "tag": "Из архива",
-          "caption": "Фон удалён с исходного снимка.",
-          "cutout": true,
-          "original": "assets/knife-282.webp"
+          "caption": "Исходное фото Daggerr Navaja de Combate Red."
+        },
+        {
+          "src": "assets/v5-personal-colt-western.webp",
+          "kind": "personal",
+          "caption": "Красный складной нож в композиции вестерн-тематики."
+        },
+        {
+          "src": "assets/v5-personal-colt-detail.webp",
+          "kind": "personal",
+          "caption": "Дополнительный ракурс композиции."
         }
       ],
       "archivedGallery": [
-        {
-          "src": "assets/knife-282.webp",
-          "kind": "source",
-          "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
-        },
         {
           "src": "assets/v4-k-29-01.webp",
           "kind": "web",

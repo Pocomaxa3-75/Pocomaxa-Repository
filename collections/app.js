@@ -30,7 +30,7 @@ function render(){
  const options=state.tab==='airsoft'?groups(all):[...new Set(all.map(x=>x.brand))];
  $('#group').innerHTML=`<option value="all">${state.tab==='airsoft'?'Все категории':'Все производители'}</option>`+options.map(g=>`<option value="${esc(g)}">${esc(g)}</option>`).join('');$('#group').value=state.group;
  const q=state.query.toLocaleLowerCase('ru').trim();
- const visible=all.filter(x=>(state.status==='all'||(state.status==='owned')===x.owned)&&(state.group==='all'||state.group===(state.tab==='airsoft'?x.category:x.brand))&&(!q||[x.title,x.brand,x.steel,x.note,x.category].some(s=>String(s??'').toLocaleLowerCase('ru').includes(q))));
+ const visible=all.filter(x=>(state.status==='all'||(state.status==='owned')===x.owned)&&(state.group==='all'||state.group===(state.tab==='airsoft'?x.category:x.brand))&&(!q||[x.title,x.brand,x.steel,x.note,x.category,...(x.components||[]).flatMap(g=>g.items.map(i=>i.name))].some(s=>String(s??'').toLocaleLowerCase('ru').includes(q))));
  $('#result-count').textContent=`Показано ${visible.length} из ${all.length}`;$('#reset').hidden=!(q||state.group!=='all'||state.status!=='all');
  if(!visible.length)catalog.innerHTML='<div class="empty">Ничего не найдено. Измени параметры поиска.</div>';
  else if(state.tab==='knives')catalog.innerHTML=groups(visible).map(g=>{let items=visible.filter(x=>x.category===g);return `<h3 class="group-head">${esc(g)} <small>${items.filter(x=>x.owned).length} / ${items.length}</small></h3><div class="card-grid">${items.map(card).join('')}</div>`}).join('');
@@ -42,12 +42,17 @@ function render(){
 function changeTab(t){if(!D[t])return;state.tab=t;state.status='all';state.group='all';state.query='';$('#search').value='';history.replaceState(null,'','#'+t);render();window.scrollTo({top:0,behavior:'auto'})}
 function setCard(g,i,relative=false){const x=itemById(g.dataset.gallery);if(!x)return;const n=slides(x).length;const current=cardIndexes.get(key(x))||0;const index=((relative?current+i:i)+n)%n;cardIndexes.set(key(x),index);const focused=g.contains(document.activeElement);const oldStep=document.activeElement?.dataset?.step;const oldDot=document.activeElement?.dataset?.index;g.innerHTML=galleryContents(x,index);if(focused){if(oldStep!==undefined)g.querySelector(`[data-step="${oldStep}"]`)?.focus({preventScroll:true});else if(oldDot!==undefined)g.querySelector(`[data-index="${index}"]`)?.focus({preventScroll:true})}}
 function detail(id){detailItem=itemById(id);if(!detailItem)return;photoIndex=cardIndexes.get(key(detailItem))||0;showDetail();dialog.showModal();document.body.style.overflow='hidden'}
+function componentName(item){
+ const links=(item.links||[]).filter(u=>typeof u==='string'&&/^https?:\/\//i.test(u));
+ if(!links.length)return `<span class="component-name">${esc(item.name)}</span>`;
+ return `<span class="component-name"><a class="component-link" href="${esc(links[0])}" target="_blank" rel="noopener noreferrer">${esc(item.name)} <span class="external-link" aria-hidden="true">↗</span></a>${links.slice(1).map((u,i)=>` <a class="component-extra-link" href="${esc(u)}" target="_blank" rel="noopener noreferrer" aria-label="Дополнительная ссылка ${i+2}: ${esc(item.name)}">↗${i+2}</a>`).join('')}</span>`;
+}
 function componentsSection(x,inline=false){
   if(!x.components?.length)return '';
-  return `<details class="components${inline?' inline-components':''}"><summary>Детализация</summary><div class="component-groups">${x.components.map(group=>`<section class="component-group"><h3>${esc(group.category)}</h3><ul>${group.items.map(item=>`<li><span>${esc(item.name)}</span><small class="component-status ${item.status==='planned'?'planned':''}">${item.status==='planned'?'В планах':'Куплено'}</small></li>`).join('')}</ul></section>`).join('')}</div></details>`;
+  return `<details class="components${inline?' inline-components':''}"><summary>Детализация</summary><div class="component-groups">${x.components.map(group=>`<section class="component-group"><h3>${esc(group.category)}</h3><ul>${group.items.map(item=>`<li>${componentName(item)}<small class="component-status ${item.status==='planned'?'planned':''}">${item.status==='planned'?'В планах':'Куплено'}</small></li>`).join('')}</ul></section>`).join('')}</div></details>`;
 }
-function archiveSection(x){const photos=x.archivedGallery||[];return photos.length?`<details class="originals"><summary>Исходные фотографии и дополнительные ракурсы</summary><div class="original-grid">${photos.map(p=>`<a href="${esc(p.src)}" target="_blank" rel="noopener" title="Открыть фотографию"><img loading="lazy" src="${esc(p.src)}" alt="${esc(x.title)}"></a>`).join('')}</div></details>`:''}
-function showDetail(){const x=detailItem,ss=slides(x),s=ss[photoIndex];$('#detail-content').innerHTML=`<div class="detail-photo" ${viewAttrs(s)}>${img(x,s,'id="large-photo"')}${buttons(ss.length)}</div><div class="thumbs">${ss.map((p,i)=>`<button class="${i===photoIndex?'active':''}" ${viewAttrs(p)} data-photo="${i}" aria-label="Изображение ${i+1}" aria-pressed="${i===photoIndex}">${img(x,p,'loading="lazy"')}</button>`).join('')}</div>${ss.length>1?`<p class="gallery-caption">${photoIndex+1} / ${ss.length}${s.caption?' · '+esc(s.caption):''}</p>`:''}<div class="detail-copy"><div class="meta"><span>${state.tab==='airsoft'?'№ '+x.id+' · ':''}${esc(x.category)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h2 id="detail-title">${esc(x.title)}</h2>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}${componentsSection(x)}${archiveSection(x)}</div>`}
+function archiveSection(x){const photos=x.archivedGallery||[];return photos.length?`<details class="originals"><summary>Исходные фотографии и дополнительные ракурсы</summary><div class="original-grid">${photos.map(p=>`<figure><a href="${esc(p.src)}" target="_blank" rel="noopener" title="Открыть фотографию"><img loading="lazy" src="${esc(p.src)}" alt="${esc(x.title)}"></a>${p.caption?`<figcaption>${esc(p.caption)}</figcaption>`:''}</figure>`).join('')}</div></details>`:''}
+function showDetail(){const x=detailItem,ss=slides(x),s=ss[photoIndex];$('#detail-content').innerHTML=`<div class="detail-photo" ${viewAttrs(s)}>${img(x,s,'id="large-photo"')}${buttons(ss.length)}</div><div class="thumbs">${ss.map((p,i)=>`<button class="${i===photoIndex?'active':''}" ${viewAttrs(p)} data-photo="${i}" aria-label="Изображение ${i+1}" aria-pressed="${i===photoIndex}">${img(x,p,'loading="lazy"')}</button>`).join('')}</div>${ss.length>1||s.caption?`<p class="gallery-caption">${ss.length>1?(photoIndex+1)+' / '+ss.length+(s.caption?' · ':''):''}${s.caption?esc(s.caption):''}</p>`:''}<div class="detail-copy"><div class="meta"><span>${state.tab==='airsoft'?'№ '+x.id+' · ':''}${esc(x.category)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h2 id="detail-title">${esc(x.title)}</h2>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}${componentsSection(x)}${archiveSection(x)}</div>`}
 function step(n){if(!detailItem)return;photoIndex=(photoIndex+n+slides(detailItem).length)%slides(detailItem).length;showDetail()}
 document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>changeTab(b.dataset.tab)));
 document.querySelectorAll('[data-home]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();changeTab('airsoft')}));
@@ -81,26 +86,20 @@ const featuredData={
  knives:[
   {id:2,title:'Дага Кирилла Тундры',subtitle:'Авторская работа и ажурная гарда',src:'assets/v5-personal-daga-set.webp',kind:'photo',tone:'bronze'},
   {id:38,title:'Microtech Bounty Hunter',subtitle:'Фактура и цвет',src:'assets/v5-cut-web-k-38-01.webp',kind:'cut',tone:'olive'},
-  {id:29,title:'Daggerr Navaja de Combate',subtitle:'Красная рукоять',src:'assets/v5-cut-knife-282.webp',kind:'cut',tone:'red'},
+  {id:29,title:'Daggerr Navaja de Combate',subtitle:'Красная рукоять',src:'assets/knife-282.webp',kind:'photo',tone:'red'},
   {id:1,title:'Боуи Кирилла Тундры',subtitle:'Авторский клинок',src:'assets/v5-cut-knife-19.webp',kind:'cut',tone:'bronze'},
   {id:3,title:'Cold Steel Espada',subtitle:'Характерный силуэт',src:'assets/web-k-03-04.webp',kind:'studio',tone:'steel'},
   {id:17,title:'Spyderco Respect',subtitle:'Классический Bowie',src:'assets/web-k-17-01.webp',kind:'studio',tone:'olive'},
   {id:41,title:'Leatherman Charge Plus',subtitle:'G10 Orange',src:'assets/web-k-41-03.webp',kind:'studio',tone:'red'},
  ]
 };
-const featured=$('#featured'), featuredStage=$('#featured-stage'), featuredDots=$('#featured-dots'), featurePause=$('#featured-pause');
+const featured=$('#featured'), featuredStage=$('#featured-stage'), featuredDots=$('#featured-dots');
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
-let featuredTab=null,featuredIndex=0,featuredTimer=0,featureManualPause=reducedMotion.matches,featuredHovered=false,featuredFocus=false,featuredVisible=true,featureTouch=null,featureIgnoreClick=0;
+let featuredTab=null,featuredIndex=0,featuredTimer=0,featuredHovered=false,featuredFocus=false,featuredVisible=true,featureTouch=null,featureIgnoreClick=0;
 const currentFeatures=()=>featuredData[state.tab].filter(p=>D[state.tab].some(x=>x.id===p.id&&x.owned));
-function featurePauseUI(){
- featurePause.innerHTML=featureManualPause?'▶':'<span aria-hidden="true">Ⅱ</span>';
- featurePause.setAttribute('aria-label',featureManualPause?'Возобновить автопоказ':'Приостановить автопоказ');
- featurePause.title=featurePause.getAttribute('aria-label');
- featurePause.setAttribute('aria-pressed',String(featureManualPause));
-}
 function scheduleFeatured(){
  clearTimeout(featuredTimer);featuredTimer=0;
- if(featureManualPause||featuredHovered||featuredFocus||!featuredVisible||document.hidden||dialog.open||currentFeatures().length<2)return;
+ if(reducedMotion.matches||featuredHovered||featuredFocus||!featuredVisible||document.hidden||dialog.open||currentFeatures().length<2)return;
  featuredTimer=setTimeout(()=>{showFeatured(featuredIndex+1);},4000);
 }
 function showFeatured(i){
@@ -110,7 +109,7 @@ function showFeatured(i){
  featured.dataset.tone=p.tone;featured.dataset.kind=p.kind;
  const previous=featuredStage.querySelector('.feature-slide');
  const frame=document.createElement('div');frame.className='feature-slide';
- frame.innerHTML=`<div class="feature-art" data-art="${p.kind}"><button type="button" class="feature-image-wrap" data-feature-detail="${p.id}" aria-label="Открыть карточку: ${esc(p.title)}"><img src="${esc(p.src)}" alt="" draggable="false"></button></div><div class="feature-copy"><div class="feature-overline">Избранное из коллекции</div><h2>${esc(p.title)}</h2><p>${esc(p.subtitle)}</p><button class="feature-open" data-feature-detail="${p.id}">Открыть карточку <span aria-hidden="true">↗</span></button></div>`;
+ frame.innerHTML=`<button type="button" class="feature-image-wrap" data-art="${p.kind}" data-feature-detail="${p.id}" aria-label="Открыть карточку: ${esc(p.title)}"><span class="feature-backdrop" style="background-image:url('${esc(p.src)}')"></span><img src="${esc(p.src)}" alt="${esc(p.title)}" draggable="false"><span class="feature-scrim" aria-hidden="true"></span><span class="feature-caption"><strong>${esc(p.title)}</strong><span>${esc(p.subtitle)}</span></span></button>`;
  if(previous){previous.inert=true;previous.classList.add('feature-out');setTimeout(()=>previous.remove(),380)}
  featuredStage.append(frame);
  requestAnimationFrame(()=>frame.classList.add('feature-in'));
@@ -124,13 +123,13 @@ function renderFeatured(){
  featuredTab=state.tab;featuredStage.innerHTML='';featuredIndex=0;
  const slides=currentFeatures();
  featuredDots.innerHTML=slides.map((p,i)=>`<button data-feature-index="${i}" aria-label="${esc(p.title)}" aria-pressed="false"></button>`).join('');
- featurePauseUI();showFeatured(0)
+ showFeatured(0)
 }
 function chooseFeatured(i){showFeatured(i)}
 $('#featured-prev').addEventListener('click',()=>chooseFeatured(featuredIndex-1));
 $('#featured-next').addEventListener('click',()=>chooseFeatured(featuredIndex+1));
 featuredDots.addEventListener('click',e=>{const b=e.target.closest('[data-feature-index]');if(b)chooseFeatured(Number(b.dataset.featureIndex))});
-featurePause.addEventListener('click',()=>{featureManualPause=!featureManualPause;featurePauseUI();scheduleFeatured()});
+reducedMotion.addEventListener?.('change',scheduleFeatured);
 featuredStage.addEventListener('click',e=>{if(Date.now()<featureIgnoreClick)return;const b=e.target.closest('[data-feature-detail]');if(b){detail(b.dataset.featureDetail);scheduleFeatured()}});
 featuredStage.addEventListener('touchstart',e=>{if(e.touches.length===1)featureTouch={x:e.touches[0].clientX,y:e.touches[0].clientY};},{passive:true});
 featuredStage.addEventListener('touchend',e=>{if(!featureTouch||!e.changedTouches.length)return;let dx=e.changedTouches[0].clientX-featureTouch.x,dy=e.changedTouches[0].clientY-featureTouch.y;featureTouch=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.4){featureIgnoreClick=Date.now()+350;chooseFeatured(featuredIndex+(dx<0?1:-1));}},{passive:true});
@@ -143,7 +142,7 @@ featured.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRi
 document.addEventListener('visibilitychange',scheduleFeatured);
 dialog.addEventListener('close',scheduleFeatured);
 if('IntersectionObserver' in window)new IntersectionObserver(entries=>{featuredVisible=entries[0].isIntersecting;scheduleFeatured()},{threshold:.15}).observe(featured);
-reducedMotion.addEventListener?.('change',()=>{if(reducedMotion.matches){featureManualPause=true;featurePauseUI();scheduleFeatured()}});
+
 
 $('#hero-count').textContent=D.airsoft.length+D.knives.length;render();
 
