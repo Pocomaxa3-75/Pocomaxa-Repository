@@ -630,16 +630,20 @@ window.CATALOG = {
           "source": "https://airsoft.hr/a7-180529-colt-m1911-mkiv-series-70-co2-gbb-full-metal-6mm"
         },
         {
-          "src": "assets/v5-personal-colt-western.webp",
+          "src": "assets/personal-colt-western-art.webp",
           "kind": "personal",
-          "caption": "Colt Series 70 и элементы вестерн-кита.",
-          "credit": "Личный архив ROS"
+          "caption": "Colt Series 70 и элементы вестерн-кита. Художественная обработка фона и света.",
+          "credit": "Личный архив ROS",
+          "tag": "Фото · ИИ",
+          "original": "assets/v5-personal-colt-western.webp"
         },
         {
-          "src": "assets/v5-personal-colt-detail.webp",
+          "src": "assets/personal-colt-detail-art.webp",
           "kind": "personal",
-          "caption": "Colt Series 70 — личный экземпляр.",
-          "credit": "Личный архив ROS"
+          "caption": "Colt Series 70 — личный экземпляр. Художественная обработка фона и света.",
+          "credit": "Личный архив ROS",
+          "tag": "Фото · ИИ",
+          "original": "assets/v5-personal-colt-detail.webp"
         },
         {
           "src": "assets/v5-personal-pistols-panorama.webp",
@@ -662,6 +666,18 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "pbsports.com",
           "source": "https://pbsports.com/products/palco-colt-1911-mkiv-series-70-co2-full-metal-blowback-stainless-airsoft-pistol"
+        },
+        {
+          "src": "assets/v5-personal-colt-western.webp",
+          "kind": "personal",
+          "caption": "Colt Series 70 и элементы вестерн-кита. Исходная фотография до художественной обработки.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-personal-colt-detail.webp",
+          "kind": "personal",
+          "caption": "Colt Series 70 — личный экземпляр. Исходная фотография до художественной обработки.",
+          "credit": "Личный архив ROS"
         }
       ]
     },
@@ -2428,12 +2444,28 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
+          "src": "assets/personal-bowie-pirate-crop.webp",
+          "kind": "personal",
+          "tag": "Фото · ИИ",
+          "caption": "Боуи в исторической композиции — фрагмент художественно обработанного снимка комплекта.",
+          "original": "assets/v8-tundra-historical-group.webp",
+          "credit": "Личный архив ROS"
+        },
+        {
           "src": "assets/v5-cut-knife-19.webp",
           "kind": "edited",
           "tag": "Из архива",
           "caption": "Фон удалён с исходного снимка.",
           "cutout": true,
           "original": "assets/knife-19.webp"
+        },
+        {
+          "src": "assets/personal-pirate-set-art.webp",
+          "kind": "personal",
+          "tag": "Фото · ИИ",
+          "caption": "Сабля, дага, модель кремнёвого пистолета и боуи — исторический комплект. Художественная обработка фона и света.",
+          "original": "assets/v8-tundra-historical-group.webp",
+          "credit": "Личный архив ROS"
         }
       ],
       "archivedGallery": [
@@ -2442,6 +2474,11 @@ window.CATALOG = {
           "kind": "source",
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
+        },
+        {
+          "src": "assets/v8-tundra-historical-group.webp",
+          "kind": "personal",
+          "caption": "Исходная фотография пиратского комплекта."
         }
       ]
     },
@@ -2464,6 +2501,14 @@ window.CATALOG = {
           "caption": "Фон удалён с исходного снимка.",
           "cutout": true,
           "original": "assets/clean-knife-02.webp"
+        },
+        {
+          "src": "assets/personal-pirate-set-art.webp",
+          "kind": "personal",
+          "tag": "Фото · ИИ",
+          "caption": "Сабля, дага, модель кремнёвого пистолета и боуи — исторический комплект. Художественная обработка фона и света.",
+          "original": "assets/v8-tundra-historical-group.webp",
+          "credit": "Личный архив ROS"
         },
         {
           "src": "assets/v5-personal-daga-set.webp",
@@ -2543,6 +2588,36 @@ window.CATALOG = {
           "src": "assets/v8-tundra-historical-group.webp",
           "kind": "personal",
           "caption": "Другие исторические изделия в архиве мастера; не тот же экземпляр даги.",
+          "credit": "Личный архив ROS"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "title": "Авторский пиратский комплект",
+      "category": "Custom",
+      "brand": "Киря Тундра",
+      "steel": "",
+      "owned": true,
+      "photos": [
+        "assets/v8-tundra-historical-group.webp"
+      ],
+      "note": "Авторский исторический комплект Кирилла Тундры: сабля, дага, модель кремнёвого пистолета и нож боуи. Один из ранних экспонатов коллекции.",
+      "gallery": [
+        {
+          "src": "assets/personal-pirate-set-art.webp",
+          "kind": "personal",
+          "tag": "Фото · ИИ",
+          "caption": "Сабля, дага, модель кремнёвого пистолета и боуи — исторический комплект. Художественная обработка фона и света.",
+          "original": "assets/v8-tundra-historical-group.webp",
+          "credit": "Личный архив ROS"
+        }
+      ],
+      "archivedGallery": [
+        {
+          "src": "assets/v8-tundra-historical-group.webp",
+          "kind": "personal",
+          "caption": "Оригинальная фотография комплекта до обработки фона и освещения.",
           "credit": "Личный архив ROS"
         }
       ]
@@ -3394,6 +3469,14 @@ window.CATALOG = {
           "original": "assets/knife-231.webp"
         },
         {
+          "src": "assets/personal-daggerr-mountains.webp",
+          "kind": "personal",
+          "tag": "Личное фото",
+          "caption": "Daggerr Parrot 3.0 и Toothpick на фоне гор. При отображении осветлены глубокие тени.",
+          "shadowLift": true,
+          "credit": "Личный архив ROS"
+        },
+        {
           "src": "assets/web-k-23-07.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -3555,6 +3638,14 @@ window.CATALOG = {
           "credit": "forest-home.ru",
           "source": "https://forest-home.ru/product/nozh-daggerr-toothpick-dl-blackwash-stal-8cr14mov-rukoyat-yellow-frn/",
           "caption": "Справочная фотография модели."
+        },
+        {
+          "src": "assets/personal-daggerr-mountains.webp",
+          "kind": "personal",
+          "tag": "Личное фото",
+          "caption": "Daggerr Parrot 3.0 и Toothpick на фоне гор. При отображении осветлены глубокие тени.",
+          "shadowLift": true,
+          "credit": "Личный архив ROS"
         }
       ],
       "archivedGallery": [
@@ -3593,14 +3684,18 @@ window.CATALOG = {
           "caption": "Исходное фото Daggerr Navaja de Combate Red."
         },
         {
-          "src": "assets/v5-personal-colt-western.webp",
+          "src": "assets/personal-colt-western-art.webp",
           "kind": "personal",
-          "caption": "Красный складной нож в композиции вестерн-тематики."
+          "caption": "Красный складной нож в композиции вестерн-тематики. Художественная обработка фона и света.",
+          "tag": "Фото · ИИ",
+          "original": "assets/v5-personal-colt-western.webp"
         },
         {
-          "src": "assets/v5-personal-colt-detail.webp",
+          "src": "assets/personal-colt-detail-art.webp",
           "kind": "personal",
-          "caption": "Дополнительный ракурс композиции."
+          "caption": "Дополнительный ракурс композиции. Художественная обработка фона и света.",
+          "tag": "Фото · ИИ",
+          "original": "assets/v5-personal-colt-detail.webp"
         }
       ],
       "archivedGallery": [
@@ -3611,6 +3706,16 @@ window.CATALOG = {
           "caption": "Navaja Clásico Red: клинок Bowie, внешне соответствует каталожному экземпляру.",
           "credit": "Daggerr",
           "source": "https://daggerrknives.ru/product/navaja-clasico-red"
+        },
+        {
+          "src": "assets/v5-personal-colt-western.webp",
+          "kind": "personal",
+          "caption": "Красный складной нож в композиции вестерн-тематики. Исходная фотография до художественной обработки."
+        },
+        {
+          "src": "assets/v5-personal-colt-detail.webp",
+          "kind": "personal",
+          "caption": "Дополнительный ракурс композиции. Исходная фотография до художественной обработки."
         }
       ]
     },

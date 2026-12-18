@@ -486,3 +486,6 @@ body[data-collection=knives] .scroll-dock{background:#35362deb}
 @media(max-width:650px) and (prefers-reduced-motion:reduce){
  .featured-stage .feature-slide[data-mobile-index]{transition:none}
 }
+
+/* Display-only color correction for the original backlit Daggerr photograph. */
+.photo[data-shadow-lift="true"] img,.detail-photo[data-shadow-lift="true"] img,.thumbs button[data-shadow-lift="true"] img{filter:url(#photo-shadow-lift)}

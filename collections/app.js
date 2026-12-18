@@ -14,7 +14,7 @@ function slides(x){
 }
 const at=(x,i)=>slides(x)[i]||slides(x)[0];
 const img=(x,s,extra='')=>`<img src="${esc(s.src)}" alt="${esc(x.title)}" ${extra} draggable="false">`;
-function viewAttrs(s){return `data-kind="${s.kind}" data-cut="${s.cutout===true}" style="--origin:${s.origin||'center'};--bg-lift:${s.lift||1}"`}
+function viewAttrs(s){return `data-kind="${s.kind}" data-cut="${s.cutout===true}" data-shadow-lift="${s.shadowLift===true}" style="--origin:${s.origin||'center'};--bg-lift:${s.lift||1}"`}
 function buttons(n){return n>1?`<button class="gallery-nav prev" data-step="-1" aria-label="Предыдущее фото">‹</button><button class="gallery-nav next" data-step="1" aria-label="Следующее фото">›</button>`:''}
 function dots(n,i){return n>1?`<div class="gallery-dots" aria-label="Изображения">${Array.from({length:n},(_,j)=>`<button data-index="${j}" class="${i===j?'active':''}" aria-label="Изображение ${j+1}" aria-pressed="${i===j}"></button>`).join('')}</div>`:''}
 function galleryContents(x,i){const ss=slides(x),s=ss[i];return `<button class="photo" data-detail="${x.id}" ${viewAttrs(s)} aria-label="Открыть галерею: ${esc(x.title)}">${img(x,s,'loading="lazy"')}</button>${ss.length>1?`<span class="photo-num">${i+1} / ${ss.length}</span>`: ''}${buttons(ss.length)}${dots(ss.length,i)}`}
