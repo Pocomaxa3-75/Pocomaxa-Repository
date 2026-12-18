@@ -182,26 +182,80 @@ const featuredData={
   ]
 };
 const featured=$('#featured'), featuredStage=$('#featured-stage'), featuredDots=$('#featured-dots');
-const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)'), mobileFeatured=matchMedia('(max-width:650px)');
 let featuredTab=null,featuredIndex=0,featuredTimer=0,featuredHovered=false,featuredFocus=false,featuredVisible=true,featureTouch=null,featureIgnoreClick=0;
 const currentFeatures=()=>featuredData[state.tab].filter(p=>D[state.tab].some(x=>x.id===p.id&&x.owned));
 function scheduleFeatured(){
  clearTimeout(featuredTimer);featuredTimer=0;
- if(reducedMotion.matches||featuredHovered||featuredFocus||!featuredVisible||document.hidden||dialog.open||currentFeatures().length<2)return;
+ if(reducedMotion.matches||featuredHovered||featuredFocus||featureTouch||!featuredVisible||document.hidden||dialog.open||currentFeatures().length<2)return;
  featuredTimer=setTimeout(()=>{showFeatured(featuredIndex+1);},4000);
+}
+function createFeatureFrame(p){
+ const frame=document.createElement('div');frame.className='feature-slide';
+ frame.innerHTML=`<button type="button" class="feature-image-wrap" data-art="${p.kind}" style="--art-zoom:${esc(p.zoom||'100%')}" data-feature-detail="${p.id}" aria-label="Открыть карточку: ${esc(p.title)}"><span class="feature-backdrop" style="background-image:url('${esc(p.src)}')"></span><img src="${esc(p.src)}" alt="${esc(p.title)}" style="object-position:${esc(p.position||'center')}" draggable="false"><span class="feature-scrim" aria-hidden="true"></span><span class="feature-caption"><strong>${esc(p.title)}</strong><span>${esc(p.subtitle)}</span></span></button>`;
+ if(p.source&&p.licenseUrl){const credit=document.createElement('div');credit.className='feature-credit';credit.innerHTML=`<a target="_blank" rel="noopener" href="${esc(p.source)}">Фото: ${esc(p.externalCredit)}</a> · <a target="_blank" rel="noopener" href="${esc(p.licenseUrl)}">${esc(p.license)}</a>`;frame.append(credit);}
+ return frame;
+}
+const wrapFeature=(i,n)=>((i%n)+n)%n;
+function featureSlot(j,i,n){
+ const r=wrapFeature(j-i,n);
+ return r>Math.floor((n-1)/2)?r-n:r;
+}
+function positionFeature(frame,slot){
+ frame.dataset.slot=slot;
+ frame.style.setProperty('--feature-x',slot*100+'%');
+ frame.style.setProperty('--feature-gap',slot*10+'px');
+ frame.classList.toggle('feature-current',slot===0);
+ frame.classList.toggle('feature-neighbor',Math.abs(slot)===1);
+ frame.setAttribute('aria-hidden',String(slot!==0));
+ frame.querySelectorAll('button,a').forEach(b=>b.tabIndex=slot===0?0:-1);
+}
+function showMobileFeatured(slides,oldIndex){
+ let frames=Array.from(featuredStage.querySelectorAll('[data-mobile-index]'));
+ const n=slides.length;
+ if(frames.length!==n){
+  featuredStage.replaceChildren();
+  frames=slides.map((p,j)=>{
+   const frame=createFeatureFrame(p);frame.dataset.mobileIndex=j;
+   frame.classList.add('feature-jump');
+   positionFeature(frame,featureSlot(j,featuredIndex,n));
+   featuredStage.append(frame);return frame;
+  });
+  featuredStage.offsetWidth;
+  frames.forEach(f=>f.classList.remove('feature-jump'));
+  return;
+ }
+ const delta=featuredIndex===wrapFeature(oldIndex+1,n)?1:featuredIndex===wrapFeature(oldIndex-1,n)?-1:0;
+ // Rebase wrapping frames offscreen before animating, never sweep them across the active image.
+ const targets=frames.map((f,j)=>featureSlot(j,featuredIndex,n));
+ frames.forEach((f,j)=>{
+  const old=Number(f.dataset.slot),target=targets[j];
+  if(!delta||Math.abs(old-target)>1){
+   f.classList.add('feature-jump');
+   positionFeature(f,delta&&Math.abs(target)<=1?target+delta:target);
+  }
+ });
+ featuredStage.offsetWidth;
+ frames.forEach((f,j)=>{
+  f.classList.remove('feature-jump');
+  positionFeature(f,targets[j]);
+ });
 }
 function showFeatured(i){
  const slides=currentFeatures();if(!slides.length){featured.hidden=true;return}
- featured.hidden=false;featuredIndex=(i+slides.length)%slides.length;
+ const oldIndex=featuredIndex;
+ featured.hidden=false;featuredIndex=wrapFeature(i,slides.length);
  const p=slides[featuredIndex];
  featured.dataset.tone=p.tone;featured.dataset.kind=p.kind;
- const previous=featuredStage.querySelector('.feature-slide');
- const frame=document.createElement('div');frame.className='feature-slide';
- frame.innerHTML=`<button type="button" class="feature-image-wrap" data-art="${p.kind}" style="--art-zoom:${esc(p.zoom||'100%')}" data-feature-detail="${p.id}" aria-label="Открыть карточку: ${esc(p.title)}"><span class="feature-backdrop" style="background-image:url('${esc(p.src)}')"></span><img src="${esc(p.src)}" alt="${esc(p.title)}" style="object-position:${esc(p.position||'center')}" draggable="false"><span class="feature-scrim" aria-hidden="true"></span><span class="feature-caption"><strong>${esc(p.title)}</strong><span>${esc(p.subtitle)}</span></span></button>`;
- if(previous){previous.inert=true;previous.classList.add('feature-out');setTimeout(()=>previous.remove(),380)}
- featuredStage.append(frame);
- if(p.source&&p.licenseUrl){const credit=document.createElement('div');credit.className='feature-credit';credit.innerHTML=`<a target="_blank" rel="noopener" href="${esc(p.source)}">Фото: ${esc(p.externalCredit)}</a> · <a target="_blank" rel="noopener" href="${esc(p.licenseUrl)}">${esc(p.license)}</a>`;frame.append(credit);}
- requestAnimationFrame(()=>frame.classList.add('feature-in'));
+ if(mobileFeatured.matches){
+  showMobileFeatured(slides,oldIndex);
+ }else{
+  const previous=featuredStage.querySelector('.feature-slide:not(.feature-out)');
+  const frame=createFeatureFrame(p);
+  if(previous){previous.inert=true;previous.classList.add('feature-out');setTimeout(()=>previous.remove(),380)}
+  featuredStage.append(frame);
+  requestAnimationFrame(()=>frame.classList.add('feature-in'));
+ }
  featuredDots.querySelectorAll('button').forEach((b,j)=>{b.classList.toggle('active',j===featuredIndex);b.setAttribute('aria-pressed',String(j===featuredIndex))});
  // Preload the next photo so auto-advance never reveals an empty frame.
  const next=new Image();next.src=slides[(featuredIndex+1)%slides.length].src;
@@ -219,13 +273,30 @@ $('#featured-prev').addEventListener('click',()=>chooseFeatured(featuredIndex-1)
 $('#featured-next').addEventListener('click',()=>chooseFeatured(featuredIndex+1));
 featuredDots.addEventListener('click',e=>{const b=e.target.closest('[data-feature-index]');if(b)chooseFeatured(Number(b.dataset.featureIndex))});
 reducedMotion.addEventListener?.('change',scheduleFeatured);
-featuredStage.addEventListener('click',e=>{if(Date.now()<featureIgnoreClick)return;const b=e.target.closest('[data-feature-detail]');if(b){detail(b.dataset.featureDetail);scheduleFeatured()}});
-featuredStage.addEventListener('touchstart',e=>{if(e.touches.length===1)featureTouch={x:e.touches[0].clientX,y:e.touches[0].clientY};},{passive:true});
-featuredStage.addEventListener('touchend',e=>{if(!featureTouch||!e.changedTouches.length)return;let dx=e.changedTouches[0].clientX-featureTouch.x,dy=e.changedTouches[0].clientY-featureTouch.y;featureTouch=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.4){featureIgnoreClick=Date.now()+350;chooseFeatured(featuredIndex+(dx<0?1:-1));}},{passive:true});
-featuredStage.addEventListener('touchcancel',()=>{featureTouch=null},{passive:true});
-featured.addEventListener('mouseenter',()=>{featuredHovered=true;scheduleFeatured()});
+mobileFeatured.addEventListener?.('change',()=>{featuredHovered=false;featuredFocus=false;featuredStage.replaceChildren();showFeatured(featuredIndex)});
+featuredStage.addEventListener('click',e=>{
+ if(Date.now()<featureIgnoreClick)return;
+ const b=e.target.closest('[data-feature-detail]');if(!b)return;
+ const frame=b.closest('[data-mobile-index]');
+ if(frame&&Number(frame.dataset.mobileIndex)!==featuredIndex){chooseFeatured(Number(frame.dataset.mobileIndex));return}
+ detail(b.dataset.featureDetail);scheduleFeatured();
+});
+featuredStage.addEventListener('touchstart',e=>{
+ if(e.touches.length!==1)return;
+ featureTouch={x:e.touches[0].clientX,y:e.touches[0].clientY};scheduleFeatured();
+},{passive:true});
+featuredStage.addEventListener('touchend',e=>{
+ if(!featureTouch||!e.changedTouches.length)return;
+ const dx=e.changedTouches[0].clientX-featureTouch.x,dy=e.changedTouches[0].clientY-featureTouch.y;
+ featureTouch=null;
+ if(Math.abs(dx)>38&&Math.abs(dx)>Math.abs(dy)*1.4){
+  featureIgnoreClick=Date.now()+350;chooseFeatured(featuredIndex+(dx<0?1:-1));
+ }else scheduleFeatured();
+},{passive:true});
+featuredStage.addEventListener('touchcancel',()=>{featureTouch=null;scheduleFeatured()},{passive:true});
+featured.addEventListener('mouseenter',()=>{if(!mobileFeatured.matches){featuredHovered=true;scheduleFeatured()}});
 featured.addEventListener('mouseleave',()=>{featuredHovered=false;scheduleFeatured()});
-featured.addEventListener('focusin',()=>{featuredFocus=true;scheduleFeatured()});
+featured.addEventListener('focusin',e=>{if(!mobileFeatured.matches||e.target.matches(':focus-visible')){featuredFocus=true;scheduleFeatured()}});
 featured.addEventListener('focusout',e=>{if(!featured.contains(e.relatedTarget)){featuredFocus=false;scheduleFeatured()}});
 featured.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();chooseFeatured(featuredIndex+(e.key==='ArrowLeft'?-1:1))}});
 document.addEventListener('visibilitychange',scheduleFeatured);
