@@ -329,17 +329,24 @@ window.CATALOG = {
       "category": "Пулемёты",
       "owned": false,
       "photos": [
-        "assets/josephine-view.png",
+        "assets/josephine-white.png",
+        "assets/josephine-mirror-b.png",
         "assets/josephine-box.png",
         "assets/josephine-bipod.png"
       ],
       "note": "Самостоятельно приобретён и привезён с Тайваня без посредников. Назван в честь Жозефины — менеджера магазина, с которой велась длительная переписка. Собран и кастомизирован Техасом. Отличительная особенность — короб из половины патронного ящика USGI 7,62 с аэрографией девушки в стиле pin-up со стороны стрелка.",
       "gallery": [
         {
-          "src": "assets/josephine-view.png",
-          "kind": "personal",
+          "src": "assets/josephine-white.png",
+          "kind": "white-cover",
           "tag": "Фото · ИИ",
           "caption": "Жозефина. Вид со стороны приклада. Художественная обработка по фотографии, мелкие детали могут отличаться."
+        },
+        {
+          "src": "assets/josephine-mirror-b.png",
+          "kind": "personal",
+          "tag": "Фото · ИИ",
+          "caption": "Жозефина. Вид сбоку с отражением. Художественная обработка по фотографии."
         },
         {
           "src": "assets/josephine-box.png",

@@ -499,3 +499,8 @@ body:not([data-collection="knives"]) [data-status="retired"]{display:none}
 body[data-collection="knives"] .status-tabs button{padding:9px 5px;font-size:11px;white-space:nowrap}
 body[data-collection="knives"] .stats{gap:6px;flex-wrap:wrap}
 }
+
+.photo[data-kind="white-cover"],.detail-photo[data-kind="white-cover"],.thumbs button[data-kind="white-cover"]{background:#fff;padding:2.5%;box-sizing:border-box}
+.detail-photo[data-kind="white-cover"]{padding:12px}
+.thumbs button[data-kind="white-cover"]{padding:2px}
+[data-kind="white-cover"] img{object-fit:contain;mix-blend-mode:normal;filter:none}
