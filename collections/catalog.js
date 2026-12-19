@@ -342,6 +342,24 @@ window.CATALOG = {
           "source": "https://airsoftnmore.com/products/a-k-m60-vn"
         },
         {
+          "src": "assets/josephine-view.png",
+          "kind": "personal",
+          "tag": "Фото · ИИ",
+          "caption": "Жозефина. Вид со стороны приклада. Художественная обработка по фотографии, мелкие детали могут отличаться."
+        },
+        {
+          "src": "assets/josephine-box.png",
+          "kind": "personal",
+          "tag": "Фото · ИИ",
+          "caption": "Иллюстрация на коробе и маркировка T27. Художественная обработка по фотографии, мелкие детали могут отличаться."
+        },
+        {
+          "src": "assets/josephine-bipod.png",
+          "kind": "personal",
+          "tag": "Фото · ИИ",
+          "caption": "Сошки крупным планом. Художественная обработка по фотографии, мелкие детали могут отличаться."
+        },
+        {
           "src": "assets/web-a-10-04.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -479,6 +497,12 @@ window.CATALOG = {
           "lift": 1.06
         },
         {
+          "src": "assets/sopmod-early.png",
+          "kind": "personal",
+          "tag": "Фото · ИИ",
+          "caption": "Первая M4. Block I и комплектующие. Художественная обработка по фотографии, мелкие детали могут отличаться."
+        },
+        {
           "src": "assets/web-a-13-04.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -513,6 +537,30 @@ window.CATALOG = {
           "tag": "Моя сборка · ИИ",
           "caption": "Студийная версия фото из архива: фон обработан ИИ. Мелкие детали могут отличаться; оригинал сохранён.",
           "lift": 1.06
+        },
+        {
+          "src": "assets/mk46-kit.png",
+          "kind": "personal",
+          "tag": "Фото · ИИ",
+          "caption": "МК-46 и M4 с комплектом снаряжения. Художественная обработка по фотографии, мелкие детали могут отличаться."
+        },
+        {
+          "src": "assets/mk46-forest.webp",
+          "kind": "personal",
+          "tag": "Личный архив",
+          "caption": "В лесу. Общий вид."
+        },
+        {
+          "src": "assets/mk46-forest-detail.webp",
+          "kind": "personal",
+          "tag": "Личный архив",
+          "caption": "В лесу. Надпись RMG «HOUSTON»."
+        },
+        {
+          "src": "assets/mk46-optic.png",
+          "kind": "personal",
+          "tag": "Фото · ИИ",
+          "caption": "Оптика крупным планом. Художественная обработка по фотографии, мелкие детали могут отличаться."
         }
       ]
     },
@@ -2526,12 +2574,10 @@ window.CATALOG = {
           "credit": "Личный архив ROS"
         },
         {
-          "src": "assets/personal-bowie-sheath-art.webp",
+          "src": "assets/bowie-146.png",
           "kind": "personal",
-          "caption": "Боуи в оригинальных кожаных ножнах. Художественная обработка фона.",
           "tag": "Фото · ИИ",
-          "original": "assets/personal-bowie-sheath-original.webp",
-          "credit": "Личный архив ROS"
+          "caption": "Боуи в ножнах. Художественная обработка по фотографии, мелкие детали могут отличаться."
         },
         {
           "src": "assets/personal-pirate-set-art.webp",
@@ -2569,6 +2615,14 @@ window.CATALOG = {
           "caption": "Фон удалён с исходного снимка.",
           "cutout": true,
           "original": "assets/knife-19.webp"
+        },
+        {
+          "src": "assets/personal-bowie-sheath-art.webp",
+          "kind": "personal",
+          "caption": "Боуи в оригинальных кожаных ножнах. Художественная обработка фона.",
+          "tag": "Фото · ИИ",
+          "original": "assets/personal-bowie-sheath-original.webp",
+          "credit": "Личный архив ROS"
         }
       ]
     },
@@ -2713,12 +2767,10 @@ window.CATALOG = {
       "note": "Один из ранних комплектов коллекции. Над ним работали несколько мастеров. Саблю изготовили другие авторы.",
       "gallery": [
         {
-          "src": "assets/personal-pirate-set-art.webp",
+          "src": "assets/pirate-white-146.png",
           "kind": "personal",
           "tag": "Фото · ИИ",
-          "caption": "Сабля, дага, модель кремнёвого пистолета и боуи — исторический комплект. Художественная обработка фона и света.",
-          "original": "assets/v8-tundra-historical-group.webp",
-          "credit": "Личный архив ROS"
+          "caption": "Сабля, пистоль и дага. Художественная обработка по фотографии, мелкие детали могут отличаться."
         }
       ],
       "archivedGallery": [
@@ -2726,6 +2778,14 @@ window.CATALOG = {
           "src": "assets/v8-tundra-historical-group.webp",
           "kind": "personal",
           "caption": "Оригинальная фотография комплекта до обработки фона и освещения.",
+          "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/personal-pirate-set-art.webp",
+          "kind": "personal",
+          "tag": "Фото · ИИ",
+          "caption": "Сабля, дага, модель кремнёвого пистолета и боуи — исторический комплект. Художественная обработка фона и света.",
+          "original": "assets/v8-tundra-historical-group.webp",
           "credit": "Личный архив ROS"
         }
       ],
@@ -3644,12 +3704,10 @@ window.CATALOG = {
           "source": "https://www.knifecountryusa.com/store/product/332062.332065/daggerr-fm033plsw-anaconda-button-lock-knife-purple-g10-handles.html"
         },
         {
-          "src": "assets/personal-daggerr-purple-art.webp",
+          "src": "assets/daggerr-146.png",
           "kind": "personal",
-          "caption": "Anaconda и Ronin 2.0 из личной коллекции. Художественная обработка фона.",
           "tag": "Фото · ИИ",
-          "original": "assets/personal-daggerr-purple-original.webp",
-          "credit": "Личный архив ROS"
+          "caption": "Daggerr Anaconda и Ronin 2.0. Художественная обработка по фотографии, мелкие детали могут отличаться."
         },
         {
           "src": "assets/web-k-25-02.webp",
@@ -3666,6 +3724,14 @@ window.CATALOG = {
           "kind": "source",
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
+        },
+        {
+          "src": "assets/personal-daggerr-purple-art.webp",
+          "kind": "personal",
+          "caption": "Anaconda и Ronin 2.0 из личной коллекции. Художественная обработка фона.",
+          "tag": "Фото · ИИ",
+          "original": "assets/personal-daggerr-purple-original.webp",
+          "credit": "Личный архив ROS"
         }
       ]
     },
@@ -3690,12 +3756,10 @@ window.CATALOG = {
           "original": "assets/knife-264.webp"
         },
         {
-          "src": "assets/personal-daggerr-purple-art.webp",
+          "src": "assets/daggerr-146.png",
           "kind": "personal",
-          "caption": "Anaconda и Ronin 2.0 из личной коллекции. Художественная обработка фона.",
           "tag": "Фото · ИИ",
-          "original": "assets/personal-daggerr-purple-original.webp",
-          "credit": "Личный архив ROS"
+          "caption": "Daggerr Anaconda и Ronin 2.0. Художественная обработка по фотографии, мелкие детали могут отличаться."
         }
       ],
       "archivedGallery": [
@@ -3704,6 +3768,14 @@ window.CATALOG = {
           "kind": "source",
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
+        },
+        {
+          "src": "assets/personal-daggerr-purple-art.webp",
+          "kind": "personal",
+          "caption": "Anaconda и Ronin 2.0 из личной коллекции. Художественная обработка фона.",
+          "tag": "Фото · ИИ",
+          "original": "assets/personal-daggerr-purple-original.webp",
+          "credit": "Личный архив ROS"
         }
       ]
     },
