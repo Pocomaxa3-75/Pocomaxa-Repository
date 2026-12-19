@@ -2730,12 +2730,11 @@ window.CATALOG = {
       "note": "Кирилл Кузнецов «Тундра» изготовил дагу с ажурной гардой и модель кремнёвого пистолета. На фотографиях из мастерской видны этапы работы над гардой, а на крупных планах — гравировка клинка и отделка навершия.",
       "gallery": [
         {
-          "src": "assets/v5-cut-clean-knife-02.webp",
-          "kind": "edited",
+          "src": "assets/tundra-set-white.png",
+          "kind": "white-cover",
           "tag": "Фото · ИИ",
-          "caption": "Фон удалён с исходного снимка.",
-          "cutout": true,
-          "original": "assets/clean-knife-02.webp"
+          "caption": "Дага, ножны и модель кремнёвого пистолета работы Кирилла Тундры. Художественная обработка фотографии.",
+          "credit": "Личный архив ROS"
         },
         {
           "src": "assets/personal-daga-set-art.webp",
@@ -2871,6 +2870,14 @@ window.CATALOG = {
           "credit": "Личный архив ROS",
           "original": "assets/v5-personal-daga-set.webp",
           "tag": "Фото · ИИ"
+        },
+        {
+          "src": "assets/v5-cut-clean-knife-02.webp",
+          "kind": "edited",
+          "tag": "Фото · ИИ",
+          "caption": "Фон удалён с исходного снимка.",
+          "cutout": true,
+          "original": "assets/clean-knife-02.webp"
         }
       ]
     },

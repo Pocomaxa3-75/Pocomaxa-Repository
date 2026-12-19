@@ -146,7 +146,7 @@ body[data-collection=knives] .topbar{background:#22201e57}
 .tab.active{background:#ffffff19;color:white}.tab.active span{color:var(--accent)}
 .tab:hover{color:white;background:#fff1}.nav-total{color:var(--muted)}
 .section-header{padding-top:56px;padding-bottom:41px;align-items:flex-end}
-h1{font-size:clamp(44px,6.15vw,80px);letter-spacing:-.065em;line-height:.99;font-weight:740;color:var(--ink);text-wrap:balance}
+h1{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;font-size:clamp(40px,5.4vw,70px);letter-spacing:normal;line-height:1.12;font-weight:600;color:var(--ink);text-wrap:balance}
 #section-caption{color:var(--muted);margin-top:17px;font-size:15px}
 .stats{gap:26px}.stat strong{font-size:40px;letter-spacing:-.06em}
 .stat small{font-size:12px;color:var(--muted)}.stat.total strong{color:#d0e9fa}.stat.owned strong{color:var(--green)}.stat.other strong{color:var(--orange)}
@@ -193,7 +193,7 @@ dialog::backdrop{background:#091421cf;backdrop-filter:blur(12px)}
 @media(max-width:1050px){h1{font-size:clamp(40px,6vw,68px)}.stats{gap:17px}.stat strong{font-size:32px}}
 @media(max-width:650px){
   .nav-inner{height:64px}.wordmark{font-size:31px}.tab{font-size:13px;padding:9px 12px}
-  .section-header{padding-top:37px;padding-bottom:24px}h1{font-size:46px}
+  .section-header{padding-top:37px;padding-bottom:24px}h1{font-size:clamp(34px,10vw,44px)}
   #section-caption{margin-top:12px;font-size:13px}
   .stats{margin-top:24px;gap:12px}.stat strong{font-size:32px}.stat small{font-size:11px}
   .status-tabs button{padding:10px 8px}.card-grid{gap:30px}.gallery{border-radius:20px}
