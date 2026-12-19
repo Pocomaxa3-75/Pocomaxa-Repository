@@ -9,7 +9,7 @@ window.CATALOG = {
       "photos": [
         "assets/air-25.webp"
       ],
-      "note": "Первый страйкбольный привод, с которого началось увлечение страйкболом. Приобретён у Алексея (GAV) — известного страйкбольного механика из Новосибирска.",
+      "note": "С этого привода началось моё увлечение страйкболом. Купил его у Алексея (GAV) — известного механика из Новосибирска.",
       "gallery": [
         {
           "src": "assets/web-a-01-01.webp",
@@ -29,8 +29,8 @@ window.CATALOG = {
     },
     {
       "id": 2,
-      "title": "M79 (Diboys)",
-      "brand": "Diboys",
+      "title": "M79 (King Arms)",
+      "brand": "King Arms",
       "category": "Гранатомёты",
       "owned": false,
       "photos": [
@@ -461,7 +461,7 @@ window.CATALOG = {
     },
     {
       "id": 13,
-      "title": "M4 Sopmod block II (VFC)",
+      "title": "M4 SOPMOD Block II (VFC)",
       "brand": "VFC",
       "category": "Карабины и штурмовые винтовки",
       "owned": false,
@@ -469,7 +469,7 @@ window.CATALOG = {
         "assets/air-83.webp",
         "assets/air-84.webp"
       ],
-      "note": "Впоследствии продан сокоманднику Константину (Кос), переехавшему в Калининград, в качестве более удобной альтернативы его пулемёту.",
+      "note": "Моя первая M4. Изначально в конфигурации Block I, позже — Block II. Впоследствии продан сокоманднику Константину (Кос), переехавшему в Калининград, в качестве более удобной альтернативы его пулемёту.",
       "gallery": [
         {
           "src": "assets/clean-air-13.webp",
@@ -2534,14 +2534,6 @@ window.CATALOG = {
           "credit": "Личный архив ROS"
         },
         {
-          "src": "assets/v5-cut-knife-19.webp",
-          "kind": "edited",
-          "tag": "Из архива",
-          "caption": "Фон удалён с исходного снимка.",
-          "cutout": true,
-          "original": "assets/knife-19.webp"
-        },
-        {
           "src": "assets/personal-pirate-set-art.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
@@ -2569,6 +2561,14 @@ window.CATALOG = {
           "caption": "Боуи в исторической композиции — фрагмент художественно обработанного снимка комплекта.",
           "original": "assets/v8-tundra-historical-group.webp",
           "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/v5-cut-knife-19.webp",
+          "kind": "edited",
+          "tag": "Из архива",
+          "caption": "Фон удалён с исходного снимка.",
+          "cutout": true,
+          "original": "assets/knife-19.webp"
         }
       ]
     },
@@ -2591,14 +2591,6 @@ window.CATALOG = {
           "caption": "Фон удалён с исходного снимка.",
           "cutout": true,
           "original": "assets/clean-knife-02.webp"
-        },
-        {
-          "src": "assets/personal-daga-set-art.webp",
-          "kind": "personal",
-          "caption": "Дага, ножны и модель кремнёвого пистолета работы Кирилла Тундры. Художественная обработка фона.",
-          "credit": "Личный архив ROS",
-          "original": "assets/v5-personal-daga-set.webp",
-          "tag": "Фото · ИИ"
         },
         {
           "src": "assets/personal-daga-sheathed-art.webp",
@@ -2697,6 +2689,14 @@ window.CATALOG = {
           "kind": "personal",
           "caption": "Гравировка клинка.",
           "credit": "Личный архив ROS"
+        },
+        {
+          "src": "assets/personal-daga-set-art.webp",
+          "kind": "personal",
+          "caption": "Дага, ножны и модель кремнёвого пистолета работы Кирилла Тундры. Художественная обработка фона.",
+          "credit": "Личный архив ROS",
+          "original": "assets/v5-personal-daga-set.webp",
+          "tag": "Фото · ИИ"
         }
       ]
     },
@@ -2704,13 +2704,13 @@ window.CATALOG = {
       "id": 52,
       "title": "Авторский пиратский комплект",
       "category": "Custom",
-      "brand": "Киря Тундра",
+      "brand": "Кирилл Кузнецов «Тундра» и др.",
       "steel": "",
-      "owned": true,
+      "owned": false,
       "photos": [
         "assets/v8-tundra-historical-group.webp"
       ],
-      "note": "Авторский исторический комплект Кирилла Тундры: сабля, дага, модель кремнёвого пистолета и нож боуи. Один из ранних экспонатов коллекции.",
+      "note": "Один из ранних комплектов коллекции. Над ним работали несколько мастеров. Саблю изготовили другие авторы.",
       "gallery": [
         {
           "src": "assets/personal-pirate-set-art.webp",
@@ -2728,7 +2728,8 @@ window.CATALOG = {
           "caption": "Оригинальная фотография комплекта до обработки фона и освещения.",
           "credit": "Личный архив ROS"
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "id": 3,
@@ -4178,16 +4179,6 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
-          "src": "assets/v5-cut-web-k-38-01.webp",
-          "kind": "edited",
-          "tag": "Фото модели",
-          "caption": "Фон удалён с исходного снимка.",
-          "credit": "tristaredge.com",
-          "source": "https://www.tristaredge.com/products/microtech-ultratech-bounty-hunter-t-e-apocalyptic-123-10-bh",
-          "cutout": true,
-          "original": "assets/web-k-38-01.webp"
-        },
-        {
           "src": "assets/knife-370.webp",
           "kind": "source",
           "tag": "Из архива",
@@ -4211,6 +4202,16 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "wayofknife.com",
           "source": "https://www.wayofknife.com/copy-of-microtech-ultratech-s-e-merlot-standard-121-1-mr-otf/"
+        },
+        {
+          "src": "assets/v5-cut-web-k-38-01.webp",
+          "kind": "edited",
+          "tag": "Фото модели",
+          "caption": "Фон удалён с исходного снимка.",
+          "credit": "tristaredge.com",
+          "source": "https://www.tristaredge.com/products/microtech-ultratech-bounty-hunter-t-e-apocalyptic-123-10-bh",
+          "cutout": true,
+          "original": "assets/web-k-38-01.webp"
         }
       ]
     },
@@ -4461,13 +4462,10 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
-          "src": "assets/web-k-46-01.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "whitemountainknives.com",
-          "source": "https://whitemountainknives.com/maxace-ubume-fixed-blade-knife-g10-handle-sld-magic-blade-oa04-1a/",
-          "lift": 1.06
+          "src": "assets/knife-451.webp",
+          "kind": "source",
+          "tag": "Из архива",
+          "caption": "Ubume с двух сторон и ножны. Справочное фото серии."
         }
       ],
       "archivedGallery": [
@@ -4476,6 +4474,15 @@ window.CATALOG = {
           "kind": "source",
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
+        },
+        {
+          "src": "assets/web-k-46-01.webp",
+          "kind": "web",
+          "tag": "Фото модели",
+          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
+          "credit": "whitemountainknives.com",
+          "source": "https://whitemountainknives.com/maxace-ubume-fixed-blade-knife-g10-handle-sld-magic-blade-oa04-1a/",
+          "lift": 1.06
         }
       ]
     },
@@ -4569,6 +4576,14 @@ window.CATALOG = {
       "note": "",
       "gallery": [
         {
+          "src": "assets/knife-486.webp",
+          "kind": "source",
+          "tag": "Из архива",
+          "caption": "Необработанное изображение из исходного каталога."
+        }
+      ],
+      "archivedGallery": [
+        {
           "src": "assets/web-k-49-10.webp",
           "kind": "web",
           "tag": "Фото модели",
@@ -4591,12 +4606,6 @@ window.CATALOG = {
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
           "credit": "bladeops.com",
           "source": "https://bladeops.com/kansept-knives-yellow-g10-foosa-folder-knife/"
-        },
-        {
-          "src": "assets/knife-486.webp",
-          "kind": "source",
-          "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ]
     },
@@ -4658,6 +4667,12 @@ window.CATALOG = {
           "caption": "Фон удалён с исходного снимка.",
           "cutout": true,
           "original": "assets/knife-502.webp"
+        },
+        {
+          "src": "assets/knife-503.webp",
+          "kind": "source",
+          "tag": "Из архива",
+          "caption": "Обратная сторона клинка и ножны."
         }
       ],
       "archivedGallery": [

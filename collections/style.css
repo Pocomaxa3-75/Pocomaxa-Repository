@@ -489,3 +489,13 @@ body[data-collection=knives] .scroll-dock{background:#35362deb}
 
 /* Display-only color correction for the original backlit Daggerr photograph. */
 .photo[data-shadow-lift="true"] img,.detail-photo[data-shadow-lift="true"] img,.thumbs button[data-shadow-lift="true"] img{filter:url(#photo-shadow-lift)}
+
+.wordmark{letter-spacing:-.05em;white-space:nowrap;font-size:clamp(18px,2.4vw,30px)}
+.scroll-inner .wordmark{font-size:19px}
+body:not([data-collection="knives"]) [data-status="retired"]{display:none}
+@media(max-width:850px){
+.scroll-inner .wordmark{display:none}
+.topbar .wordmark{font-size:18px;white-space:normal}
+body[data-collection="knives"] .status-tabs button{padding:9px 5px;font-size:11px;white-space:nowrap}
+body[data-collection="knives"] .stats{gap:6px;flex-wrap:wrap}
+}

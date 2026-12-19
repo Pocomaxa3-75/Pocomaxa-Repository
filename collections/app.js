@@ -4,9 +4,9 @@ const state={tab:location.hash==='#knives'?'knives':'airsoft',status:'all',group
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const catalog=$('#catalog'),dialog=$('#detail');let detailItem=null,photoIndex=0;const cardIndexes=new Map();
 const key=x=>state.tab+':'+x.id;
-const label=x=>x.owned?'В коллекции':state.tab==='knives'?'Вишлист':'Выбыло';
-const statusClass=x=>x.owned?'current':state.tab==='knives'?'wishlist':'';
-const stats=items=>[items.length,items.filter(x=>x.owned).length,items.filter(x=>!x.owned).length];
+const label=x=>x.retired?'Выбыло':x.owned?'В коллекции':state.tab==='knives'?'Вишлист':'Выбыло';
+const statusClass=x=>x.retired?'':x.owned?'current':state.tab==='knives'?'wishlist':'';
+const stats=items=>[items.length,items.filter(x=>x.owned).length,items.filter(x=>!x.owned&&!x.retired).length,...(items.some(x=>x.retired)?[items.filter(x=>x.retired).length]:[])];
 const groups=items=>[...new Set(items.map(x=>x.category))];
 const itemById=id=>D[state.tab].find(x=>x.id===Number(id));
 function slides(x){
@@ -23,14 +23,14 @@ function render(){
  document.body.dataset.collection=state.tab; const all=D[state.tab],counts=stats(all),other=state.tab==='airsoft'?'Выбыло':'Вишлист';
  $('#section-name').textContent=state.tab==='airsoft'?'Хронология коллекции':'Коллекция ножей';
  $('#section-caption').textContent=state.tab==='airsoft'?'От первых приводов до индивидуальных сборок.':'Коллекция и список желаний по производителям.';
- $('#stats').innerHTML=counts.map((n,i)=>`<div class="stat ${i===1?'owned':i===2?'other':'total'}"><strong>${n}</strong><small>${['Всего','В коллекции',other][i]}</small></div>`).join('');
+ $('#stats').innerHTML=counts.map((n,i)=>`<div class="stat ${i===1?'owned':i===2?'other':'total'}"><strong>${n}</strong><small>${['Всего','В коллекции',other,'Выбыло'][i]}</small></div>`).join('');
  document.querySelectorAll('[data-status=other]').forEach(b=>b.textContent=other);
  document.querySelectorAll('.tab').forEach(b=>{const active=b.dataset.tab===state.tab;b.classList.toggle('active',active);b.setAttribute('aria-selected',active)});
  document.querySelectorAll('[data-status]').forEach(b=>{const active=b.dataset.status===state.status;b.classList.toggle('selected',active);b.setAttribute('aria-pressed',active)});
  const options=state.tab==='airsoft'?groups(all):[...new Set(all.map(x=>x.brand))];
  $('#group').innerHTML=`<option value="all">${state.tab==='airsoft'?'Все категории':'Все производители'}</option>`+options.map(g=>`<option value="${esc(g)}">${esc(g)}</option>`).join('');$('#group').value=state.group;
  const q=state.query.toLocaleLowerCase('ru').trim();
- const visible=all.filter(x=>(state.status==='all'||(state.status==='owned')===x.owned)&&(state.group==='all'||state.group===(state.tab==='airsoft'?x.category:x.brand))&&(!q||[x.title,x.brand,x.steel,x.note,x.category,...(x.components||[]).flatMap(g=>g.items.map(i=>i.name))].some(s=>String(s??'').toLocaleLowerCase('ru').includes(q))));
+ const visible=all.filter(x=>(state.status==='all'||state.status===(x.retired?'retired':x.owned?'owned':'other'))&&(state.group==='all'||state.group===(state.tab==='airsoft'?x.category:x.brand))&&(!q||[x.title,x.brand,x.steel,x.note,x.category,...(x.components||[]).flatMap(g=>g.items.map(i=>i.name))].some(s=>String(s??'').toLocaleLowerCase('ru').includes(q))));
  $('#result-count').textContent=`Показано ${visible.length} из ${all.length}`;$('#reset').hidden=!(q||state.group!=='all'||state.status!=='all');
  if(!visible.length)catalog.innerHTML='<div class="empty">Ничего не найдено. Измени параметры поиска.</div>';
  else if(state.tab==='knives')catalog.innerHTML=groups(visible).map(g=>{let items=visible.filter(x=>x.category===g);return `<h3 class="group-head">${esc(g)} <small>${items.filter(x=>x.owned).length} / ${items.length}</small></h3><div class="card-grid">${items.map(card).join('')}</div>`}).join('');
@@ -319,7 +319,7 @@ dialog.addEventListener('close',scheduleFeatured);
 if('IntersectionObserver' in window)new IntersectionObserver(entries=>{featuredVisible=entries[0].isIntersecting;scheduleFeatured()},{threshold:.15}).observe(featured);
 
 
-$('#hero-count').textContent=D.airsoft.length+D.knives.length;render();
+$('#hero-count').textContent=[...D.airsoft,...D.knives].filter(x=>x.owned).length;render();
 
 // Direction-aware return navigation; original filters stay at the top of the document.
 const dock=$('#scroll-dock'), toTop=$('#to-top');
