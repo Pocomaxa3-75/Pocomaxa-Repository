@@ -329,18 +329,12 @@ window.CATALOG = {
       "category": "Пулемёты",
       "owned": false,
       "photos": [
-        "assets/air-68.webp"
+        "assets/josephine-view.png",
+        "assets/josephine-box.png",
+        "assets/josephine-bipod.png"
       ],
       "note": "Самостоятельно приобретён и привезён с Тайваня без посредников. Назван в честь Жозефины — менеджера магазина, с которой велась длительная переписка. Собран и кастомизирован Техасом. Отличительная особенность — короб из половины патронного ящика USGI 7,62 с аэрографией девушки в стиле pin-up со стороны стрелка.",
       "gallery": [
-        {
-          "src": "assets/web-a-10-01.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "airsoftnmore.com",
-          "source": "https://airsoftnmore.com/products/a-k-m60-vn"
-        },
         {
           "src": "assets/josephine-view.png",
           "kind": "personal",
@@ -358,20 +352,6 @@ window.CATALOG = {
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "Сошки крупным планом. Художественная обработка по фотографии, мелкие детали могут отличаться."
-        },
-        {
-          "src": "assets/web-a-10-04.webp",
-          "kind": "web",
-          "tag": "Фото модели",
-          "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "dccsoftair.eu",
-          "source": "https://www.dccsoftair.eu/mitragliatrici/1175-mitragliatrice-m60-vietnam-fmetal-ak.html"
-        },
-        {
-          "src": "assets/air-68.webp",
-          "kind": "source",
-          "tag": "Из архива",
-          "caption": "Необработанное изображение из исходного каталога."
         }
       ]
     },
@@ -537,6 +517,18 @@ window.CATALOG = {
           "tag": "Моя сборка · ИИ",
           "caption": "Студийная версия фото из архива: фон обработан ИИ. Мелкие детали могут отличаться; оригинал сохранён.",
           "lift": 1.06
+        },
+        {
+          "src": "assets/mk46-clean-147.png",
+          "kind": "personal",
+          "tag": "Фото · ИИ",
+          "caption": "МК-46 с камуфляжным ремнём. Художественная обработка по фотографии, мелкие детали могут отличаться."
+        },
+        {
+          "src": "assets/mk46-pair-147.png",
+          "kind": "personal",
+          "tag": "Фото · ИИ",
+          "caption": "Две реплики на сошках. Художественная обработка по фотографии, мелкие детали могут отличаться."
         },
         {
           "src": "assets/mk46-kit.png",
