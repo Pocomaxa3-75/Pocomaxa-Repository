@@ -18,7 +18,7 @@ function viewAttrs(s){return `data-kind="${s.kind}" data-cut="${s.cutout===true}
 function buttons(n){return n>1?`<button class="gallery-nav prev" data-step="-1" aria-label="Предыдущее фото">‹</button><button class="gallery-nav next" data-step="1" aria-label="Следующее фото">›</button>`:''}
 function dots(n,i){return n>1?`<div class="gallery-dots" aria-label="Изображения">${Array.from({length:n},(_,j)=>`<button data-index="${j}" class="${i===j?'active':''}" aria-label="Изображение ${j+1}" aria-pressed="${i===j}"></button>`).join('')}</div>`:''}
 function galleryContents(x,i){const ss=slides(x),s=ss[i];return `<button class="photo" data-detail="${x.id}" ${viewAttrs(s)} aria-label="Открыть галерею: ${esc(x.title)}">${img(x,s,'loading="lazy"')}</button>${ss.length>1?`<span class="photo-num">${i+1} / ${ss.length}</span>`: ''}${buttons(ss.length)}${dots(ss.length,i)}`}
-function card(x){const i=cardIndexes.get(key(x))||0;return `<article class="card"><div class="gallery" data-gallery="${x.id}">${galleryContents(x,i)}</div><div class="card-body"><div class="meta"><span>${state.tab==='airsoft'?`№ ${String(x.id).padStart(2,'0')} · ${esc(x.category)}`:esc(x.brand)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h3>${esc(x.title)}</h3>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}<button class="details" data-detail="${x.id}">${x.note?'Читать историю':'Подробнее'} →</button>${componentsSection(x,true)}</div></article>`}
+function card(x){const i=cardIndexes.get(key(x))||0;return `<article class="card"><div class="gallery" data-gallery="${x.id}">${galleryContents(x,i)}</div><div class="card-body"><div class="meta"><span>${state.tab==='airsoft'?`№ ${String(x.id).padStart(2,'0')} · ${esc(x.category)}`:esc(x.brand)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h3>${esc(x.title)}</h3>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}<button class="details" data-detail="${x.id}">${x.note?'Читать историю':'Подробнее'} →</button>${copyButton(x)}${componentsSection(x,true)}</div></article>`}
 function render(){
  document.body.dataset.collection=state.tab; const all=D[state.tab],counts=stats(all),other=state.tab==='airsoft'?'Выбыло':'Вишлист';
  $('#section-name').textContent=state.tab==='airsoft'?'Хронология коллекции':'Коллекция ножей';
@@ -79,7 +79,7 @@ function showDetail(){
   followThumb(true);
   return;
  }
- content.innerHTML=`${photo}<div class="thumbs">${ss.map((p,i)=>`<button class="${i===photoIndex?'active':''}" ${viewAttrs(p)} data-photo="${i}" aria-label="Изображение ${i+1}" aria-pressed="${i===photoIndex}">${img(x,p,'loading="lazy"')}</button>`).join('')}</div>${caption}<div class="detail-copy"><div class="meta"><span>${state.tab==='airsoft'?'№ '+x.id+' · ':''}${esc(x.category)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h2 id="detail-title">${esc(x.title)}</h2>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}${componentsSection(x)}${archiveSection(x)}</div>`}
+ content.innerHTML=`${photo}<div class="thumbs">${ss.map((p,i)=>`<button class="${i===photoIndex?'active':''}" ${viewAttrs(p)} data-photo="${i}" aria-label="Изображение ${i+1}" aria-pressed="${i===photoIndex}">${img(x,p,'loading="lazy"')}</button>`).join('')}</div>${caption}<div class="detail-copy"><div class="meta"><span>${state.tab==='airsoft'?'№ '+x.id+' · ':''}${esc(x.category)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h2 id="detail-title">${esc(x.title)}</h2>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}${componentsSection(x)}${copyButton(x)}${archiveSection(x)}</div>`}
 window.addEventListener('resize',()=>{if(dialog.open)followThumb()});
 function step(n){if(!detailItem)return;photoIndex=(photoIndex+n+slides(detailItem).length)%slides(detailItem).length;showDetail()}
 document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>changeTab(b.dataset.tab)));
@@ -371,3 +371,31 @@ window.addEventListener('resize',updateScrollUI,{passive:true});
 toTop.addEventListener('click',()=>{setDock(false);window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})});
 dock.querySelectorAll('[data-status]').forEach(b=>b.addEventListener('click',()=>window.scrollTo({top:0,behavior:'instant'})));
 updateScrollUI();
+
+function copyButton(x){
+ return '<button class="copy-link" data-copy="'+state.tab+'/'+x.id+'">Скопировать ссылку</button>';
+}
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('[data-copy]');
+ if(!b)return;
+ const url=new URL(location.href);
+ url.search='';url.hash=b.dataset.copy;
+ try{await navigator.clipboard.writeText(url.href);b.textContent='Ссылка скопирована';
+ setTimeout(()=>b.textContent='Скопировать ссылку',2000)}
+ catch{window.prompt('Скопируйте ссылку',url.href)}
+});
+function openLinkedCard(){
+ const m=/^#(airsoft|knives)\/(\d+)$/.exec(location.hash);
+ if(dialog.open)dialog.close();
+ if(!m)return;
+ if(!D[m[1]].some(x=>x.id===Number(m[2])))return;
+ if(state.tab!==m[1]){changeTab(m[1]);history.replaceState(null,'',m[0])}
+ detail(Number(m[2]));
+}
+window.addEventListener('hashchange',openLinkedCard);
+dialog.addEventListener('close',()=>{
+ if(dialog.open){document.body.style.overflow='hidden';return}
+ if(/^#(airsoft|knives)\//.test(location.hash))history.replaceState(null,'','#'+state.tab);
+});
+document.querySelectorAll('.tab[data-tab] span').forEach(s=>s.textContent=D[s.parentNode.dataset.tab].length);
+openLinkedCard();
