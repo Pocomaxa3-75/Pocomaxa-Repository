@@ -1,21 +1,22 @@
 'use strict';
 const el=id=>document.getElementById(id), val=id=>el(id).value.trim();
-const api='https://api.github.com/repos/pocomaxa3-75/Pocomaxa-Repository';
-const file='/contents/collections/catalog.js';
-let token='', data, sha;
-async function request(path,body){
- const r=await fetch(api+path,{method:body?'PUT':'GET',redirect:'error',cache:'no-store',
- headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','Content-Type':'application/json'},
- body:body?JSON.stringify(body):undefined});
- if(!r.ok)throw Error([409,422].includes(r.status)?'Версия изменилась. Скопируйте черновик и войдите заново.':'GitHub ('+r.status+'). Проверьте токен и права на запись.');
+let token='',data,version;
+async function auth(action,payload){
+ if(!rosConfig.apiKey||!rosConfig.adminUid)throw Error('Firebase ещё не настроен.');
+ const r=await fetch('https://identitytoolkit.googleapis.com/v1/accounts:'+action+'?key='+encodeURIComponent(rosConfig.apiKey),{
+ method:'POST',headers:{'Content-Type':'application/json'},redirect:'error',body:JSON.stringify(payload)});
+ if(!r.ok)throw Error(action==='sendOobCode'?'Не удалось запросить письмо. Попробуйте позже.':'Проверьте почту и пароль.');
  return r.json();
 }
-function encode(data){
- const bytes=new TextEncoder().encode('window.CATALOG = '+JSON.stringify(data,null,2)+';\n');
- let raw='';
- for(let i=0;i<bytes.length;i+=8192)raw+=String.fromCharCode(...bytes.subarray(i,i+8192));
- return btoa(raw);
-}
+el('resetPassword').onclick=async()=>{
+ if(!el('email').reportValidity())return;
+ el('resetPassword').disabled=true;
+ try{
+ await auth('sendOobCode',{requestType:'PASSWORD_RESET',email:val('email')});
+ el('msg').textContent='Если учётная запись существует, письмо придёт на указанную почту.';
+ }catch(e){el('msg').textContent=e.message}
+ finally{el('resetPassword').disabled=false}
+};
 const rows=()=>data[val('tab')];
 function selectItem(){
  const x=rows().find(x=>x.id===Number(val('item')));
@@ -36,14 +37,13 @@ function populate(id){
 }
 el('login').onsubmit=async e=>{
  e.preventDefault();el('login').querySelector('button').disabled=true;
- token=val('token');el('token').value='';
+ const password=el('password').value;el('password').value='';
  try{
- const repo=await request('');
- if(!repo.permissions?.push)throw Error('Для управления нужна роль с правом записи.');
- const f=await request(file+'?ref=main');
- const src=new TextDecoder().decode(Uint8Array.from(atob(f.content),c=>c.charCodeAt(0)));
- data=JSON.parse(src.replace(/^window\.CATALOG\s*=\s*/,'').trim().replace(/;$/,''));
- sha=f.sha;populate();el('login').hidden=true;el('edit').hidden=false;el('msg').textContent='';
+ const account=await auth('signInWithPassword',{email:val('email'),password,returnSecureToken:true});
+ if(account.localId!==rosConfig.adminUid)throw Error('Нет прав администратора.');
+ token=account.idToken;
+ const current=await rosCatalog();
+ data=current.data;version=current.version;populate();el('login').hidden=true;el('edit').hidden=false;el('msg').textContent='';
  }catch(e){token='';el('msg').textContent=e.message}
  finally{el('login').querySelector('button').disabled=false}
 };
@@ -67,11 +67,11 @@ el('edit').onsubmit=async e=>{
  if(val('status')==='retired')x.retired=true;else delete x.retired;
  if(JSON.stringify(next)===JSON.stringify(data))throw Error('Статус уже установлен.');
  el('fields').disabled=true;el('msg').textContent='Сохранение…';
- const result=await request(file,{message:'Ros. Collections · '+tab+' #'+x.id,branch:'main',sha,content:encode(next)});
- sha=result.content.sha;data=next;
+ const result=await rosCatalog(token,next,version);
+ version=result.version;data=next;
  el('fresh').querySelectorAll('input,textarea').forEach(i=>i.value='');
- populate(x.id);el('msg').textContent='Сохранено. После публикации GitHub Pages обновите каталог.';
+ populate(x.id);el('msg').textContent='Сохранено. Чтобы увидеть изменения, обновите каталог.';
  }catch(e){el('msg').textContent=e.message}
  finally{el('fields').disabled=false}
 };
-window.addEventListener('pagehide',()=>{token='';el('edit').hidden=true;el('login').hidden=false;el('token').value=''});
+window.addEventListener('pagehide',()=>{token='';el('edit').hidden=true;el('login').hidden=false;el('password').value=''});
