@@ -52,7 +52,6 @@ function componentsSection(x,inline=false){
   if(!x.components?.length)return '';
   return `<details class="components${inline?' inline-components':''}"><summary>Детализация</summary><div class="component-groups">${x.components.map(group=>`<section class="component-group"><h3>${esc(group.category)}</h3><ul>${group.items.map(item=>`<li>${componentName(item)}<small class="component-status ${item.status==='planned'?'planned':''}">${item.status==='planned'?'В планах':'Куплено'}</small></li>`).join('')}</ul></section>`).join('')}</div></details>`;
 }
-function archiveSection(x){const photos=x.archivedGallery||[];return photos.length?`<details class="originals"><summary>Исходные фотографии и дополнительные ракурсы</summary><div class="original-grid">${photos.map(p=>`<figure><a href="${esc(p.src)}" target="_blank" rel="noopener" title="Открыть фотографию"><img loading="lazy" src="${esc(p.src)}" alt="${esc(x.title)}"></a>${p.caption?`<figcaption>${esc(p.caption)}</figcaption>`:''}</figure>`).join('')}</div></details>`:''}
 function followThumb(animate=false){
  const strip=dialog.querySelector('.thumbs');
  const active=strip?.querySelector('.active');
@@ -80,7 +79,7 @@ function showDetail(){
   followThumb(true);
   return;
  }
- content.innerHTML=`${photo}<div class="thumbs">${ss.map((p,i)=>`<button class="${i===photoIndex?'active':''}" ${viewAttrs(p)} data-photo="${i}" aria-label="Изображение ${i+1}" aria-pressed="${i===photoIndex}">${img(x,p,'loading="lazy"')}</button>`).join('')}</div>${caption}<div class="detail-copy"><div class="meta"><span>${state.tab==='airsoft'?'№ '+x.id+' · ':''}${esc(x.category)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h2 id="detail-title">${esc(x.title)}</h2>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}${componentsSection(x)}${copyButton(x)}${archiveSection(x)}</div>`}
+ content.innerHTML=`${photo}<div class="thumbs">${ss.map((p,i)=>`<button class="${i===photoIndex?'active':''}" ${viewAttrs(p)} data-photo="${i}" aria-label="Изображение ${i+1}" aria-pressed="${i===photoIndex}">${img(x,p,'loading="lazy"')}</button>`).join('')}</div>${caption}<div class="detail-copy"><div class="meta"><span>${state.tab==='airsoft'?'№ '+x.id+' · ':''}${esc(x.category)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h2 id="detail-title">${esc(x.title)}</h2>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}${componentsSection(x)}${copyButton(x)}</div>`}
 window.addEventListener('resize',()=>{if(dialog.open)followThumb()});
 function step(n){if(!detailItem)return;photoIndex=(photoIndex+n+slides(detailItem).length)%slides(detailItem).length;showDetail()}
 document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>changeTab(b.dataset.tab)));
