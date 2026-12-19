@@ -2862,6 +2862,14 @@ window.CATALOG = {
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "Сабля, пистоль и дага. Художественная обработка по фотографии, мелкие детали могут отличаться."
+        },
+        {
+          "src": "assets/personal-pirate-set-art.webp",
+          "kind": "personal",
+          "tag": "Фото · ИИ",
+          "caption": "Сабля, дага, модель кремнёвого пистолета и боуи — исторический комплект. Художественная обработка фона и света.",
+          "original": "assets/v8-tundra-historical-group.webp",
+          "credit": "Личный архив ROS"
         }
       ],
       "archivedGallery": [
