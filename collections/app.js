@@ -41,7 +41,7 @@ function render(){
 }
 function changeTab(t){if(!D[t])return;state.tab=t;state.status='all';state.group='all';state.query='';$('#search').value='';history.replaceState(null,'','#'+t);render();window.scrollTo({top:0,behavior:'auto'})}
 function setCard(g,i,relative=false){const x=itemById(g.dataset.gallery);if(!x)return;const n=slides(x).length;const current=cardIndexes.get(key(x))||0;const index=((relative?current+i:i)+n)%n;cardIndexes.set(key(x),index);const focused=g.contains(document.activeElement);const oldStep=document.activeElement?.dataset?.step;const oldDot=document.activeElement?.dataset?.index;g.innerHTML=galleryContents(x,index);if(focused){if(oldStep!==undefined)g.querySelector(`[data-step="${oldStep}"]`)?.focus({preventScroll:true});else if(oldDot!==undefined)g.querySelector(`[data-index="${index}"]`)?.focus({preventScroll:true})}}
-function detail(id){detailItem=itemById(id);if(!detailItem)return;photoIndex=cardIndexes.get(key(detailItem))||0;showDetail();dialog.showModal();document.body.style.overflow='hidden'}
+function detail(id){detailItem=itemById(id);if(!detailItem)return;photoIndex=cardIndexes.get(key(detailItem))||0;showDetail();dialog.showModal();document.body.style.overflow='hidden';followThumb()}
 function componentName(item){
  const links=(item.links||[]).filter(u=>typeof u==='string'&&/^https?:\/\//i.test(u));
  if(!links.length)return `<span class="component-name">${esc(item.name)}</span>`;
@@ -52,7 +52,35 @@ function componentsSection(x,inline=false){
   return `<details class="components${inline?' inline-components':''}"><summary>Детализация</summary><div class="component-groups">${x.components.map(group=>`<section class="component-group"><h3>${esc(group.category)}</h3><ul>${group.items.map(item=>`<li>${componentName(item)}<small class="component-status ${item.status==='planned'?'planned':''}">${item.status==='planned'?'В планах':'Куплено'}</small></li>`).join('')}</ul></section>`).join('')}</div></details>`;
 }
 function archiveSection(x){const photos=x.archivedGallery||[];return photos.length?`<details class="originals"><summary>Исходные фотографии и дополнительные ракурсы</summary><div class="original-grid">${photos.map(p=>`<figure><a href="${esc(p.src)}" target="_blank" rel="noopener" title="Открыть фотографию"><img loading="lazy" src="${esc(p.src)}" alt="${esc(x.title)}"></a>${p.caption?`<figcaption>${esc(p.caption)}</figcaption>`:''}</figure>`).join('')}</div></details>`:''}
-function showDetail(){const x=detailItem,ss=slides(x),s=ss[photoIndex];$('#detail-content').innerHTML=`<div class="detail-photo" ${viewAttrs(s)}>${img(x,s,'id="large-photo"')}${buttons(ss.length)}</div><div class="thumbs">${ss.map((p,i)=>`<button class="${i===photoIndex?'active':''}" ${viewAttrs(p)} data-photo="${i}" aria-label="Изображение ${i+1}" aria-pressed="${i===photoIndex}">${img(x,p,'loading="lazy"')}</button>`).join('')}</div>${ss.length>1||s.caption?`<p class="gallery-caption">${ss.length>1?(photoIndex+1)+' / '+ss.length+(s.caption?' · ':''):''}${s.caption?esc(s.caption):''}${s.licenseUrl&&s.source?` · <a href="${esc(s.source)}" target="_blank" rel="noopener">Источник фото</a> · <a href="${esc(s.licenseUrl)}" target="_blank" rel="noopener">Лицензия</a>`:''}</p>`:''}<div class="detail-copy"><div class="meta"><span>${state.tab==='airsoft'?'№ '+x.id+' · ':''}${esc(x.category)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h2 id="detail-title">${esc(x.title)}</h2>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}${componentsSection(x)}${archiveSection(x)}</div>`}
+function followThumb(animate=false){
+ const strip=dialog.querySelector('.thumbs');
+ const active=strip?.querySelector('.active');
+ if(!active || strip.scrollWidth<=strip.clientWidth)return;
+ const box=strip.getBoundingClientRect(), thumb=active.getBoundingClientRect();
+ const left=thumb.left-box.left-strip.clientLeft;
+ const delta=left+(thumb.width-strip.clientWidth)/2;
+ const target=Math.max(0,Math.min(strip.scrollWidth-strip.clientWidth,strip.scrollLeft+delta));
+ strip.scrollTo({left:target,behavior:animate&&!reducedMotion.matches?'smooth':'instant'});
+}
+function showDetail(){
+ const x=detailItem,ss=slides(x),s=ss[photoIndex];
+ const photo=`<div class="detail-photo" ${viewAttrs(s)}>${img(x,s,'id="large-photo"')}${buttons(ss.length)}</div>`;
+ const caption=`${ss.length>1||s.caption?`<p class="gallery-caption">${ss.length>1?(photoIndex+1)+' / '+ss.length+(s.caption?' · ':''):''}${s.caption?esc(s.caption):''}${s.licenseUrl&&s.source?` · <a href="${esc(s.source)}" target="_blank" rel="noopener">Источник фото</a> · <a href="${esc(s.licenseUrl)}" target="_blank" rel="noopener">Лицензия</a>`:''}</p>`:''}`;
+ const content=$('#detail-content');
+ if(dialog.open){
+  content.querySelector('.detail-photo').outerHTML=photo;
+  content.querySelector('.gallery-caption')?.remove();
+  const strip=content.querySelector('.thumbs');
+  strip.insertAdjacentHTML('afterend',caption);
+  strip.querySelectorAll('[data-photo]').forEach((button,i)=>{
+   button.classList.toggle('active',i===photoIndex);
+   button.setAttribute('aria-pressed',String(i===photoIndex));
+  });
+  followThumb(true);
+  return;
+ }
+ content.innerHTML=`${photo}<div class="thumbs">${ss.map((p,i)=>`<button class="${i===photoIndex?'active':''}" ${viewAttrs(p)} data-photo="${i}" aria-label="Изображение ${i+1}" aria-pressed="${i===photoIndex}">${img(x,p,'loading="lazy"')}</button>`).join('')}</div>${caption}<div class="detail-copy"><div class="meta"><span>${state.tab==='airsoft'?'№ '+x.id+' · ':''}${esc(x.category)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h2 id="detail-title">${esc(x.title)}</h2>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}${componentsSection(x)}${archiveSection(x)}</div>`}
+window.addEventListener('resize',()=>{if(dialog.open)followThumb()});
 function step(n){if(!detailItem)return;photoIndex=(photoIndex+n+slides(detailItem).length)%slides(detailItem).length;showDetail()}
 document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>changeTab(b.dataset.tab)));
 document.querySelectorAll('[data-home]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();changeTab('airsoft')}));
