@@ -546,7 +546,6 @@ body[data-collection] #catalog .gallery .photo[data-kind]:only-child {
   transform: translateY(50%);
   background: #eff4f5;
 }
-#catalog .gallery .photo-num,
 #catalog .gallery .gallery-dots {
   position: relative;
   inset: auto;
@@ -561,8 +560,16 @@ body[data-collection] #catalog .gallery .photo[data-kind]:only-child {
 #catalog .gallery .gallery-dots { gap: 4px; backdrop-filter: none }
 #catalog .gallery .gallery-dots button { width: 6px; height: 6px }
 #catalog .gallery .gallery-dots button.active { width: 14px }
-@container (max-width: 345px) {
-  #catalog .gallery .gallery-dots { display: none }
+#catalog .gallery .gallery-dots {
+  box-sizing: border-box;
+  max-width: calc(100% - 96px);
+  border-radius: 0;
+}
+#catalog.compact .gallery .gallery-dots { max-width: calc(100% - 80px) }
+@container (max-width: 260px) {
+  #catalog .gallery .gallery-dots { gap: 3px; padding: 0 1px }
+  #catalog .gallery .gallery-dots button { width: 5px; height: 5px }
+  #catalog .gallery .gallery-dots button.active { width: 10px }
 }
 body[data-collection] #detail .detail-photo[data-kind] { padding: 14px 56px }
 @media (max-width: 650px) {

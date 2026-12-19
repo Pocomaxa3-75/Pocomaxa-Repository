@@ -17,7 +17,7 @@ const img=(x,s,extra='')=>`<img src="${esc(s.src)}" alt="${esc(x.title)}" ${extr
 function viewAttrs(s){return `data-kind="${s.kind}" data-cut="${s.cutout===true}" data-shadow-lift="${s.shadowLift===true}" style="--origin:${s.origin||'center'};--bg-lift:${s.lift||1}"`}
 function buttons(n){return n>1?`<button class="gallery-nav prev" data-step="-1" aria-label="Предыдущее фото">‹</button><button class="gallery-nav next" data-step="1" aria-label="Следующее фото">›</button>`:''}
 function dots(n,i){return n>1?`<div class="gallery-dots" aria-label="Изображения">${Array.from({length:n},(_,j)=>`<button data-index="${j}" class="${i===j?'active':''}" aria-label="Изображение ${j+1}" aria-pressed="${i===j}"></button>`).join('')}</div>`:''}
-function galleryContents(x,i){const ss=slides(x),s=ss[i];return `<button class="photo" data-detail="${x.id}" ${viewAttrs(s)} aria-label="Открыть галерею: ${esc(x.title)}">${img(x,s,'loading="lazy"')}</button>${ss.length>1?`<span class="photo-num">${i+1} / ${ss.length}</span>`: ''}${buttons(ss.length)}${dots(ss.length,i)}`}
+function galleryContents(x,i){const ss=slides(x),s=ss[i];return `<button class="photo" data-detail="${x.id}" ${viewAttrs(s)} aria-label="Открыть галерею: ${esc(x.title)}">${img(x,s,'loading="lazy"')}</button>${buttons(ss.length)}${dots(ss.length,i)}`}
 function card(x){const i=cardIndexes.get(key(x))||0;return `<article class="card"><div class="gallery" data-gallery="${x.id}">${galleryContents(x,i)}</div><div class="card-body"><div class="meta"><span>${state.tab==='airsoft'?`№ ${String(x.id).padStart(2,'0')} · ${esc(x.category)}`:esc(x.brand)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h3>${esc(x.title)}</h3>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}<button class="details" data-detail="${x.id}">${x.note?'Читать историю':'Подробнее'} →</button>${copyButton(x)}${componentsSection(x,true)}</div></article>`}
 function render(){
  document.body.dataset.collection=state.tab; const all=D[state.tab],counts=stats(all),other=state.tab==='airsoft'?'Выбыло':'Вишлист';
@@ -35,12 +35,13 @@ function render(){
  if(!visible.length)catalog.innerHTML='<div class="empty">Ничего не найдено. Измени параметры поиска.</div>';
  else if(state.tab==='knives')catalog.innerHTML=groups(visible).map(g=>{let items=visible.filter(x=>x.category===g);return `<h3 class="group-head">${esc(g)} <small>${items.filter(x=>x.owned).length} / ${items.length}</small></h3><div class="card-grid">${items.map(card).join('')}</div>`}).join('');
  else catalog.innerHTML='<div class="card-grid">'+visible.map(card).join('')+'</div>';
+ centerDots(catalog);
  $('#summary').innerHTML=`<h2>Итого: ${counts[1]} / ${counts[0]}</h2><div class="summary-grid">${groups(all).map(g=>{const s=stats(all.filter(x=>x.category===g));return `<div class="summary-row"><span>${esc(g)}</span><span>${s[1]} / ${s[0]}</span></div>`}).join('')}</div>`;
  catalog.classList.toggle('compact',state.compact);
   renderFeatured();
 }
 function changeTab(t){if(!D[t])return;state.tab=t;state.status='all';state.group='all';state.query='';$('#search').value='';history.replaceState(null,'','#'+t);render();window.scrollTo({top:0,behavior:'auto'})}
-function setCard(g,i,relative=false){const x=itemById(g.dataset.gallery);if(!x)return;const n=slides(x).length;const current=cardIndexes.get(key(x))||0;const index=((relative?current+i:i)+n)%n;cardIndexes.set(key(x),index);const focused=g.contains(document.activeElement);const oldStep=document.activeElement?.dataset?.step;const oldDot=document.activeElement?.dataset?.index;g.innerHTML=galleryContents(x,index);if(focused){if(oldStep!==undefined)g.querySelector(`[data-step="${oldStep}"]`)?.focus({preventScroll:true});else if(oldDot!==undefined)g.querySelector(`[data-index="${index}"]`)?.focus({preventScroll:true})}}
+function setCard(g,i,relative=false){const x=itemById(g.dataset.gallery);if(!x)return;const n=slides(x).length;const current=cardIndexes.get(key(x))||0;const index=((relative?current+i:i)+n)%n;cardIndexes.set(key(x),index);const focused=g.contains(document.activeElement);const oldStep=document.activeElement?.dataset?.step;const oldDot=document.activeElement?.dataset?.index;g.innerHTML=galleryContents(x,index);centerDots(g);if(focused){if(oldStep!==undefined)g.querySelector(`[data-step="${oldStep}"]`)?.focus({preventScroll:true});else if(oldDot!==undefined)g.querySelector(`[data-index="${index}"]`)?.focus({preventScroll:true})}}
 function detail(id){detailItem=itemById(id);if(!detailItem)return;photoIndex=cardIndexes.get(key(detailItem))||0;showDetail();dialog.showModal();document.body.style.overflow='hidden';followThumb()}
 function componentName(item){
  const links=(item.links||[]).filter(u=>typeof u==='string'&&/^https?:\/\//i.test(u));
@@ -399,3 +400,11 @@ dialog.addEventListener('close',()=>{
 });
 document.querySelectorAll('.tab[data-tab] span').forEach(s=>s.textContent=D[s.parentNode.dataset.tab].length);
 openLinkedCard();
+
+function centerDots(root){
+ root.querySelectorAll('.gallery-dots .active').forEach(dot=>{
+  const row=dot.parentElement;
+  row.scrollLeft=dot.offsetLeft+(dot.offsetWidth-row.clientWidth)/2;
+ });
+}
+window.addEventListener('resize',()=>centerDots(catalog));
