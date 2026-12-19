@@ -504,3 +504,73 @@ body[data-collection="knives"] .stats{gap:6px;flex-wrap:wrap}
 .detail-photo[data-kind="white-cover"]{padding:12px}
 .thumbs button[data-kind="white-cover"]{padding:2px}
 [data-kind="white-cover"] img{object-fit:contain;mix-blend-mode:normal;filter:none}
+
+/* A dedicated navigation row keeps the entire frame clear. */
+#catalog .gallery {
+  --controls: 44px;
+  container-type: inline-size;
+  background: #fff;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+#catalog.compact .gallery { --controls: 36px }
+body[data-collection] #catalog .gallery .photo[data-kind],
+body[data-collection] #detail .detail-photo[data-kind] {
+  background: #fff;
+  box-sizing: border-box;
+  grid-template: minmax(0,1fr) / minmax(0,1fr);
+  padding: 10px 4% 3px;
+}
+#catalog .gallery .photo[data-kind] {
+  inset: 0 0 auto;
+  height: calc(100% - var(--controls));
+}
+body[data-collection] #catalog .gallery .photo[data-kind]:only-child {
+  height: 100%;
+  padding: 5%;
+}
+#catalog .gallery .photo[data-kind] img,
+#detail .detail-photo[data-kind] img {
+  min-width: 0;
+  min-height: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  mix-blend-mode: normal;
+}
+#catalog .gallery .gallery-nav {
+  top: auto;
+  bottom: calc(var(--controls) / 2);
+  transform: translateY(50%);
+  background: #eff4f5;
+}
+#catalog .gallery .photo-num,
+#catalog .gallery .gallery-dots {
+  position: relative;
+  inset: auto;
+  transform: none;
+  padding: 0 4px;
+  height: var(--controls);
+  display: flex;
+  align-items: center;
+  background: none;
+  white-space: nowrap;
+}
+#catalog .gallery .gallery-dots { gap: 4px; backdrop-filter: none }
+#catalog .gallery .gallery-dots button { width: 6px; height: 6px }
+#catalog .gallery .gallery-dots button.active { width: 14px }
+@container (max-width: 345px) {
+  #catalog .gallery .gallery-dots { display: none }
+}
+body[data-collection] #detail .detail-photo[data-kind] { padding: 14px 56px }
+@media (max-width: 650px) {
+  body[data-collection] #detail .detail-photo[data-kind] { padding: 56px 10px 48px }
+  #detail .detail-photo .gallery-nav {
+    top: auto;
+    bottom: 6px;
+    transform: none;
+    background: #eff4f5;
+  }
+}
