@@ -1,4 +1,6 @@
 (async()=>{
+for(const a of document.querySelectorAll('a[href^="#"]'))a.href=location.href.split('#')[0]+a.getAttribute('href');
+const updates=fetch('https://ros-collections-admin.kindbench4.chatgpt.site/updates',{cache:'no-store',credentials:'omit',signal:AbortSignal.timeout(3000)}).then(r=>r.json()).catch(()=>null);
 const select=document.getElementById('locale'),valid=s=>['ru','en','es'].includes(s);
 let saved;
 try{saved=localStorage.getItem('rosLang')}catch{}
@@ -23,9 +25,17 @@ function launch(l){
  document.documentElement.lang=l;
  for(const button of select.children)button.setAttribute('aria-pressed',button.dataset.lang===l);
  const script=document.createElement('script');
- script.src=(l==='ru'?'app':'app-'+l)+'.js?v=19.0';
+ script.src=(l==='ru'?'app':'app-'+l)+'.js?v=19.4';
  script.onerror=()=>{if(l!=='ru')launch('ru')};
  document.head.append(script);
+}
+const patch=await updates;
+for(const tab of ['airsoft','knives']){
+ const list=window.CATALOG[tab];
+ for(const item of patch?.[tab]||[]){
+ const row=list.find(x=>x.id===item.id);
+ if(row)Object.assign(row,item);else if(item.title)list.push(item);
+ }
 }
 launch(lang);
 })();
