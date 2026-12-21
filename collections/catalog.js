@@ -2738,6 +2738,9 @@ window.CATALOG = {
       "owned": false,
       "photos": [
         "assets/gcx-spear-lt-1.png",
+        "assets/gcx-spear-lt-hinge.jpg",
+        "assets/gcx-spear-lt-black.jpg",
+        "assets/gcx-spear-lt-folded.jpg",
         "assets/gcx-spear-lt-2.jpg",
         "assets/gcx-spear-lt-3.jpg"
       ],
@@ -2748,6 +2751,21 @@ window.CATALOG = {
           "caption": "Общий вид. Фото — GHK Airsoft.",
           "credit": "GHK Airsoft",
           "source": "https://www.ghkairsoft.com/gcx-series"
+        },
+        {
+          "src": "assets/gcx-spear-lt-hinge.jpg",
+          "kind": "personal",
+          "caption": "Шарнир приклада крупным планом."
+        },
+        {
+          "src": "assets/gcx-spear-lt-black.jpg",
+          "kind": "personal",
+          "caption": "Spear LT с оптикой на чёрном фоне."
+        },
+        {
+          "src": "assets/gcx-spear-lt-folded.jpg",
+          "kind": "personal",
+          "caption": "Вид со сложенным прикладом."
         },
         {
           "src": "assets/gcx-spear-lt-2.jpg",
