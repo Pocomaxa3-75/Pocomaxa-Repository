@@ -338,33 +338,33 @@ window.CATALOG = {
       "category": "Пулемёты",
       "owned": false,
       "photos": [
-        "assets/josephine-white.png",
-        "assets/josephine-mirror-b.png",
-        "assets/josephine-box.png",
-        "assets/josephine-bipod.png"
+        "assets/josephine-white-fast17.webp",
+        "assets/josephine-mirror-b-fast17.webp",
+        "assets/josephine-box-fast17.webp",
+        "assets/josephine-bipod-fast17.webp"
       ],
       "note": "Самостоятельно приобретён и привезён с Тайваня без посредников. Назван в честь Жозефины — менеджера магазина, с которой велась длительная переписка. Собран и кастомизирован Техасом. Отличительная особенность — короб из половины патронного ящика USGI 7,62 с аэрографией девушки в стиле pin-up со стороны стрелка.",
       "gallery": [
         {
-          "src": "assets/josephine-white.png",
+          "src": "assets/josephine-white-fast17.webp",
           "kind": "white-cover",
           "tag": "Фото · ИИ",
           "caption": "Жозефина. Вид со стороны приклада. Художественная обработка по фотографии, мелкие детали могут отличаться."
         },
         {
-          "src": "assets/josephine-mirror-b.png",
+          "src": "assets/josephine-mirror-b-fast17.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "Жозефина. Вид сбоку с отражением. Художественная обработка по фотографии."
         },
         {
-          "src": "assets/josephine-box.png",
+          "src": "assets/josephine-box-fast17.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "Иллюстрация на коробе и маркировка T27. Художественная обработка по фотографии, мелкие детали могут отличаться."
         },
         {
-          "src": "assets/josephine-bipod.png",
+          "src": "assets/josephine-bipod-fast17.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "Сошки крупным планом. Художественная обработка по фотографии, мелкие детали могут отличаться."
@@ -495,25 +495,25 @@ window.CATALOG = {
           "lift": 1.06
         },
         {
-          "src": "assets/sopmod-148-2.png",
+          "src": "assets/sopmod-148-2-fast17.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "M4 Block I с экипировкой. Художественная обработка по фотографии, мелкие детали могут отличаться."
         },
         {
-          "src": "assets/sopmod-early.png",
+          "src": "assets/sopmod-early-fast17.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "Первая M4. Block I и комплектующие. Художественная обработка по фотографии, мелкие детали могут отличаться."
         },
         {
-          "src": "assets/sopmod-148-1.png",
+          "src": "assets/sopmod-148-1-fast17.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "M4 Block II на сошках. Художественная обработка по фотографии, мелкие детали могут отличаться."
         },
         {
-          "src": "assets/mk46-kit.png",
+          "src": "assets/mk46-kit-fast17.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "МК-46 и M4 с комплектом снаряжения. Художественная обработка по фотографии, мелкие детали могут отличаться."
@@ -556,25 +556,25 @@ window.CATALOG = {
           "lift": 1.06
         },
         {
-          "src": "assets/mk46-148-5.png",
+          "src": "assets/mk46-148-5-fast17.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "RMG «HOUSTON» с лентой и камуфляжным коробом. Художественная обработка по фотографии, мелкие детали могут отличаться."
         },
         {
-          "src": "assets/mk46-pair-147.png",
+          "src": "assets/mk46-pair-147-fast17.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "Две реплики на сошках. Художественная обработка по фотографии, мелкие детали могут отличаться."
         },
         {
-          "src": "assets/mk46-kit.png",
+          "src": "assets/mk46-kit-fast17.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "МК-46 и M4 с комплектом снаряжения. Художественная обработка по фотографии, мелкие детали могут отличаться."
         },
         {
-          "src": "assets/mk46-148-15.png",
+          "src": "assets/mk46-148-15-fast17.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "МК-46 и четыре короба. Художественная обработка по фотографии, мелкие детали могут отличаться."
@@ -2665,7 +2665,7 @@ window.CATALOG = {
       "note": "",
       "owned": false,
       "photos": [
-        "assets/fnx45-gallery-8.jpg",
+        "assets/fnx45-gallery-8-fast17.webp",
         "assets/fnx45-gallery-4.jpg",
         "assets/fnx45-gallery-7.avif",
         "assets/fnx45-tan-1.jpg",
@@ -2676,7 +2676,7 @@ window.CATALOG = {
       ],
       "gallery": [
         {
-          "src": "assets/fnx45-gallery-8.jpg",
+          "src": "assets/fnx45-gallery-8-fast17.webp",
           "kind": "web",
           "caption": "Для сравнения — оригинальный FN FNX-45 Tactical калибра .45 ACP. Фото — Collectors Firearms."
         },
@@ -2733,7 +2733,7 @@ window.CATALOG = {
       "photos": [
         "assets/winchester-cover.svg",
         "assets/winchester-1892a-4.jpg",
-        "assets/winchester-side.svg"
+        "assets/winchester-profile-1200.jpg"
       ],
       "gallery": [
         {
@@ -2747,11 +2747,11 @@ window.CATALOG = {
           "caption": "Ствольная коробка и рычаг крупным планом."
         },
         {
-          "src": "assets/winchester-side.svg",
+          "src": "assets/winchester-profile-1200.jpg",
           "kind": "web",
-          "caption": "Общий вид. Фото — Phénix Airsoft.",
-          "credit": "Phénix Airsoft",
-          "source": "https://www.phenixairsoft.com/es/replicas-otros/9810-winchester-modelo-1892-gas-madera-y-metal-aampk.html"
+          "caption": "Вид с другой стороны. Фото — Airsoft N More.",
+          "credit": "Airsoft N More",
+          "source": "https://airsoftnmore.com/products/a-k-full-metal-winchester-model-1892-lever-action-gas-airsoft-rifle"
         }
       ]
     },
@@ -2763,14 +2763,14 @@ window.CATALOG = {
       "note": "",
       "owned": false,
       "photos": [
-        "assets/gcx-spear-lt-cover.png",
+        "assets/gcx-spear-lt-cover-fast17.webp",
         "assets/gcx-spear-lt-black.jpg",
         "assets/gcx-spear-lt-hinge.jpg",
-        "assets/gcx-spear-lt-folded.jpg"
+        "assets/gcx-spear-lt-folded-fast17.webp"
       ],
       "gallery": [
         {
-          "src": "assets/gcx-spear-lt-cover.png",
+          "src": "assets/gcx-spear-lt-cover-fast17.webp",
           "kind": "web",
           "caption": "Общий вид. Фото — GHK Airsoft.",
           "credit": "GHK Airsoft",
@@ -2787,7 +2787,7 @@ window.CATALOG = {
           "caption": "Шарнир приклада крупным планом."
         },
         {
-          "src": "assets/gcx-spear-lt-folded.jpg",
+          "src": "assets/gcx-spear-lt-folded-fast17.webp",
           "kind": "personal",
           "caption": "Вид со сложенным прикладом."
         }
@@ -2816,7 +2816,7 @@ window.CATALOG = {
           "credit": "Личный архив ROS"
         },
         {
-          "src": "assets/bowie-146.png",
+          "src": "assets/bowie-146-fast17.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "Боуи в ножнах. Художественная обработка по фотографии, мелкие детали могут отличаться."
@@ -2881,7 +2881,7 @@ window.CATALOG = {
       "note": "Кирилл Кузнецов «Тундра» изготовил дагу с ажурной гардой и модель кремнёвого пистолета. На фотографиях из мастерской видны этапы работы над гардой, а на крупных планах — гравировка клинка и отделка навершия.",
       "gallery": [
         {
-          "src": "assets/tundra-set-white.png",
+          "src": "assets/tundra-set-white-fast17.webp",
           "kind": "white-cover",
           "tag": "Фото · ИИ",
           "caption": "Дага, ножны и модель кремнёвого пистолета работы Кирилла Тундры. Художественная обработка фотографии.",
@@ -2904,21 +2904,21 @@ window.CATALOG = {
           "tag": "Фото · ИИ"
         },
         {
-          "src": "assets/tundra-5632.png",
+          "src": "assets/tundra-5632-fast17.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "Кремнёвый замок на бордовом бархате. Художественная обработка, мелкие детали могут отличаться.",
           "credit": "Личный архив ROS"
         },
         {
-          "src": "assets/tundra-5633.png",
+          "src": "assets/tundra-5633-fast17.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "Торец рукояти на зелёном сукне. Художественная обработка, мелкие детали могут отличаться.",
           "credit": "Личный архив ROS"
         },
         {
-          "src": "assets/tundra-5634.png",
+          "src": "assets/tundra-5634-fast17.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "Пистолет со стороны шомпола на тёмном дереве. Художественная обработка, мелкие детали могут отличаться.",
@@ -3045,7 +3045,7 @@ window.CATALOG = {
       "note": "Один из ранних комплектов коллекции. Над ним работали несколько мастеров. Саблю изготовили другие авторы.",
       "gallery": [
         {
-          "src": "assets/pirate-white-146.png",
+          "src": "assets/pirate-white-146-fast17.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "Сабля, пистоль и дага. Художественная обработка по фотографии, мелкие детали могут отличаться."
@@ -3990,7 +3990,7 @@ window.CATALOG = {
           "source": "https://www.knifecountryusa.com/store/product/332062.332065/daggerr-fm033plsw-anaconda-button-lock-knife-purple-g10-handles.html"
         },
         {
-          "src": "assets/daggerr-146.png",
+          "src": "assets/daggerr-146-fast17.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "Daggerr Anaconda и Ronin 2.0. Художественная обработка по фотографии, мелкие детали могут отличаться."
@@ -4042,7 +4042,7 @@ window.CATALOG = {
           "original": "assets/knife-264.webp"
         },
         {
-          "src": "assets/daggerr-146.png",
+          "src": "assets/daggerr-146-fast17.webp",
           "kind": "personal",
           "tag": "Фото · ИИ",
           "caption": "Daggerr Anaconda и Ronin 2.0. Художественная обработка по фотографии, мелкие детали могут отличаться."

@@ -9,6 +9,65 @@ const statusClass=x=>x.retired?'':x.owned?'current':'wishlist';
 const stats=items=>[items.length,items.filter(x=>x.owned).length,items.filter(x=>!x.owned&&!x.retired).length,...(items.some(x=>x.retired)?[items.filter(x=>x.retired).length]:[])];
 const groups=items=>[...new Set(items.map(x=>x.category))];
 const itemById=id=>D[state.tab].find(x=>x.id===Number(id));
+
+// Shared preview bundles load independently of the catalog.
+const tiny=new Map();
+const pendingPhotos=new Set(), warmed=new Set();
+let activeLoads=0, started=false;
+function pump(){
+ if(!started)return;
+ while(activeLoads<4 && pendingPhotos.size){
+  const src=pendingPhotos.values().next().value;
+  pendingPhotos.delete(src);
+  if(warmed.has(src))continue;
+  warmed.add(src);
+  activeLoads++;
+  const image=new Image();
+  image.fetchPriority='low';
+  image.onload=image.onerror=()=>{activeLoads--;pump()};
+  image.src=src;
+ }
+}
+function prioritize(items){
+ const urls=items.flatMap(x=>slides(x).map(p=>p.src));
+ for(const src of urls)pendingPhotos.delete(src);
+ const rest=[...pendingPhotos];
+ pendingPhotos.clear();
+ for(const src of [...urls,...rest])if(!warmed.has(src))pendingPhotos.add(src);
+ pump();
+}
+function preview(x,p){
+ const src=tiny.get(p.src);
+ return '<img data-mini="'+esc(p.src)+'" src="'+(src||esc(p.src))+'" alt="'+esc(x.title)+'" draggable="false">';
+}
+function loadPreview(tab){
+ fetch('previews-'+tab+'.json?v=17').then(r=>r.json()).then(data=>{
+  for(const [path,b64] of Object.entries(data))tiny.set(path,'data:image/webp;base64,'+b64);
+  document.querySelectorAll('[data-mini]').forEach(el=>{
+   const src=tiny.get(el.dataset.mini);
+   if(src && !el.naturalWidth)el.src=src;
+  });
+ }).catch(()=>{});
+}
+const tabs=Object.keys(D).sort((a,b)=>Number(location.hash.startsWith('#'+b))-Number(location.hash.startsWith('#'+a)));
+tabs.forEach(loadPreview);
+const registration='serviceWorker' in navigator ? navigator.serviceWorker.register('./photos-sw.js').then(()=>navigator.serviceWorker.ready).catch(()=>{}) : Promise.resolve();
+Promise.race([registration,new Promise(resolve=>setTimeout(resolve,1800))]).then(()=>{
+ const all=tabs.flatMap(t=>D[t]);
+ for(const item of all)pendingPhotos.add(slides(item)[0].src);
+ for(const item of all)for(const p of slides(item))pendingPhotos.add(p.src);
+ started=true;
+ if(detailItem)prioritize([detailItem]);else pump();
+});
+for(const event of ['pointerover','focusin','touchstart']){
+ catalog.addEventListener(event,e=>{
+  const card=e.target.closest('.card');
+  if(!card || (e.relatedTarget && card.contains(e.relatedTarget)))return;
+  const x=itemById(card.querySelector('[data-gallery]')?.dataset.gallery);
+  if(x)prioritize([x]);
+ },{passive:true});
+}
+
 function slides(x){
   return x.gallery?.length ? x.gallery : x.photos.map(src=>({src,kind:'source',tag:'Из архива',caption:'Исходное фото из каталога.'}));
 }
@@ -69,8 +128,9 @@ function followThumb(animate=false){
  strip.scrollTo({left:target,behavior:animate&&!reducedMotion.matches?'smooth':'instant'});
 }
 function showDetail(){
+ prioritize([detailItem]);
  const x=detailItem,ss=slides(x),s=ss[photoIndex];
- const photo=`<div class="detail-photo" ${viewAttrs(s)}>${img(x,s,'id="large-photo"')}${buttons(ss.length)}</div>`;
+ const photo=`<div class="detail-photo" ${viewAttrs(s)}>${img(x,s,'id="large-photo" fetchpriority="high"')}${buttons(ss.length)}</div>`;
  const caption=`${ss.length>1||s.caption?`<p class="gallery-caption">${ss.length>1?(photoIndex+1)+' / '+ss.length+(s.caption?' · ':''):''}${s.caption?esc(s.caption):''}${s.licenseUrl&&s.source?` · <a href="${esc(s.source)}" target="_blank" rel="noopener">Источник фото</a> · <a href="${esc(s.licenseUrl)}" target="_blank" rel="noopener">Лицензия</a>`:''}</p>`:''}`;
  const content=$('#detail-content');
  if(dialog.open){
@@ -85,7 +145,7 @@ function showDetail(){
   followThumb(true);
   return;
  }
- content.innerHTML=`${photo}<div class="thumbs">${ss.map((p,i)=>`<button class="${i===photoIndex?'active':''}" ${viewAttrs(p)} data-photo="${i}" aria-label="Изображение ${i+1}" aria-pressed="${i===photoIndex}">${img(x,p,'loading="lazy"')}</button>`).join('')}</div>${caption}<div class="detail-copy"><div class="meta"><span>${state.tab==='airsoft'?'№ '+x.id+' · ':''}${esc(x.category)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h2 id="detail-title">${esc(x.title)}</h2>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}${componentsSection(x)}${copyButton(x)}</div>`}
+ content.innerHTML=`${photo}<div class="thumbs">${ss.map((p,i)=>`<button class="${i===photoIndex?'active':''}" ${viewAttrs(p)} data-photo="${i}" aria-label="Изображение ${i+1}" aria-pressed="${i===photoIndex}">${preview(x,p)}</button>`).join('')}</div>${caption}<div class="detail-copy"><div class="meta"><span>${state.tab==='airsoft'?'№ '+x.id+' · ':''}${esc(x.category)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h2 id="detail-title">${esc(x.title)}</h2>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}${componentsSection(x)}${copyButton(x)}</div>`}
 window.addEventListener('resize',()=>{if(dialog.open)followThumb()});
 function step(n){if(!detailItem)return;photoIndex=(photoIndex+n+slides(detailItem).length)%slides(detailItem).length;showDetail()}
 document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>changeTab(b.dataset.tab)));
