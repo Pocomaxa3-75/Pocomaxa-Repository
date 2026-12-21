@@ -25,7 +25,8 @@ window.CATALOG = {
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "id": 2,
@@ -62,7 +63,8 @@ window.CATALOG = {
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "id": 3,
@@ -89,7 +91,8 @@ window.CATALOG = {
           "credit": "davescustomairsoft.co.uk",
           "source": "https://www.davescustomairsoft.co.uk/tokyo-marui-m1911a1-colt-government"
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "id": 4,
@@ -134,7 +137,8 @@ window.CATALOG = {
           "credit": "airsoftjunkiez.com",
           "source": "https://www.airsoftjunkiez.com/classic-army-m249-mk2/"
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "id": 5,
@@ -177,7 +181,8 @@ window.CATALOG = {
           "credit": "hitman.com.ua",
           "source": "https://hitman.com.ua/ru_shturmovaya-vintovka-malogabaritnaya-kac-pdw-boyi-dboys"
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "id": 6,
@@ -231,7 +236,8 @@ window.CATALOG = {
           "credit": "sportsistema.ru",
           "source": "https://sportsistema.ru/straykbolnyy-drobovik-cyma-benelli-m3-super-90-long-plastik-cm-360l/"
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "id": 7,
@@ -258,7 +264,8 @@ window.CATALOG = {
           "credit": "laylaxairsoftparts.com",
           "source": "https://www.laylaxairsoftparts.com/product-page/ksc-airsoft-us-m9-gas-blowback-pistol-heavy-weight-slide"
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "id": 8,
@@ -301,7 +308,8 @@ window.CATALOG = {
           "credit": "replicaairguns.ca",
           "source": "https://www.replicaairguns.ca/kwc-g1911-co2-airsoft-gun"
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "id": 9,
@@ -320,7 +328,8 @@ window.CATALOG = {
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "id": 10,
@@ -360,7 +369,8 @@ window.CATALOG = {
           "tag": "Фото · ИИ",
           "caption": "Сошки крупным планом. Художественная обработка по фотографии, мелкие детали могут отличаться."
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "id": 11,
@@ -405,7 +415,8 @@ window.CATALOG = {
           "tag": "Из архива",
           "caption": "Исходное изображение из каталога."
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "id": 12,
@@ -523,7 +534,8 @@ window.CATALOG = {
           "credit": "bunnyworkshop.com.hk",
           "source": "https://www.bunnyworkshop.com.hk/products/vfc-gbr-lm4ris2-tb81"
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "id": 14,
@@ -738,7 +750,8 @@ window.CATALOG = {
           "caption": "Личный комплект в кейсе.",
           "credit": "Личный архив ROS"
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "id": 16,
@@ -765,7 +778,8 @@ window.CATALOG = {
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "id": 17,
@@ -1558,7 +1572,8 @@ window.CATALOG = {
           "tag": "Из архива",
           "caption": "Необработанное изображение из исходного каталога."
         }
-      ]
+      ],
+      "retired": true
     },
     {
       "id": 22,
@@ -2639,6 +2654,114 @@ window.CATALOG = {
               ]
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "title": "Cybergun / VFC FN FNX-45 Tactical (Tan)",
+      "brand": "Cybergun / VFC",
+      "category": "Пистолеты",
+      "note": "Песочная версия с рамкой и затвором в одном цвете.",
+      "owned": false,
+      "photos": [
+        "assets/fnx45-tan-1.jpg",
+        "assets/fnx45-tan-2.jpg",
+        "assets/fnx45-tan-3.jpg"
+      ],
+      "gallery": [
+        {
+          "src": "assets/fnx45-tan-1.jpg",
+          "kind": "web",
+          "caption": "Общий вид. Фото — eHobbyAsia.",
+          "credit": "eHobbyAsia",
+          "source": "https://www.ehobbyasia.com/products/cybergun-vfc-fnx-45-tactical-gbb-airsoft-pistol-tan"
+        },
+        {
+          "src": "assets/fnx45-tan-2.jpg",
+          "kind": "web",
+          "caption": "Обратная сторона. Фото — eHobbyAsia.",
+          "credit": "eHobbyAsia",
+          "source": "https://www.ehobbyasia.com/products/cybergun-vfc-fnx-45-tactical-gbb-airsoft-pistol-tan"
+        },
+        {
+          "src": "assets/fnx45-tan-3.jpg",
+          "kind": "web",
+          "caption": "Другой ракурс. Фото — eHobbyAsia.",
+          "credit": "eHobbyAsia",
+          "source": "https://www.ehobbyasia.com/products/cybergun-vfc-fnx-45-tactical-gbb-airsoft-pistol-tan"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "title": "Winchester M1892A",
+      "brand": "A&K",
+      "category": "Винтовки",
+      "note": "A&K 1892A Wooden Version с деревянными прикладом и цевьём.",
+      "owned": false,
+      "photos": [
+        "assets/winchester-1892a-1.jpg",
+        "assets/winchester-1892a-2.jpg",
+        "assets/winchester-1892a-3.jpg"
+      ],
+      "gallery": [
+        {
+          "src": "assets/winchester-1892a-1.jpg",
+          "kind": "web",
+          "caption": "Общий вид. Фото — Phénix Airsoft.",
+          "credit": "Phénix Airsoft",
+          "source": "https://www.phenixairsoft.com/es/replicas-otros/9810-winchester-modelo-1892-gas-madera-y-metal-aampk.html"
+        },
+        {
+          "src": "assets/winchester-1892a-2.jpg",
+          "kind": "web",
+          "caption": "Обратная сторона. Фото — Phénix Airsoft.",
+          "credit": "Phénix Airsoft",
+          "source": "https://www.phenixairsoft.com/es/replicas-otros/9810-winchester-modelo-1892-gas-madera-y-metal-aampk.html"
+        },
+        {
+          "src": "assets/winchester-1892a-3.jpg",
+          "kind": "web",
+          "caption": "Другой ракурс. Фото — Phénix Airsoft.",
+          "credit": "Phénix Airsoft",
+          "source": "https://www.phenixairsoft.com/es/replicas-otros/9810-winchester-modelo-1892-gas-madera-y-metal-aampk.html"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "title": "MCX Spear LT (FDE)",
+      "brand": "GHK",
+      "category": "Карабины и штурмовые винтовки",
+      "note": "GHK GCX Spear LT в песочном цвете Flat Dark Earth.",
+      "owned": false,
+      "photos": [
+        "assets/gcx-spear-lt-1.png",
+        "assets/gcx-spear-lt-2.jpg",
+        "assets/gcx-spear-lt-3.jpg"
+      ],
+      "gallery": [
+        {
+          "src": "assets/gcx-spear-lt-1.png",
+          "kind": "web",
+          "caption": "Общий вид. Фото — GHK Airsoft.",
+          "credit": "GHK Airsoft",
+          "source": "https://www.ghkairsoft.com/gcx-series"
+        },
+        {
+          "src": "assets/gcx-spear-lt-2.jpg",
+          "kind": "web",
+          "caption": "Обратная сторона. Фото — Airsoft Magazin.",
+          "credit": "Airsoft Magazin",
+          "source": "https://airsoftmagazin.hu/sites/default/files/inline-images/am-ghk-sig-mcx-gcx-1.jpg"
+        },
+        {
+          "src": "assets/gcx-spear-lt-3.jpg",
+          "kind": "web",
+          "caption": "Другой ракурс. Фото — Arms Web.",
+          "credit": "Arms Web",
+          "source": "https://image.armsweb.jp/thumbnail/fs_files/max610x/images/202512191210416944c231ad81f.jpg"
         }
       ]
     }

@@ -4,8 +4,8 @@ const state={tab:location.hash==='#knives'?'knives':'airsoft',status:'all',group
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const catalog=$('#catalog'),dialog=$('#detail');let detailItem=null,photoIndex=0;const cardIndexes=new Map();
 const key=x=>state.tab+':'+x.id;
-const label=x=>x.retired?'Выбыло':x.owned?'В коллекции':state.tab==='knives'?'Вишлист':'Выбыло';
-const statusClass=x=>x.retired?'':x.owned?'current':state.tab==='knives'?'wishlist':'';
+const label=x=>x.retired?'Выбыло':x.owned?'В коллекции':'Вишлист';
+const statusClass=x=>x.retired?'':x.owned?'current':'wishlist';
 const stats=items=>[items.length,items.filter(x=>x.owned).length,items.filter(x=>!x.owned&&!x.retired).length,...(items.some(x=>x.retired)?[items.filter(x=>x.retired).length]:[])];
 const groups=items=>[...new Set(items.map(x=>x.category))];
 const itemById=id=>D[state.tab].find(x=>x.id===Number(id));
@@ -20,7 +20,7 @@ function dots(n,i){return n>1?`<div class="gallery-dots" aria-label="Изобр�
 function galleryContents(x,i){const ss=slides(x),s=ss[i];return `<button class="photo" data-detail="${x.id}" ${viewAttrs(s)} aria-label="Открыть галерею: ${esc(x.title)}">${img(x,s,'loading="lazy"')}</button>${buttons(ss.length)}${dots(ss.length,i)}`}
 function card(x){const i=cardIndexes.get(key(x))||0;return `<article class="card"><div class="gallery" data-gallery="${x.id}">${galleryContents(x,i)}</div><div class="card-body"><div class="meta"><span>${state.tab==='airsoft'?`№ ${String(x.id).padStart(2,'0')} · ${esc(x.category)}`:esc(x.brand)}</span><span class="status ${statusClass(x)}">${label(x)}</span></div><h3>${esc(x.title)}</h3>${x.steel?`<p class="steel">${esc(x.steel)}</p>`:''}${x.note?`<p class="history">${esc(x.note)}</p>`:''}<button class="details" data-detail="${x.id}">${x.note?'Читать историю':'Подробнее'} →</button>${componentsSection(x,true)}</div></article>`}
 function render(){
- document.body.dataset.collection=state.tab; const all=D[state.tab],counts=stats(all),other=state.tab==='airsoft'?'Выбыло':'Вишлист';
+ document.body.dataset.collection=state.tab; const all=D[state.tab],counts=stats(all),other='Вишлист';
  $('#section-name').textContent=state.tab==='airsoft'?'Хронология коллекции':'Коллекция ножей';
  $('#section-caption').textContent=state.tab==='airsoft'?'От первых приводов до индивидуальных сборок.':'Коллекция и список желаний по производителям.';
  $('#stats').innerHTML=counts.map((n,i)=>`<div class="stat ${i===1?'owned':i===2?'other':'total'}"><strong>${n}</strong><small>${['Всего','В коллекции',other,'Выбыло'][i]}</small></div>`).join('');
@@ -34,7 +34,13 @@ function render(){
  $('#result-count').textContent=`Показано ${visible.length} из ${all.length}`;$('#reset').hidden=!(q||state.group!=='all'||state.status!=='all');
  if(!visible.length)catalog.innerHTML='<div class="empty">Ничего не найдено. Измени параметры поиска.</div>';
  else if(state.tab==='knives')catalog.innerHTML=groups(visible).map(g=>{let items=visible.filter(x=>x.category===g);return `<h3 class="group-head">${esc(g)} <small>${items.filter(x=>x.owned).length} / ${items.length}</small></h3><div class="card-grid">${items.map(card).join('')}</div>`}).join('');
- else catalog.innerHTML='<div class="card-grid">'+visible.map(card).join('')+'</div>';
+ else {
+  const wishes=visible.filter(x=>!x.owned&&!x.retired);
+  const historyItems=visible.filter(x=>x.owned||x.retired);
+  const grid=items=>items.length?'<div class="card-grid">'+items.map(card).join('')+'</div>':'';
+  catalog.innerHTML=grid(historyItems)+(wishes.length?
+    '<section id="airsoft-wishlist" aria-labelledby="wish-heading"><h2 id="wish-heading">Вишлист <small>'+wishes.length+'</small></h2>'+grid(wishes)+'</section>':'');
+ }
  centerDots(catalog);
  $('#summary').innerHTML=`<h2>Итого: ${counts[1]} / ${counts[0]}</h2><div class="summary-grid">${groups(all).map(g=>{const s=stats(all.filter(x=>x.category===g));return `<div class="summary-row"><span>${esc(g)}</span><span>${s[1]} / ${s[0]}</span></div>`}).join('')}</div>`;
  catalog.classList.toggle('compact',state.compact);

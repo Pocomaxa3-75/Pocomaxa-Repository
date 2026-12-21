@@ -27,8 +27,8 @@ function populate(id){
  const knives=val('tab')==='knives';
  el('item').replaceChildren(new Option('＋ Новая карточка',''),...rows().map(x=>new Option('№ '+x.id+' · '+x.title,x.id)));
  el('item').value=id||'';
- el('status').replaceChildren(new Option('В коллекции','owned'),new Option(knives?'Вишлист':'Выбыло','other'));
- if(knives)el('status').add(new Option('Выбыло','retired'));
+ el('status').replaceChildren(new Option('В коллекции','owned'),new Option('Вишлист','other'));
+ el('status').add(new Option('Выбыло','retired'));
  el('steelLabel').hidden=!knives;
  for(const [list,k] of [['categories','category'],['brands','brand']])
  el(list).replaceChildren(...[...new Set(rows().map(x=>x[k]).filter(Boolean))].sort().map(s=>new Option(s,s)));
