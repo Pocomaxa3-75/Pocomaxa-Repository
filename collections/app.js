@@ -203,7 +203,7 @@ const featuredData={
       "id": 10,
       "title": "M60 «Josephine»",
       "subtitle": "A&K",
-      "src": "assets/josephine-vietnam.png",
+      "src": "assets/josephine-vietnam.webp",
       "kind": "art-full",
       "tone": "steel",
       "position": "center",
@@ -219,6 +219,17 @@ const featuredData={
       "tone": "steel",
       "position": "center 49%",
       "zoom": "143%",
+      "artwork": true
+    },
+    {
+      "id": 14,
+      "title": "Mk46 mod 0",
+      "subtitle": "RMG «HOUSTON»",
+      "src": "assets/houston-forest.webp",
+      "kind": "art-panorama",
+      "tone": "steel",
+      "position": "center 43%",
+      "zoom": "100%",
       "artwork": true
     },
     {
