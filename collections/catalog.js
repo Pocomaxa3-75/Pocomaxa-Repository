@@ -2747,9 +2747,9 @@ window.CATALOG = {
           "caption": "Ствольная коробка и рычаг крупным планом."
         },
         {
-          "src": "assets/winchester-profile-1200.jpg",
+          "src": "assets/ak-lever-1892.jpg",
           "kind": "web",
-          "caption": "Вид с другой стороны. Фото — Airsoft N More.",
+          "caption": "Рычаг и ствольная коробка с обратной стороны. Фото — Airsoft N More.",
           "credit": "Airsoft N More",
           "source": "https://airsoftnmore.com/products/a-k-full-metal-winchester-model-1892-lever-action-gas-airsoft-rifle"
         }
@@ -4819,6 +4819,11 @@ window.CATALOG = {
       ],
       "note": "",
       "gallery": [
+        {
+          "src": "assets/ubume-white.png",
+          "kind": "edited",
+          "caption": "Maxace Ubume. Обложка обработана ИИ по архивному снимку."
+        },
         {
           "src": "assets/knife-451.webp",
           "kind": "source",
