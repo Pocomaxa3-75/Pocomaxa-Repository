@@ -122,20 +122,20 @@ window.CATALOG = {
           "source": "https://www.nrgairsoft.com/product/classic-army-m249-mk2"
         },
         {
-          "src": "assets/web-a-04-06.webp",
+          "src": "assets/ca-mk2-2.svg",
           "kind": "web",
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "airsoftjunkiez.com",
-          "source": "https://www.airsoftjunkiez.com/classic-army-m249-mk2/"
+          "credit": "www.nrg.ro",
+          "source": "https://www.nrg.ro/produs/classic-army-m249-mk2"
         },
         {
-          "src": "assets/web-a-04-07.webp",
+          "src": "assets/ca-mk2-7.svg",
           "kind": "web",
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "airsoftjunkiez.com",
-          "source": "https://www.airsoftjunkiez.com/classic-army-m249-mk2/"
+          "credit": "airsofthispana.com",
+          "source": "https://airsofthispana.com/Armas-airsoft/10561-m249-mkii.html"
         }
       ],
       "retired": true
@@ -2428,12 +2428,12 @@ window.CATALOG = {
       "note": "Возвращение классического M1911 в коллекцию. Первый страйкбольный пистолет также был M1911 производства Tokyo Marui, однако впоследствии был продан. Новый экземпляр приобретён за более реалистичное металлическое исполнение.",
       "gallery": [
         {
-          "src": "assets/web-a-29-01.webp",
+          "src": "assets/army-r31-l.svg",
           "kind": "web",
           "tag": "Фото модели",
           "caption": "Справочная фотография модели; внешний вид личного экземпляра может отличаться.",
-          "credit": "militarka.com.ua",
-          "source": "https://militarka.com.ua/ua/pistolet-strajkbol-nyj-army-colt-1911-r31-gbb.html"
+          "credit": "AirSoft-RUS",
+          "source": "https://m.airsoft-rus.ru/catalog/1030/551997/"
         },
         {
           "src": "assets/air-171.webp",
