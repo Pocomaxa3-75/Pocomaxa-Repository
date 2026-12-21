@@ -2731,33 +2731,15 @@ window.CATALOG = {
       "note": "A&K 1892A Wooden Version с деревянными прикладом и цевьём.",
       "owned": false,
       "photos": [
-        "assets/winchester-1892a-1.jpg",
-        "assets/winchester-1892a-2.jpg",
-        "assets/winchester-1892a-3.jpg",
+        "assets/winchester-cover.svg",
         "assets/winchester-1892a-4.jpg",
-        "assets/winchester-1892a-5.jpg"
+        "assets/winchester-side.svg"
       ],
       "gallery": [
         {
-          "src": "assets/winchester-1892a-1.jpg",
+          "src": "assets/winchester-cover.svg",
           "kind": "web",
-          "caption": "Общий вид. Фото — Phénix Airsoft.",
-          "credit": "Phénix Airsoft",
-          "source": "https://www.phenixairsoft.com/es/replicas-otros/9810-winchester-modelo-1892-gas-madera-y-metal-aampk.html"
-        },
-        {
-          "src": "assets/winchester-1892a-2.jpg",
-          "kind": "web",
-          "caption": "Обратная сторона. Фото — Phénix Airsoft.",
-          "credit": "Phénix Airsoft",
-          "source": "https://www.phenixairsoft.com/es/replicas-otros/9810-winchester-modelo-1892-gas-madera-y-metal-aampk.html"
-        },
-        {
-          "src": "assets/winchester-1892a-3.jpg",
-          "kind": "web",
-          "caption": "Другой ракурс. Фото — Phénix Airsoft.",
-          "credit": "Phénix Airsoft",
-          "source": "https://www.phenixairsoft.com/es/replicas-otros/9810-winchester-modelo-1892-gas-madera-y-metal-aampk.html"
+          "caption": "Вид сбоку на белом фоне."
         },
         {
           "src": "assets/winchester-1892a-4.jpg",
@@ -2765,9 +2747,11 @@ window.CATALOG = {
           "caption": "Ствольная коробка и рычаг крупным планом."
         },
         {
-          "src": "assets/winchester-1892a-5.jpg",
+          "src": "assets/winchester-side.svg",
           "kind": "web",
-          "caption": "Вид сбоку на светлой ткани."
+          "caption": "Общий вид. Фото — Phénix Airsoft.",
+          "credit": "Phénix Airsoft",
+          "source": "https://www.phenixairsoft.com/es/replicas-otros/9810-winchester-modelo-1892-gas-madera-y-metal-aampk.html"
         }
       ]
     },
