@@ -2764,7 +2764,7 @@ window.CATALOG = {
       "owned": false,
       "photos": [
         "assets/gcx-spear-lt-cover-fast17.webp",
-        "assets/gcx-spear-lt-black.jpg",
+        "assets/mcx-night.webp",
         "assets/gcx-spear-lt-hinge.jpg",
         "assets/gcx-spear-lt-folded-fast17.webp"
       ],
@@ -2777,7 +2777,7 @@ window.CATALOG = {
           "source": "https://www.ghkairsoft.com/gcx-series"
         },
         {
-          "src": "assets/gcx-spear-lt-black.jpg",
+          "src": "assets/mcx-night.webp",
           "kind": "personal",
           "caption": "Spear LT с оптикой на чёрном фоне."
         },

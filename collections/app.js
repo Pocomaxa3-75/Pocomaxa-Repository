@@ -45,7 +45,7 @@ async function loadPreview(tab){
  const controller=new AbortController();
  const timeout=setTimeout(()=>controller.abort(),4500);
  try{
-  const response=await fetch('previews-'+tab+'.json?v=17',{signal:controller.signal});
+  const response=await fetch('previews-'+tab+'.json?v=18',{signal:controller.signal});
   const data=await response.json();
   for(const [path,b64] of Object.entries(data))tiny.set(path,'data:image/webp;base64,'+b64);
  }catch{}finally{
@@ -196,6 +196,17 @@ const featuredData={
       "kind": "art-panorama",
       "tone": "steel",
       "position": "center 60%",
+      "zoom": "100%",
+      "artwork": true
+    },
+    {
+      "id": 10,
+      "title": "M60 «Josephine»",
+      "subtitle": "A&K",
+      "src": "assets/josephine-vietnam.png",
+      "kind": "art-full",
+      "tone": "steel",
+      "position": "center",
       "zoom": "100%",
       "artwork": true
     },
