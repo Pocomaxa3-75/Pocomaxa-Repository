@@ -36,18 +36,25 @@ function prioritize(items){
  for(const src of [...urls,...rest])if(!warmed.has(src))pendingPhotos.add(src);
  pump();
 }
+const previewReady=new Set();
 function preview(x,p){
- const src=tiny.get(p.src);
- return '<img data-mini="'+esc(p.src)+'" src="'+(src||esc(p.src))+'" alt="'+esc(x.title)+'" draggable="false">';
+ const src=tiny.get(p.src)||(previewReady.has(state.tab)?p.src:'');
+ return '<img data-mini="'+esc(p.src)+'" '+(src?'src="'+esc(src)+'"':'')+' alt="'+esc(x.title)+'" draggable="false">';
 }
-function loadPreview(tab){
- fetch('previews-'+tab+'.json?v=17').then(r=>r.json()).then(data=>{
+async function loadPreview(tab){
+ const controller=new AbortController();
+ const timeout=setTimeout(()=>controller.abort(),4500);
+ try{
+  const response=await fetch('previews-'+tab+'.json?v=17',{signal:controller.signal});
+  const data=await response.json();
   for(const [path,b64] of Object.entries(data))tiny.set(path,'data:image/webp;base64,'+b64);
-  document.querySelectorAll('[data-mini]').forEach(el=>{
-   const src=tiny.get(el.dataset.mini);
-   if(src && !el.naturalWidth)el.src=src;
+ }catch{}finally{
+  clearTimeout(timeout);
+  previewReady.add(tab);
+  if(state.tab===tab)document.querySelectorAll('[data-mini]').forEach(el=>{
+   el.src=tiny.get(el.dataset.mini)||el.dataset.mini;
   });
- }).catch(()=>{});
+ }
 }
 const tabs=Object.keys(D).sort((a,b)=>Number(location.hash.startsWith('#'+b))-Number(location.hash.startsWith('#'+a)));
 tabs.forEach(loadPreview);
