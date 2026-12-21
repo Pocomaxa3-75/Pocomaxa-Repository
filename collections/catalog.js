@@ -2681,9 +2681,11 @@ window.CATALOG = {
           "caption": "Для сравнения — оригинальный FN FNX-45 Tactical калибра .45 ACP. Фото — Collectors Firearms."
         },
         {
-          "src": "assets/fnx45-gallery-4.jpg",
+          "src": "assets/fnx45-slide.jpg",
           "kind": "web",
-          "caption": "Песочная версия с коллиматорным прицелом и фонарём. Фото — Cybergun."
+          "caption": "FNX-45 Tactical. Фото — eHobby Asia.",
+          "source": "https://www.ehobbyasia.com/products/cybergun-vfc-fnx-45-tactical-gbb-airsoft-pistol-tan",
+          "credit": "eHobby Asia"
         },
         {
           "src": "assets/fnx45-gallery-7.avif",
