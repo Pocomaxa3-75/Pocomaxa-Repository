@@ -2662,7 +2662,7 @@ window.CATALOG = {
       "title": "FN FNX-45 Tactical (CYBERGUN VFC)",
       "brand": "Cybergun / VFC",
       "category": "Пистолеты",
-      "note": "Песочная версия с рамкой и затвором в одном цвете.",
+      "note": "",
       "owned": false,
       "photos": [
         "assets/fnx45-gallery-8.jpg",
@@ -2728,7 +2728,7 @@ window.CATALOG = {
       "title": "Winchester M1892A (A&K wooden version)",
       "brand": "A&K",
       "category": "Винтовки",
-      "note": "A&K 1892A Wooden Version с деревянными прикладом и цевьём.",
+      "note": "",
       "owned": false,
       "photos": [
         "assets/winchester-cover.svg",
@@ -2760,7 +2760,7 @@ window.CATALOG = {
       "title": "MCX Spear LT (GHK)",
       "brand": "GHK",
       "category": "Карабины и штурмовые винтовки",
-      "note": "GHK GCX Spear LT в песочном цвете Flat Dark Earth.",
+      "note": "",
       "owned": false,
       "photos": [
         "assets/gcx-spear-lt-cover.png",

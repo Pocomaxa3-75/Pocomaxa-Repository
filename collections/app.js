@@ -48,7 +48,7 @@ function render(){
 }
 function changeTab(t){if(!D[t])return;state.tab=t;state.status='all';state.group='all';state.query='';$('#search').value='';history.replaceState(null,'','#'+t);render();window.scrollTo({top:0,behavior:'auto'})}
 function setCard(g,i,relative=false){const x=itemById(g.dataset.gallery);if(!x)return;const n=slides(x).length;const current=cardIndexes.get(key(x))||0;const index=((relative?current+i:i)+n)%n;cardIndexes.set(key(x),index);const focused=g.contains(document.activeElement);const oldStep=document.activeElement?.dataset?.step;const oldDot=document.activeElement?.dataset?.index;g.innerHTML=galleryContents(x,index);centerDots(g);if(focused){if(oldStep!==undefined)g.querySelector(`[data-step="${oldStep}"]`)?.focus({preventScroll:true});else if(oldDot!==undefined)g.querySelector(`[data-index="${index}"]`)?.focus({preventScroll:true})}}
-function detail(id){detailItem=itemById(id);if(!detailItem)return;photoIndex=cardIndexes.get(key(detailItem))||0;showDetail();dialog.showModal();document.body.style.overflow='hidden';followThumb()}
+function detail(id){detailItem=itemById(id);if(!detailItem)return;photoIndex=state.tab==="airsoft" && !detailItem.owned && !detailItem.retired ? 0 : (cardIndexes.get(key(detailItem))||0);showDetail();dialog.showModal();document.body.style.overflow='hidden';followThumb()}
 function componentName(item){
  const links=(item.links||[]).filter(u=>typeof u==='string'&&/^https?:\/\//i.test(u));
  if(!links.length)return `<span class="component-name">${esc(item.name)}</span>`;
