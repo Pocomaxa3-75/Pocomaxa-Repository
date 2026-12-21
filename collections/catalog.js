@@ -2733,7 +2733,9 @@ window.CATALOG = {
       "photos": [
         "assets/winchester-1892a-1.jpg",
         "assets/winchester-1892a-2.jpg",
-        "assets/winchester-1892a-3.jpg"
+        "assets/winchester-1892a-3.jpg",
+        "assets/winchester-1892a-4.jpg",
+        "assets/winchester-1892a-5.jpg"
       ],
       "gallery": [
         {
@@ -2756,6 +2758,16 @@ window.CATALOG = {
           "caption": "Другой ракурс. Фото — Phénix Airsoft.",
           "credit": "Phénix Airsoft",
           "source": "https://www.phenixairsoft.com/es/replicas-otros/9810-winchester-modelo-1892-gas-madera-y-metal-aampk.html"
+        },
+        {
+          "src": "assets/winchester-1892a-4.jpg",
+          "kind": "web",
+          "caption": "Ствольная коробка и рычаг крупным планом."
+        },
+        {
+          "src": "assets/winchester-1892a-5.jpg",
+          "kind": "web",
+          "caption": "Вид сбоку на светлой ткани."
         }
       ]
     },
