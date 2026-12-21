@@ -4,11 +4,12 @@ let saved;
 try{saved=localStorage.getItem('rosLang')}catch{}
 const forced=new URLSearchParams(location.search).get('lang');
 let lang=valid(forced)?forced:saved;
-select.onchange=()=>{
+select.onclick=e=>{
+ const choice=e.target.closest('button')?.dataset.lang;
+ if(!valid(choice))return;
+ try{localStorage.setItem('rosLang',choice)}catch{}
  const url=new URL(location.href);
- try{localStorage.removeItem('rosLang');if(valid(select.value))localStorage.setItem('rosLang',select.value)}catch{}
- url.searchParams.delete('lang');
- if(valid(select.value))url.searchParams.set('lang',select.value);
+ url.searchParams.set('lang',choice);
  location.replace(url);
 };
 if(!valid(lang)){
@@ -19,7 +20,8 @@ if(!valid(lang)){
  }catch{lang='en'}
 }
 function launch(l){
- document.documentElement.lang=select.value=l;
+ document.documentElement.lang=l;
+ for(const button of select.children)button.setAttribute('aria-pressed',button.dataset.lang===l);
  const script=document.createElement('script');
  script.src=(l==='ru'?'app':'app-'+l)+'.js?v=19.0';
  script.onerror=()=>{if(l!=='ru')launch('ru')};
