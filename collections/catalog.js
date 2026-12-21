@@ -2667,7 +2667,12 @@ window.CATALOG = {
       "photos": [
         "assets/fnx45-tan-1.jpg",
         "assets/fnx45-tan-2.jpg",
-        "assets/fnx45-tan-3.jpg"
+        "assets/fnx45-tan-3.jpg",
+        "assets/fnx45-gallery-4.jpg",
+        "assets/fnx45-gallery-5.avif",
+        "assets/fnx45-gallery-6.avif",
+        "assets/fnx45-gallery-7.avif",
+        "assets/fnx45-gallery-8.jpg"
       ],
       "gallery": [
         {
@@ -2690,6 +2695,31 @@ window.CATALOG = {
           "caption": "Другой ракурс. Фото — eHobbyAsia.",
           "credit": "eHobbyAsia",
           "source": "https://www.ehobbyasia.com/products/cybergun-vfc-fnx-45-tactical-gbb-airsoft-pistol-tan"
+        },
+        {
+          "src": "assets/fnx45-gallery-4.jpg",
+          "kind": "web",
+          "caption": "Песочная версия с коллиматорным прицелом и фонарём. Фото — Cybergun."
+        },
+        {
+          "src": "assets/fnx45-gallery-5.avif",
+          "kind": "web",
+          "caption": "FNX-45 Tactical. Вид со стороны затвора под углом. Фото — JK Army."
+        },
+        {
+          "src": "assets/fnx45-gallery-6.avif",
+          "kind": "web",
+          "caption": "Маркировка и фактура рукояти крупным планом. Фото — JK Army."
+        },
+        {
+          "src": "assets/fnx45-gallery-7.avif",
+          "kind": "web",
+          "caption": "Сравнение двух расцветок VFC — чёрной и песочной. Фото — JK Army."
+        },
+        {
+          "src": "assets/fnx45-gallery-8.jpg",
+          "kind": "web",
+          "caption": "Для сравнения — оригинальный FN FNX-45 Tactical калибра .45 ACP. Фото — Collectors Firearms."
         }
       ]
     },
