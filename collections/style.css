@@ -612,3 +612,9 @@ body[data-collection] #detail .detail-photo[data-kind] { padding: 14px 56px }
  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
  mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)
 }
+
+@media(min-width:1001px){
+ .featured-stage .feature-image-wrap[data-art="art-panorama"][data-feature-detail="20"] img[src*="hero-v13-urgi"]{
+  height:145%;top:-27%;bottom:auto;object-fit:cover;
+ }
+}
