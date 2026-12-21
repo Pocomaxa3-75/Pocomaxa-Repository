@@ -201,7 +201,7 @@ const featuredData={
     },
     {
       "id": 10,
-      "title": "M60 «Josephine»",
+      "includeRetired": true, "title": "M60 «Josephine»",
       "subtitle": "A&K",
       "src": "assets/josephine-vietnam.webp",
       "kind": "art-full",
@@ -319,7 +319,7 @@ const featuredData={
 const featured=$('#featured'), featuredStage=$('#featured-stage'), featuredDots=$('#featured-dots');
 const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)'), mobileFeatured=matchMedia('(max-width:650px)');
 let featuredTab=null,featuredIndex=0,featuredTimer=0,featuredHovered=false,featuredFocus=false,featuredVisible=true,featureTouch=null,featureIgnoreClick=0;
-const currentFeatures=()=>featuredData[state.tab].filter(p=>p.group?D[state.tab].some(x=>x.category===p.group):D[state.tab].some(x=>x.id===p.id&&x.owned));
+const currentFeatures=()=>featuredData[state.tab].filter(p=>p.group?D[state.tab].some(x=>x.category===p.group):D[state.tab].some(x=>x.id===p.id&&(x.owned||p.includeRetired)));
 function scheduleFeatured(){
  clearTimeout(featuredTimer);featuredTimer=0;
  if(reducedMotion.matches||featuredHovered||featuredFocus||featureTouch||!featuredVisible||document.hidden||dialog.open||currentFeatures().length<2)return;

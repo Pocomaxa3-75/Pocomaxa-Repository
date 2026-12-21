@@ -587,3 +587,16 @@ body[data-collection] #detail .detail-photo[data-kind] { padding: 14px 56px }
 #airsoft-wishlist h2 small {color:var(--muted);font-size:16px;font-weight:500}
 #catalog > #airsoft-wishlist:first-child {margin-top:0;padding-top:0;border:0}
 .status-tabs {flex-wrap:wrap}
+
+.feature-image-wrap[data-art="art-full"] img{height:100%;max-width:100%;object-fit:contain}
+.feature-image-wrap[data-art="art-panorama"] img[src*="houston-forest"]{object-fit:cover;object-position:55% 24%!important}
+@media(min-width:651px){
+.feature-image-wrap:has(img[src*="houston-forest"]){background:#182011 url("assets/wood19.webp") left center/cover no-repeat;container-type:size}
+.feature-image-wrap[data-art="art-panorama"] img[src*="houston-forest"]{left:auto;right:0;width:min(100%,185cqh);object-position:50% 13%!important;mask-image:linear-gradient(90deg,transparent,#000 16%)}
+.feature-image-wrap[data-art="art-panorama"]:not(:has(img[src*="houston-forest"])) img{object-fit:contain}
+.feature-image-wrap[data-art="art-panorama"]:not(:has(img[src*="houston-forest"])) .feature-backdrop{display:block;opacity:.75;filter:blur(24px) brightness(.7)}
+}
+#locale{font:600 13px system-ui;color:inherit;background:transparent;border:1px solid #81929b88;border-radius:14px;padding:6px;max-width:78px;cursor:pointer}
+#locale option{color:#142332;background:white}
+@media(max-width:850px){.nav-inner{gap:6px}.nav-inner .nav-total,.nav-inner .tab span{display:none}.nav-inner .tab{padding:6px;font-size:13px}.nav-inner .wordmark{font-size:16px}#locale{font-size:12px;max-width:58px;padding:4px}}
+@media(max-width:410px){.nav-inner .wordmark{font-size:13px}.nav-inner .tab{font-size:12px;padding:4px}.nav-inner{width:96%}}
