@@ -2659,22 +2659,37 @@ window.CATALOG = {
     },
     {
       "id": 32,
-      "title": "Cybergun / VFC FN FNX-45 Tactical (Tan)",
+      "title": "FN FNX-45 Tactical (CYBERGUN VFC)",
       "brand": "Cybergun / VFC",
       "category": "Пистолеты",
       "note": "Песочная версия с рамкой и затвором в одном цвете.",
       "owned": false,
       "photos": [
+        "assets/fnx45-gallery-8.jpg",
+        "assets/fnx45-gallery-4.jpg",
+        "assets/fnx45-gallery-7.avif",
         "assets/fnx45-tan-1.jpg",
         "assets/fnx45-tan-2.jpg",
         "assets/fnx45-tan-3.jpg",
-        "assets/fnx45-gallery-4.jpg",
         "assets/fnx45-gallery-5.avif",
-        "assets/fnx45-gallery-6.avif",
-        "assets/fnx45-gallery-7.avif",
-        "assets/fnx45-gallery-8.jpg"
+        "assets/fnx45-gallery-6.avif"
       ],
       "gallery": [
+        {
+          "src": "assets/fnx45-gallery-8.jpg",
+          "kind": "web",
+          "caption": "Для сравнения — оригинальный FN FNX-45 Tactical калибра .45 ACP. Фото — Collectors Firearms."
+        },
+        {
+          "src": "assets/fnx45-gallery-4.jpg",
+          "kind": "web",
+          "caption": "Песочная версия с коллиматорным прицелом и фонарём. Фото — Cybergun."
+        },
+        {
+          "src": "assets/fnx45-gallery-7.avif",
+          "kind": "web",
+          "caption": "Сравнение двух расцветок VFC — чёрной и песочной. Фото — JK Army."
+        },
         {
           "src": "assets/fnx45-tan-1.jpg",
           "kind": "web",
@@ -2697,11 +2712,6 @@ window.CATALOG = {
           "source": "https://www.ehobbyasia.com/products/cybergun-vfc-fnx-45-tactical-gbb-airsoft-pistol-tan"
         },
         {
-          "src": "assets/fnx45-gallery-4.jpg",
-          "kind": "web",
-          "caption": "Песочная версия с коллиматорным прицелом и фонарём. Фото — Cybergun."
-        },
-        {
           "src": "assets/fnx45-gallery-5.avif",
           "kind": "web",
           "caption": "FNX-45 Tactical. Вид со стороны затвора под углом. Фото — JK Army."
@@ -2710,22 +2720,12 @@ window.CATALOG = {
           "src": "assets/fnx45-gallery-6.avif",
           "kind": "web",
           "caption": "Маркировка и фактура рукояти крупным планом. Фото — JK Army."
-        },
-        {
-          "src": "assets/fnx45-gallery-7.avif",
-          "kind": "web",
-          "caption": "Сравнение двух расцветок VFC — чёрной и песочной. Фото — JK Army."
-        },
-        {
-          "src": "assets/fnx45-gallery-8.jpg",
-          "kind": "web",
-          "caption": "Для сравнения — оригинальный FN FNX-45 Tactical калибра .45 ACP. Фото — Collectors Firearms."
         }
       ]
     },
     {
       "id": 33,
-      "title": "Winchester M1892A",
+      "title": "Winchester M1892A (A&K wooden version)",
       "brand": "A&K",
       "category": "Винтовки",
       "note": "A&K 1892A Wooden Version с деревянными прикладом и цевьём.",
@@ -2773,31 +2773,24 @@ window.CATALOG = {
     },
     {
       "id": 34,
-      "title": "MCX Spear LT (FDE)",
+      "title": "MCX Spear LT (GHK)",
       "brand": "GHK",
       "category": "Карабины и штурмовые винтовки",
       "note": "GHK GCX Spear LT в песочном цвете Flat Dark Earth.",
       "owned": false,
       "photos": [
-        "assets/gcx-spear-lt-1.png",
-        "assets/gcx-spear-lt-hinge.jpg",
+        "assets/gcx-spear-lt-cover.png",
         "assets/gcx-spear-lt-black.jpg",
-        "assets/gcx-spear-lt-folded.jpg",
-        "assets/gcx-spear-lt-2.jpg",
-        "assets/gcx-spear-lt-3.jpg"
+        "assets/gcx-spear-lt-hinge.jpg",
+        "assets/gcx-spear-lt-folded.jpg"
       ],
       "gallery": [
         {
-          "src": "assets/gcx-spear-lt-1.png",
+          "src": "assets/gcx-spear-lt-cover.png",
           "kind": "web",
           "caption": "Общий вид. Фото — GHK Airsoft.",
           "credit": "GHK Airsoft",
           "source": "https://www.ghkairsoft.com/gcx-series"
-        },
-        {
-          "src": "assets/gcx-spear-lt-hinge.jpg",
-          "kind": "personal",
-          "caption": "Шарнир приклада крупным планом."
         },
         {
           "src": "assets/gcx-spear-lt-black.jpg",
@@ -2805,23 +2798,14 @@ window.CATALOG = {
           "caption": "Spear LT с оптикой на чёрном фоне."
         },
         {
+          "src": "assets/gcx-spear-lt-hinge.jpg",
+          "kind": "personal",
+          "caption": "Шарнир приклада крупным планом."
+        },
+        {
           "src": "assets/gcx-spear-lt-folded.jpg",
           "kind": "personal",
           "caption": "Вид со сложенным прикладом."
-        },
-        {
-          "src": "assets/gcx-spear-lt-2.jpg",
-          "kind": "web",
-          "caption": "Обратная сторона. Фото — Airsoft Magazin.",
-          "credit": "Airsoft Magazin",
-          "source": "https://airsoftmagazin.hu/sites/default/files/inline-images/am-ghk-sig-mcx-gcx-1.jpg"
-        },
-        {
-          "src": "assets/gcx-spear-lt-3.jpg",
-          "kind": "web",
-          "caption": "Другой ракурс. Фото — Arms Web.",
-          "credit": "Arms Web",
-          "source": "https://image.armsweb.jp/thumbnail/fs_files/max610x/images/202512191210416944c231ad81f.jpg"
         }
       ]
     }
