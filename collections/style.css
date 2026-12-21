@@ -614,7 +614,10 @@ body[data-collection] #detail .detail-photo[data-kind] { padding: 14px 56px }
 }
 
 @media(min-width:1001px){
- .featured-stage .feature-image-wrap[data-art="art-panorama"][data-feature-detail="20"] img[src*="hero-v13-urgi"]{
-  height:145%;top:-27%;bottom:auto;object-fit:cover;
+ .featured-stage .feature-image-wrap[data-feature-detail][data-art] img:is([src*="hero-v13-glock"],[src*="hero-v13-colt"]){
+  height:var(--art-zoom);inset:auto;top:50%;left:50%;transform:translate(-50%,-50%);max-width:none;
+ }
+ .featured-stage .feature-image-wrap[data-feature-detail][data-art="art-panorama"] img[src*="hero-v13-urgi"]{
+  width:100%;height:100%;inset:0;object-fit:cover;object-position:center 60%;
  }
 }
