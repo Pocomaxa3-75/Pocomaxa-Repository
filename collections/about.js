@@ -31,13 +31,17 @@ tab.href=location.href.split('#')[0]+'#about';tab.className='bio-tab';
 document.querySelector('.topbar .tabs').append(tab);
 const link=(k,t)=>'<a href="'+location.href.split('#')[0].replaceAll('&','&amp;').replaceAll('"','&quot;')+'#'+k+'">'+t+' →</a>';
 function render(){
+const eventName=({ru:'Пограничный конфликт 13',es:'Conflicto fronterizo 13'})[document.documentElement.lang]||'Border Conflict 13';
 const c=copy[document.documentElement.lang]||copy.en;
 tab.textContent=c[0];
 if(page.hidden)return;
 const intro=c===copy.ru?'А заодно, раз уж вы здесь, представлюсь. Меня зовут Юрий Кувшинов, я из Новосибирска. В страйкболе меня знают как Ros.':c===copy.es?'Ya que estás aquí, me presento. Soy Yuri Kuvshinov, de Novosibirsk. En el airsoft me conocen como Ros.':'Since you’re here, let me introduce myself. I’m Yuri Kuvshinov from Novosibirsk. My airsoft friends know me as Ros.';
 page.innerHTML=`<header><h1>${c[13]}</h1><p>${c[14]}</p></header>
 <section><img src="assets/bio/early.webp" width="1200" height="800" alt="${c[1]} · Ros"><div><p>${intro}</p><p>${c[3]}</p></div></section>
-<section><img src="assets/bio/team.webp" width="1600" height="1200" loading="lazy" alt="3d Ranger Battalion"><div><h2>${c[4]}</h2><p>${c[5]}</p><p>${c[6]}</p><p>${c[7]}</p></div></section>
+<section class="squad"><h2>${c[4]}</h2>
+<figure><a href="assets/bio/friends.webp" target="_blank" rel="noopener"><img src="assets/bio/friends.webp" width="1824" height="620" loading="lazy" alt="3d Ranger Battalion · ${eventName}"></a><figcaption>${eventName}</figcaption></figure>
+<div><p>${c[5]}</p><p>${c[6]}</p><p>${c[7]}</p></div>
+<a href="assets/bio/later.webp" target="_blank" rel="noopener"><img src="assets/bio/later.webp" width="1600" height="760" loading="lazy" alt="3d Ranger Battalion · 2014+"></a></section>
 <section><img class="field" src="assets/bio/field.webp" width="860" height="1290" loading="lazy" alt="Ros · © Elena Zakharova"><div><h2>${c[8]}</h2><p>${c[9]}</p><p>${c[10]}</p>${link('airsoft',c[4])}</div></section>
 <section><img class="evening" src="assets/bio/evening.webp" width="960" height="1280" alt="${c[1]}"><div><h2>${c[11]}</h2><p>${c[12]}</p>${link('knives',c[11])}</div></section>`;
 }
