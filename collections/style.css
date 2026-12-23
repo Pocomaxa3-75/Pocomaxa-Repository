@@ -634,7 +634,7 @@ body[data-collection] #detail .detail-photo[data-kind] { padding: 14px 56px }
   height:116%;top:-8%;bottom:auto;max-width:100%;
   mask-image:linear-gradient(90deg,transparent,#000 4%,#000 92%,transparent);
 }
-.feature-image-wrap:has(img[src*="hero-frenzy"])::after {
+.feature-image-wrap:has(img[src*="hero-frenzy"]) .feature-scrim::before {
   content:"";position:absolute;inset:0;pointer-events:none;
   background:radial-gradient(ellipse 78cqh 67% at 46% 43%,transparent 30%,rgba(19,10,6,.26) 67%,rgba(6,8,12,.66)),linear-gradient(130deg,#ffb95452,transparent 49%,#07122466);
 }
