@@ -53,6 +53,6 @@ body.on-bio{overflow-x:clip}
  background-size:260% 485%;background-position:60% 89%;opacity:.19
 }
 @media(max-width:880px){
- .bio .squad::before,.bio .squad + section::before{width:115vw;opacity:.17;background-size:400% 350%}
+ .bio .squad::before,.bio .squad + section::before{width:100vw;opacity:.17;background-size:400% 350%}
  .bio .squad + section::before{background-size:300% 420%;top:-8%;height:108%}
 }
