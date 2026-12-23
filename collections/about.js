@@ -1,0 +1,57 @@
+(()=>{
+const copy={
+ru:['Обо мне','Юрий Кувшинов','Позывной Ros · Новосибирск','Интерес к ножам и оружию мне с детства привил отец. Сейчас я собираю ножи и страйкбольные реплики. Обе коллекции здесь.',
+'Страйкбол','В страйкбол я пришёл в 2011 году. Всё это время играл в одной команде — 3d Ranger Battalion, 75th Ranger Regiment. Сначала мы моделировали рейнджеров образца 2001 года. К 2019-му бо́льшая часть команды ушла «на пенсию», а те, кто остался, перешли на снаряжение образца 2014 года и новее.',
+'С 2013 года я командовал сначала нашей командой, потом тактической группой, которая объединяла рейнджеров со всей Сибири.',
+'Все эти годы я пулемётил. Играл с M249, M60 и Mk46 — все три от Техаса.',
+'Летом 2025-го','В начале 2021 года я уехал из России по работе и на несколько лет выпал из страйкбола. Коллекцию при этом продолжал собирать. Летом 2025-го приехал в Новосибирск и решил заодно вернуться в игру. На этот раз — с газовыми приводами.',
+'В газовых приводах с отдачей (GBBR) мне нравится сама механика. Чувствуешь отдачу, слышишь, как ходит затвор. С таким приводом мне одинаково интересно и играть, и просто взять его в руки, покрутить, пощёлкать.',
+'Ножи','А с ножами всё просто. Нравятся — вот и собираю.',
+'Зачем этот сайт','Сначала у меня была заметка в айфоне. Я записывал туда, что у меня уже есть, что было раньше и что ещё хочется купить. А когда кто-то из друзей спрашивал, что я собираю, хотелось показать и фотографии. Теперь просто отправляю ссылку.'],
+en:['About me','Yuri Kuvshinov','Call sign Ros · Novosibirsk','My dad got me interested in knives and firearms when I was a kid. These days I collect knives and airsoft replicas. Both collections are here.',
+'Airsoft','I started playing airsoft in 2011 and stayed with the same team, 3d Ranger Battalion, 75th Ranger Regiment. We started out recreating the Rangers’ 2001 kit. By 2019 most of the team had “retired” and the rest switched to gear from 2014 onwards.',
+'In 2013 I started leading our team. Later I led a task group that brought together Ranger teams from across Siberia.',
+'I played as a machine gunner the whole time. My M249, M60 and Mk46 were all built by Texas.',
+'Summer 2025','In early 2021 I left Russia for work. I stopped playing for a few years but kept collecting. When I came back to Novosibirsk for the summer in 2025, I decided to play again, this time with gas blowback rifles.',
+'What I like about gas blowback rifles (GBBRs) is the mechanics. You feel the recoil and hear the bolt cycle. I get as much enjoyment out of picking one up and working the action at home as I do playing with it.',
+'Knives','Knives are simple. I like them, so I collect them.',
+'Why this site?','It started as a note on my iPhone. I kept track of what I had, what I used to own and what I wanted to buy. When friends asked what I collected, I wanted to show them the photos too. Now I just send a link.'],
+es:['Sobre mí','Yuri Kuvshinov','Indicativo Ros · Novosibirsk','Mi padre me contagió la afición por los cuchillos y las armas cuando era niño. Hoy colecciono cuchillos y réplicas de airsoft. Aquí están las dos colecciones.',
+'Airsoft','Empecé a jugar al airsoft en 2011 y siempre jugué en el mismo equipo, 3d Ranger Battalion, 75th Ranger Regiment. Al principio recreábamos el equipamiento de los Rangers de 2001. Para 2019, la mayoría del equipo ya se había «jubilado» y los que quedaron pasaron a usar equipo de 2014 en adelante.',
+'En 2013 empecé a dirigir el equipo. Más tarde estuve al frente de un grupo táctico que reunía a los equipos de Rangers de toda Siberia.',
+'Siempre jugué de ametrallador. Usé una M249, una M60 y una Mk46, las tres preparadas por Texas.',
+'Verano de 2025','A principios de 2021 me fui de Rusia por trabajo. Dejé de jugar unos años, pero seguí coleccionando. En el verano de 2025 volví a Novosibirsk y decidí aprovechar para volver al airsoft, esta vez con réplicas de gas.',
+'Lo que me gusta de los fusiles de gas con retroceso (GBBR) es la mecánica. Se siente el retroceso y se oye el movimiento del cerrojo. Disfruto tanto jugando como teniendo uno en las manos en casa y accionando el cerrojo.',
+'Cuchillos','Lo de los cuchillos es sencillo. Me gustan y los colecciono.',
+'¿Por qué esta página?','Todo empezó con una nota en el iPhone. Apuntaba lo que tenía, lo que había tenido y lo que quería comprar. Cuando mis amigos me preguntaban qué coleccionaba, también quería enseñarles las fotos. Ahora solo les mando un enlace.']
+};
+const main=document.querySelector('main'),page=document.createElement('main'),tab=document.createElement('a');
+page.className='wrap bio';page.hidden=true;main.after(page);
+tab.href=location.href.split('#')[0]+'#about';tab.className='bio-tab';
+document.querySelector('.topbar .tabs').append(tab);
+const link=(k,t)=>'<a href="'+location.href.split('#')[0].replaceAll('&','&amp;').replaceAll('"','&quot;')+'#'+k+'">'+t+' →</a>';
+function render(){
+const c=copy[document.documentElement.lang]||copy.en;
+tab.textContent=c[0];
+if(page.hidden)return;
+page.innerHTML=`<header><small>${c[2]}</small><h1>${c[1]}</h1><p>${c[3]}</p></header>
+<section><img src="assets/houston-forest.webp" alt="Mk46"><div><h2>${c[4]}</h2><p>${c[5]}</p><p>${c[6]}</p><p>${c[7]}</p></div></section>
+<section><img src="assets/hero-v13-urgi.webp" alt="M4 URGI"><div><h2>${c[8]}</h2><p>${c[9]}</p><p>${c[10]}</p>${link('airsoft',c[4])}</div></section>
+<section><img src="assets/hero-frenzy-stump.jpg" alt="Cold Steel Frenzy"><div><h2>${c[11]}</h2><p>${c[12]}</p>${link('knives',c[11])}</div></section>
+<section><div><h2>${c[13]}</h2><p>${c[14]}</p></div></section>`;
+}
+function sync(){
+const active=location.hash==='#about';
+main.hidden=active;page.hidden=!active;
+document.body.classList.toggle('on-bio',active);
+if(active)tab.setAttribute('aria-current','page');else tab.removeAttribute('aria-current');
+render();if(active)window.scrollTo(0,0);
+}
+new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+window.addEventListener('hashchange',sync);
+document.addEventListener('click',e=>{
+const b=e.target.closest('[data-tab],[data-home]');
+if(!page.hidden&&b){location.hash=b.dataset.tab||'airsoft';sync()}
+});
+sync();
+})();
