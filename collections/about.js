@@ -39,7 +39,7 @@ const intro=c===copy.ru?'А заодно, раз уж вы здесь, пред�
 page.innerHTML=`<header><h1>${c[13]}</h1><p>${c[14]}</p></header>
 <section><img src="assets/bio/early.webp" width="1200" height="800" alt="${c[1]} · Ros"><div><p>${intro}</p><p>${c[3]}</p></div></section>
 <section class="squad"><h2>${c[4]}</h2>
-<figure><a href="assets/bio/friends.webp" target="_blank" rel="noopener"><img src="assets/bio/friends.webp" width="1824" height="620" loading="lazy" alt="3d Ranger Battalion · ${eventName}"></a><figcaption>${eventName}</figcaption></figure>
+<figure><a href="assets/bio/friends.webp" target="_blank" rel="noopener"><img src="assets/bio/friends.webp" width="1824" height="620" loading="lazy" alt="3d Ranger Battalion · ${eventName}"></a></figure>
 <div><p>${c[5]}</p><p>${c[6]}</p><p>${c[7]}</p></div>
 <a href="assets/bio/later.webp" target="_blank" rel="noopener"><img src="assets/bio/later.webp" width="1600" height="760" loading="lazy" alt="3d Ranger Battalion · 2014+"></a></section>
 <section><img class="field" src="assets/bio/field.webp" width="860" height="1290" loading="lazy" alt="Ros · © Elena Zakharova"><div><h2>${c[8]}</h2><p>${c[9]}</p><p>${c[10]}</p>${link('airsoft',c[4])}</div></section>
