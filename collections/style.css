@@ -641,3 +641,28 @@ body[data-collection] #detail .detail-photo[data-kind] { padding: 14px 56px }
 @media(max-width:650px){
   .featured-stage .feature-image-wrap[data-art] img[src*="hero-frenzy"]{height:100%;top:0}
 }
+
+/* Buck 110: align the light with the blade across the 4:3 photograph. */
+.featured-stage .feature-image-wrap[data-art]:has(img[src*="hero-v13-buck"]) {
+  container-type:size;
+  background:#100c0a;
+}
+.featured-stage .feature-image-wrap[data-art]:has(img[src*="hero-v13-buck"]) .feature-backdrop {
+  filter:blur(26px) saturate(.86) brightness(.32);
+}
+.featured-stage .feature-image-wrap[data-art] img[src*="hero-v13-buck"] {
+  filter:contrast(1.22) saturate(1.19) brightness(.93);
+}
+.feature-image-wrap:has(img[src*="hero-v13-buck"]) .feature-scrim::before {
+  content:"";
+  position:absolute;
+  inset:0;
+  margin:auto;
+  width:min(100%,133.333cqh);
+  height:min(100%,75cqw);
+  background:
+    linear-gradient(33deg,#06080bed 0%,#0f0a09b8 27%,#1c0c0440 43%,transparent 51%,#ffb6450d 57%,#160d0759 69%,#090709dc 94%),
+    radial-gradient(ellipse at 43% 40%,transparent 27%,#120a0626 59%,#08090c94 90%);
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);
+}
