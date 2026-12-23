@@ -1,0 +1,39 @@
+body[data-holiday][data-holiday]::before{
+  inset:0 0 auto;height:clamp(650px,68vw,1100px);opacity:1;
+  background:
+    linear-gradient(180deg,#0004,transparent 13%,var(--velvet) 51%),
+    linear-gradient(90deg,var(--velvet),transparent 74%),
+    var(--portrait) right top / min(100%,1900px) auto no-repeat,var(--velvet);
+  mask-image:linear-gradient(black 56%, transparent 100%);
+  mask-composite:add;
+}
+body[data-holiday] :is(.topbar,.season-scene){--accent:var(--foil);--muted:#d6d5d0}
+body[data-holiday][data-holiday] .topbar{
+  background:#070a0b55;backdrop-filter:blur(9px);
+  border-color:color-mix(in srgb,var(--foil) 22%,transparent)
+}
+body[data-holiday] .season-label{
+  display:flex;align-items:center;gap:14px;color:var(--foil);
+  font:600 11px/1.4 system-ui;letter-spacing:.22em;text-transform:uppercase;margin-bottom:16px
+}
+.season-label::before{content:"";width:42px;height:1px;background:currentColor}
+body[data-holiday] .section-header{padding-top:clamp(32px,3.4vw,62px)}
+body[data-holiday] #section-name{color:#faf6ee;letter-spacing:-.045em;text-wrap:balance}
+body[data-holiday] .stats{text-shadow:0 2px 10px #000,0 1px 3px #000}
+body[data-holiday] .stat strong{color:#fff9ef}
+body[data-holiday] .stat.total strong{color:var(--foil)}
+body[data-holiday] .stat small{color:#eee9df}
+body[data-holiday] .featured{border-color:color-mix(in srgb,var(--foil) 37%,transparent);box-shadow:0 22px 52px #0005}
+body[data-holiday] .featured-dots button[aria-current=true]{background:var(--foil)}
+body[data-holiday] .feature-caption strong{color:#fffaf0}
+body[data-holiday] .feature-caption span{color:var(--foil)}
+body[data-holiday] .featured-arrow{border-color:color-mix(in srgb,var(--foil) 54%,transparent);color:var(--foil)}
+@media(max-width:850px){
+  body[data-holiday][data-holiday]::before{
+    background:linear-gradient(180deg,#0005,transparent 16%,var(--velvet) 43%),
+      linear-gradient(90deg,var(--velvet),transparent 92%),var(--portrait) right 42px / 740px auto no-repeat,var(--velvet)
+  }
+  body[data-holiday] .heading-copy{text-shadow:0 2px 10px #0009}
+  body[data-holiday] .season-label{font-size:10px;margin-bottom:12px}
+  body[data-holiday] .featured{box-shadow:none}
+}
