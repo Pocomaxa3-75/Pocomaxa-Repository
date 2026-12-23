@@ -28,3 +28,31 @@ body.on-bio[data-collection]{background:linear-gradient(145deg,#302c25,#151d20 4
 .bio .squad a{display:block;cursor:zoom-in}
 .bio .squad figcaption{margin-top:9px;font-size:14px;color:#bcbab6}
 .bio .squad p:first-child{margin-top:0}
+
+/* Fabric details from the two original portraits */
+body.on-bio{overflow-x:clip}
+.bio{isolation:isolate}
+.bio .squad,.bio .squad + section{position:relative}
+.bio .squad::before,.bio .squad + section::before{
+ content:"";position:absolute;z-index:-1;pointer-events:none;
+ width:min(86vw,1180px);height:115%;top:-12%;
+ background-repeat:no-repeat;
+ filter:blur(clamp(10px,1.4vw,23px)) saturate(.78) contrast(1.18);
+ opacity:.24;
+ --fade:radial-gradient(ellipse 75% 50% at var(--origin) 50%,#000 10%,#000b 49%,transparent 100%);
+ -webkit-mask-image:var(--fade);mask-image:var(--fade)
+}
+.bio .squad::before{
+ left:calc(50% - 50vw);--origin:12%;
+ background-image:url("assets/bio/early.webp");
+ background-size:460% 390%;background-position:76% 77%
+}
+.bio .squad + section::before{
+ right:calc(50% - 50vw);--origin:88%;top:-21%;height:124%;
+ background-image:url("assets/bio/field.webp");
+ background-size:260% 485%;background-position:60% 89%;opacity:.19
+}
+@media(max-width:880px){
+ .bio .squad::before,.bio .squad + section::before{width:115vw;opacity:.17;background-size:400% 350%}
+ .bio .squad + section::before{background-size:300% 420%;top:-8%;height:108%}
+}
