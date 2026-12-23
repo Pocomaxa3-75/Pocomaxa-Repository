@@ -19,8 +19,8 @@ body.on-bio[data-collection]{background:linear-gradient(145deg,#302c25,#151d20 4
 @media(max-width:880px){.topbar .nav-inner{flex-wrap:wrap;height:auto;padding:10px 0;gap:8px}.topbar .nav-inner .tabs{order:4;flex-basis:100%;justify-content:center}.bio-tab{font-size:13px;padding:7px 10px}.bio section{display:flex;flex-direction:column;gap:22px;align-items:stretch}.bio section:nth-of-type(even) img{order:0}.bio img{max-height:60vh;object-fit:contain}}
 .bio img{filter:saturate(.88) sepia(.055) brightness(.98)}
 .bio img.field{max-width:390px;justify-self:center}
-.bio img.evening{aspect-ratio:3/2;object-fit:cover;object-position:50% 64%}
-@media(max-width:880px){.bio img.field{align-self:center;max-height:none}.bio section:first-of-type img{order:2}.bio img.evening{aspect-ratio:5/4}}
+.bio img.evening{aspect-ratio:10/9;max-height:none;object-fit:cover;object-position:50% 69%}
+@media(max-width:880px){.bio img.field{align-self:center;max-height:none}.bio section:first-of-type img{order:2}}
 
 .bio section.squad{row-gap:clamp(16px,2vw,32px)}
 .bio .squad h2,.bio .squad figure{grid-column:1/-1;margin:0}
