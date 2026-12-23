@@ -25,7 +25,7 @@ function launch(l){
  document.documentElement.lang=l;
  for(const button of select.children)button.setAttribute('aria-pressed',button.dataset.lang===l);
  const script=document.createElement('script');
- script.src=(l==='ru'?'app':'app-'+l)+'.js?v=19.4';
+ script.src=(l==='ru'?'app':'app-'+l)+'.js?v=24';
  script.onerror=()=>{if(l!=='ru')launch('ru')};
  document.head.append(script);
 }

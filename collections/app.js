@@ -279,6 +279,17 @@ const featuredData={
       "artwork": true
     },
     {
+      "id": 5,
+      "title": "Cold Steel Frenzy",
+      "subtitle": "Три версии",
+      "src": "assets/hero-frenzy-stump.jpg",
+      "kind": "art-full",
+      "tone": "bronze",
+      "position": "center 50%",
+      "zoom": "100%",
+      "artwork": true
+    },
+    {
       "id": 1,
       "title": "Боуи Кирилла Тундры",
       "subtitle": "Авторский клинок",
