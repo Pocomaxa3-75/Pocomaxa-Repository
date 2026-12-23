@@ -21,3 +21,10 @@ body.on-bio[data-collection]{background:linear-gradient(145deg,#302c25,#151d20 4
 .bio img.field{max-width:390px;justify-self:center}
 .bio img.evening{aspect-ratio:3/2;object-fit:cover;object-position:50% 64%}
 @media(max-width:880px){.bio img.field{align-self:center;max-height:none}.bio section:first-of-type img{order:2}.bio img.evening{aspect-ratio:5/4}}
+
+.bio section.squad{row-gap:clamp(16px,2vw,32px)}
+.bio .squad h2,.bio .squad figure{grid-column:1/-1;margin:0}
+.bio .squad img{display:block;filter:none;max-height:none}
+.bio .squad a{display:block;cursor:zoom-in}
+.bio .squad figcaption{margin-top:9px;font-size:14px;color:#bcbab6}
+.bio .squad p:first-child{margin-top:0}
