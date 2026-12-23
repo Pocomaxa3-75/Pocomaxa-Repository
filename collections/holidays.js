@@ -28,6 +28,29 @@
   hat.style.cssText='position:absolute;left:-.24em;top:max(-.55em,-15px);width:1em;pointer-events:none;transform:rotate(-15deg)';
   hat.innerHTML='<svg viewBox="0 0 36 25" style="display:block;width:100%"><path fill="#db4048" d="M3 19Q14 -12 33 12Q24 7 27 19Z"/><circle cx="32" cy="13" r="4" fill="#fff"/><rect y="17" width="30" height="7" rx="3.5" fill="#fff"/></svg>';
   const logo=bar.querySelector('.wordmark');
+  const scene=document.querySelector('.season-scene');
+  const style=document.createElement('style');
+  style.textContent=`
+  .season-scene[data-season]{position:relative;isolation:isolate}
+  .season-scene[data-season]::before{
+    content:"";position:absolute;inset:0 min(0px,calc((100% - 100vw + 20px)/2)) -16px;z-index:-1;pointer-events:none;
+    background:radial-gradient(ellipse 55% 75% at 98% 12%,var(--holiday-b),transparent),
+      radial-gradient(ellipse 55% 100% at 0% 50%,var(--holiday-a),transparent),
+      radial-gradient(ellipse 60% 40% at 65% 88%,var(--holiday-a),transparent);
+    mask-image:linear-gradient(black 75%,transparent);
+  }
+  .season-scene[data-season]::after{
+    content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+    background:var(--decoration) 61% 18%/76px no-repeat,var(--decoration) 55% 8%/26px no-repeat,var(--decoration) 68% 6%/40px no-repeat;
+    opacity:.32;
+  }
+  @media(min-width:1001px){
+    .season-scene[data-season] .featured{border-color:var(--holiday-edge);box-shadow:0 12px 40px #0005,0 0 34px var(--holiday-a)}
+  }
+  @media(max-width:1000px){
+    .season-scene[data-season]::after{background:var(--decoration) right 0 top 24px/46px no-repeat,var(--decoration) right 54px top 30px/17px no-repeat;opacity:.18}
+  }`;
+  document.head.append(style);
   let last, timer;
   function update(){
     const now=new Date();
@@ -35,6 +58,7 @@
     if(last!==key){
       last=key;
       trim.remove();
+      scene.removeAttribute('data-season');
       hat.remove();
       if(logo && (key==='christmas'||key==='newyear')){
         logo.style.position='relative';
@@ -42,6 +66,12 @@
       }
       if(key){
         const [a,b,icon]=themes[key];
+        const motif='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="'+a+'" color="'+a+'">'+icon+'</svg>';
+        scene.dataset.season=key;
+        scene.style.setProperty('--decoration','url("data:image/svg+xml,'+encodeURIComponent(motif)+'")');
+        scene.style.setProperty('--holiday-a',a+'38');
+        scene.style.setProperty('--holiday-b',b+'36');
+        scene.style.setProperty('--holiday-edge',a+'80');
         const lights=Array.from({length:6},(_,i)=>{
           const x=20+i*40,y=2+24*(x/240)*(1-x/240);
           return '<g fill="'+(i%2?a:b)+'" transform="translate('+x+' '+y+')"><circle r="5" opacity=".12"/><circle r="2"/><circle r=".8" fill="white"/></g>';
